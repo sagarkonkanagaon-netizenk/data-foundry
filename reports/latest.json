@@ -1,52 +1,52 @@
 {
- "run_id": "20261128T080943Z",
+ "run_id": "20261128T170050Z",
  "trigger": "schedule",
- "started_at": "2026-11-28T08:09:43Z",
+ "started_at": "2026-11-28T17:00:50Z",
  "status": "passed",
- "finished_at": "2026-11-28T08:13:07Z",
- "duration_s": 204.01,
+ "finished_at": "2026-11-28T17:05:11Z",
+ "duration_s": 261.15,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.1,
-  "events": 3905,
-  "bytes": 4911040,
-  "window_start": "2026-11-28T08:09:43Z",
-  "window_end": "2026-11-28T08:11:43Z"
+  "sample_seconds": 120.4,
+  "events": 5111,
+  "bytes": 6574016,
+  "window_start": "2026-11-28T17:00:51Z",
+  "window_end": "2026-11-28T17:02:50Z"
  },
  "partitions": [
-  "2026-11-28T08"
+  "2026-11-28T17"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-11-28T08:09:43Z",
-   "duration_s": 120.07,
+   "started_at": "2026-11-28T17:00:50Z",
+   "duration_s": 120.37,
    "rows_in": null,
-   "rows_out": 3905,
+   "rows_out": 5111,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-11-28T08:11:43Z",
-   "duration_s": 8.3,
-   "rows_in": 3905,
-   "rows_out": 3905,
+   "started_at": "2026-11-28T17:02:51Z",
+   "duration_s": 15.68,
+   "rows_in": 5111,
+   "rows_out": 5111,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-11-28T08"
+     "2026-11-28T17"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-11-28T08:11:51Z",
-   "duration_s": 0.08,
-   "rows_in": 3905,
+   "started_at": "2026-11-28T17:03:06Z",
+   "duration_s": 0.21,
+   "rows_in": 5111,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-11-28T08:11:51Z",
-   "duration_s": 5.38,
-   "rows_in": 3905,
-   "rows_out": 3905,
+   "started_at": "2026-11-28T17:03:06Z",
+   "duration_s": 10.44,
+   "rows_in": 5111,
+   "rows_out": 5111,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,9 +68,9 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-11-28T08:11:57Z",
-   "duration_s": 7.3,
-   "rows_in": 3905,
+   "started_at": "2026-11-28T17:03:17Z",
+   "duration_s": 13.34,
+   "rows_in": 5111,
    "rows_out": 91,
    "detail": {
     "tables": {
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-11-28T08:12:04Z",
-   "duration_s": 2.43,
+   "started_at": "2026-11-28T17:03:30Z",
+   "duration_s": 3.18,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-11-28T08:12:07Z",
-   "duration_s": 60.44,
+   "started_at": "2026-11-28T17:03:33Z",
+   "duration_s": 97.94,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8997,
+    "rows_deleted": 8668,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3905,
-  "bronze": 3905,
-  "silver": 3905,
+  "landed": 5111,
+  "bronze": 5111,
+  "silver": 5111,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "e0b860dd-66ef-43d3-b7f1-2198c0ef15ad",
-   "event_ts": "2026-11-28T08:11:11.855000Z",
+   "event_id": "2ec55634-a38b-4049-909d-6f1fcba1cee4",
+   "event_ts": "2026-11-28T17:01:54.568000Z",
    "wiki": "commonswiki",
-   "change_type": "log",
+   "change_type": "edit",
    "namespace": 6,
-   "title": "File:Sachsen-Eisenach, Johann Wilhelm, 1718, Inventarnummer 2.2. 8621 (2).jpg",
+   "title": "File:Greenwood Cemetery, Atlanta, Jewish section - 1150.jpg",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 383,
+   "length_new": 1570
   },
   {
-   "event_id": "f0005504-e6d1-4e70-9018-cd5d4ef8dc81",
-   "event_ts": "2026-11-28T08:11:42.920000Z",
-   "wiki": "ttwiki",
+   "event_id": "5d4e5b3e-136a-4309-ba41-4a0cb3952e5b",
+   "event_ts": "2026-11-28T17:01:32.023000Z",
+   "wiki": "enwiktionary",
    "change_type": "new",
-   "namespace": 1,
-   "title": "\u0411\u04d9\u0445\u04d9\u0441:\u041b\u043e\u0441 \u041f\u0443\u0435\u043d\u0442\u0435\u0441 \u041a\u0443\u0430\u0442\u0435\u0441 (\u0410\u043e\u043c\u0435)",
+   "namespace": 14,
+   "title": "Category:Rhymes:Bulgarian/\u0254kio",
    "is_bot": true,
    "length_old": null,
-   "length_new": 36
+   "length_new": 12
   },
   {
-   "event_id": "99075663-13e8-48fc-a96c-68d3b0830bd1",
-   "event_ts": "2026-11-28T08:09:46.845000Z",
+   "event_id": "337ba066-56bf-4191-8f37-c1b01bb9561d",
+   "event_ts": "2026-11-28T17:01:50.222000Z",
+   "wiki": "itwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Benno Albrecht",
+   "is_bot": false,
+   "length_old": 28436,
+   "length_new": 28269
+  },
+  {
+   "event_id": "0f74cc32-cf45-486d-9f3e-a1b0089dc0cb",
+   "event_ts": "2026-11-28T17:01:12.298000Z",
+   "wiki": "ptwikiquote",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Tancredo Neves",
+   "is_bot": false,
+   "length_old": 1705,
+   "length_new": 8883
+  },
+  {
+   "event_id": "dd027988-681e-4e62-a5eb-055ce85f5e5d",
+   "event_ts": "2026-11-28T17:01:04.492000Z",
    "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:People from Lopburi province",
+   "title": "Category:All articles with vague or ambiguous time",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "ba26fd52-6b2e-405b-924d-6c300a49a8c0",
-   "event_ts": "2026-11-28T08:11:15.352000Z",
-   "wiki": "zhwikisource",
-   "change_type": "new",
-   "namespace": 104,
-   "title": "Page:\u6587\u6df5\u95a3\u56db\u5eab\u5168\u66f8 1101\u518a.djvu/990",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 2291
-  },
-  {
-   "event_id": "47dbd450-3c1b-4843-a3d9-e26c7392edc2",
-   "event_ts": "2026-11-28T08:11:15.602000Z",
-   "wiki": "zhwiki",
-   "change_type": "edit",
-   "namespace": 4,
-   "title": "Wikipedia:\u5080\u5121\u8abf\u67e5/\u6848\u4ef6/XiaoFui",
-   "is_bot": true,
-   "length_old": 1129,
-   "length_new": 1465
-  },
-  {
-   "event_id": "647b09f1-a715-45d7-8a13-40e8e816aecc",
-   "event_ts": "2026-11-28T08:11:42.350000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Brave New World (Fringe)",
-   "is_bot": true,
-   "length_old": 22974,
-   "length_new": 23432
-  },
-  {
-   "event_id": "8a7c183a-1521-41ce-ac90-c0ad29155fe2",
-   "event_ts": "2026-11-28T08:10:07.495000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Lady Bird Johnson's Daily Diary Entry, 4-24-1966 - DPLA - 67d5c9b5111f1f0327daecebf27c496e.pdf",
-   "is_bot": true,
-   "length_old": 26989,
-   "length_new": 27347
-  },
-  {
-   "event_id": "82bd479c-e3ad-4faf-a594-5ecdd70c56d2",
-   "event_ts": "2026-11-28T08:11:27.674000Z",
-   "wiki": "itwiki",
-   "change_type": "log",
-   "namespace": 118,
-   "title": "Bozza:Antonina F\u00ebdorovna Chudjakova",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "63d71f63-8c11-4697-be6f-c870a86f97aa",
-   "event_ts": "2026-11-28T08:11:10.883000Z",
+   "event_id": "97e5fdd4-b147-483a-bd24-233942c6bf31",
+   "event_ts": "2026-11-28T17:02:22.340000Z",
    "wiki": "arwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "\u0633\u064a\u0631\u062c\u064a\u0648 \u0644\u0648\u0628\u064a\u0632 (\u0644\u0627\u0639\u0628 \u0643\u0631\u0629 \u0642\u062f\u0645 \u0645\u0648\u0627\u0644\u064a\u062f 1999)",
+   "title": "\u0635\u0628\u062d\u064a \u0627\u0644\u0633\u0627\u0645\u0631\u0627\u0626\u064a",
    "is_bot": true,
-   "length_old": 4644,
-   "length_new": 4779
+   "length_old": 22234,
+   "length_new": 22434
   },
   {
-   "event_id": "5d3ea425-629d-445f-9e2f-e774c5e99e01",
-   "event_ts": "2026-11-28T08:10:49.335000Z",
-   "wiki": "zhwikisource",
-   "change_type": "new",
-   "namespace": 104,
-   "title": "Page:\u6587\u6df5\u95a3\u56db\u5eab\u5168\u66f8 1101\u518a.djvu/967",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 2219
-  },
-  {
-   "event_id": "573dceef-2634-4d85-945f-dab0eac27a0e",
-   "event_ts": "2026-11-28T08:09:57.597000Z",
-   "wiki": "commonswiki",
+   "event_id": "82860690-e448-4225-b2bb-9a3bda8be17e",
+   "event_ts": "2026-11-28T17:01:49.135000Z",
+   "wiki": "jawiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Personality rights warning",
+   "title": "\u30ab\u30c6\u30b4\u30ea:\u30ed\u30b7\u30a2\u8a9e 4\u97f3\u7bc0\u8a9e",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "edb18628-5a66-47eb-9236-0038a3497d71",
-   "event_ts": "2026-11-28T08:11:19.389000Z",
-   "wiki": "enwiki",
+   "event_id": "785fe2c2-f4db-4a0c-bec9-53e6fafeb71d",
+   "event_ts": "2026-11-28T17:01:25.816000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Media needing categories as of 28 November 2026",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9151dd77-8dc6-4cc1-9a38-ac54b7fe6699",
+   "event_ts": "2026-11-28T17:02:40.840000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Timelaea maculata 46727229.jpg",
+   "is_bot": false,
+   "length_old": 433,
+   "length_new": 638
+  },
+  {
+   "event_id": "cad41565-66e0-4ea2-a877-c65194da101c",
+   "event_ts": "2026-11-28T17:02:44.725000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "2007\u201308 Borussia Dortmund season",
-   "is_bot": true,
-   "length_old": 6341,
-   "length_new": 6345
+   "title": "Q60785097",
+   "is_bot": false,
+   "length_old": 26326,
+   "length_new": 27206
+  },
+  {
+   "event_id": "ea0e56e0-b756-4087-a90a-a58ce3252f5c",
+   "event_ts": "2026-11-28T17:02:09.196000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:To the most reverend fathers in God, William ... 1685-1686 (IA bim early-english-books-1641-1700 to-the-most-reverend-fat james-ii-king-of-englan 1685-1686).pdf",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "48fd031e-9da6-40d6-9e48-3ba30db1c24e",
+   "event_ts": "2026-11-28T17:01:12.782000Z",
+   "wiki": "hewiki",
+   "change_type": "edit",
+   "namespace": 1,
+   "title": "\u05e9\u05d9\u05d7\u05d4:\u05e0\u05d9\u05e8\u05d9\u05ea \u05e9\u05dc\u05d5-\u05db\u05dc\u05d9\u05e4\u05d0",
+   "is_bot": false,
+   "length_old": 5150,
+   "length_new": 5807
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3905,
+   "observed": 5111,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3905,
-    "silver": 3905,
+    "bronze": 5111,
+    "silver": 5111,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2292,
-    "gold_edits": 2292
+    "silver_edits": 2340,
+    "gold_edits": 2340
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2292,
-  "bot_share": 0.5384,
+  "edits": 2340,
+  "bot_share": 0.4265,
   "top_wikis": [
    {
-    "wiki": "enwiki",
-    "edits": 730
-   },
-   {
     "wiki": "commonswiki",
-    "edits": 419
+    "edits": 746
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 322
+    "edits": 452
    },
    {
-    "wiki": "ruwiktionary",
-    "edits": 103
+    "wiki": "enwiki",
+    "edits": 213
    },
    {
     "wiki": "zhwikisource",
-    "edits": 99
+    "edits": 112
+   },
+   {
+    "wiki": "ruwiktionary",
+    "edits": 104
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q132471786",
+    "title": "Q796340",
+    "edits": 19
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142322761",
     "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q2940491",
+    "title": "Q75641462",
+    "edits": 7
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "Category:Little Godstow Bridge",
     "edits": 5
    },
    {
-    "wiki": "aswiki",
-    "title": "\u09a8\u09cb\u09b9",
-    "edits": 4
-   },
-   {
-    "wiki": "enwiki",
-    "title": "2026\u201327 Southampton F.C. season",
-    "edits": 4
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q137776754",
-    "edits": 4
+    "wiki": "plwiki",
+    "title": "Dyskusja:Obraz Matki Bo\u017cej Bolesnej z Czarnego Potoku",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 36806,
-  "silver.recentchange": 36806,
+  "bronze.recentchange": 37632,
+  "silver.recentchange": 37632,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 716,
+  "gold.edits_per_wiki_hour": 709,
   "gold.bot_share_hour": 9,
   "gold.top_pages_hour": 90,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46124463559"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46168128793"
  },
  "schema_version": 1
 }

@@ -1,0 +1,410 @@
+{
+ "run_id": "20261128T170050Z",
+ "trigger": "schedule",
+ "started_at": "2026-11-28T17:00:50Z",
+ "status": "passed",
+ "finished_at": "2026-11-28T17:05:11Z",
+ "duration_s": 261.15,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.4,
+  "events": 5111,
+  "bytes": 6574016,
+  "window_start": "2026-11-28T17:00:51Z",
+  "window_end": "2026-11-28T17:02:50Z"
+ },
+ "partitions": [
+  "2026-11-28T17"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-11-28T17:00:50Z",
+   "duration_s": 120.37,
+   "rows_in": null,
+   "rows_out": 5111,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-11-28T17:02:51Z",
+   "duration_s": 15.68,
+   "rows_in": 5111,
+   "rows_out": 5111,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-11-28T17"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-11-28T17:03:06Z",
+   "duration_s": 0.21,
+   "rows_in": 5111,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-11-28T17:03:06Z",
+   "duration_s": 10.44,
+   "rows_in": 5111,
+   "rows_out": 5111,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-11-28T17:03:17Z",
+   "duration_s": 13.34,
+   "rows_in": 5111,
+   "rows_out": 91,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 80,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-11-28T17:03:30Z",
+   "duration_s": 3.18,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-11-28T17:03:33Z",
+   "duration_s": 97.94,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 8668,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5111,
+  "bronze": 5111,
+  "silver": 5111,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "2ec55634-a38b-4049-909d-6f1fcba1cee4",
+   "event_ts": "2026-11-28T17:01:54.568000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Greenwood Cemetery, Atlanta, Jewish section - 1150.jpg",
+   "is_bot": false,
+   "length_old": 383,
+   "length_new": 1570
+  },
+  {
+   "event_id": "5d4e5b3e-136a-4309-ba41-4a0cb3952e5b",
+   "event_ts": "2026-11-28T17:01:32.023000Z",
+   "wiki": "enwiktionary",
+   "change_type": "new",
+   "namespace": 14,
+   "title": "Category:Rhymes:Bulgarian/\u0254kio",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 12
+  },
+  {
+   "event_id": "337ba066-56bf-4191-8f37-c1b01bb9561d",
+   "event_ts": "2026-11-28T17:01:50.222000Z",
+   "wiki": "itwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Benno Albrecht",
+   "is_bot": false,
+   "length_old": 28436,
+   "length_new": 28269
+  },
+  {
+   "event_id": "0f74cc32-cf45-486d-9f3e-a1b0089dc0cb",
+   "event_ts": "2026-11-28T17:01:12.298000Z",
+   "wiki": "ptwikiquote",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Tancredo Neves",
+   "is_bot": false,
+   "length_old": 1705,
+   "length_new": 8883
+  },
+  {
+   "event_id": "dd027988-681e-4e62-a5eb-055ce85f5e5d",
+   "event_ts": "2026-11-28T17:01:04.492000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:All articles with vague or ambiguous time",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "97e5fdd4-b147-483a-bd24-233942c6bf31",
+   "event_ts": "2026-11-28T17:02:22.340000Z",
+   "wiki": "arwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0635\u0628\u062d\u064a \u0627\u0644\u0633\u0627\u0645\u0631\u0627\u0626\u064a",
+   "is_bot": true,
+   "length_old": 22234,
+   "length_new": 22434
+  },
+  {
+   "event_id": "82860690-e448-4225-b2bb-9a3bda8be17e",
+   "event_ts": "2026-11-28T17:01:49.135000Z",
+   "wiki": "jawiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u30ab\u30c6\u30b4\u30ea:\u30ed\u30b7\u30a2\u8a9e 4\u97f3\u7bc0\u8a9e",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "785fe2c2-f4db-4a0c-bec9-53e6fafeb71d",
+   "event_ts": "2026-11-28T17:01:25.816000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Media needing categories as of 28 November 2026",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9151dd77-8dc6-4cc1-9a38-ac54b7fe6699",
+   "event_ts": "2026-11-28T17:02:40.840000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Timelaea maculata 46727229.jpg",
+   "is_bot": false,
+   "length_old": 433,
+   "length_new": 638
+  },
+  {
+   "event_id": "cad41565-66e0-4ea2-a877-c65194da101c",
+   "event_ts": "2026-11-28T17:02:44.725000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q60785097",
+   "is_bot": false,
+   "length_old": 26326,
+   "length_new": 27206
+  },
+  {
+   "event_id": "ea0e56e0-b756-4087-a90a-a58ce3252f5c",
+   "event_ts": "2026-11-28T17:02:09.196000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:To the most reverend fathers in God, William ... 1685-1686 (IA bim early-english-books-1641-1700 to-the-most-reverend-fat james-ii-king-of-englan 1685-1686).pdf",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "48fd031e-9da6-40d6-9e48-3ba30db1c24e",
+   "event_ts": "2026-11-28T17:01:12.782000Z",
+   "wiki": "hewiki",
+   "change_type": "edit",
+   "namespace": 1,
+   "title": "\u05e9\u05d9\u05d7\u05d4:\u05e0\u05d9\u05e8\u05d9\u05ea \u05e9\u05dc\u05d5-\u05db\u05dc\u05d9\u05e4\u05d0",
+   "is_bot": false,
+   "length_old": 5150,
+   "length_new": 5807
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5111,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5111,
+    "silver": 5111,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2340,
+    "gold_edits": 2340
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2340,
+  "bot_share": 0.4265,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 746
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 452
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 213
+   },
+   {
+    "wiki": "zhwikisource",
+    "edits": 112
+   },
+   {
+    "wiki": "ruwiktionary",
+    "edits": 104
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q796340",
+    "edits": 19
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142322761",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q75641462",
+    "edits": 7
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "Category:Little Godstow Bridge",
+    "edits": 5
+   },
+   {
+    "wiki": "plwiki",
+    "title": "Dyskusja:Obraz Matki Bo\u017cej Bolesnej z Czarnego Potoku",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 37632,
+  "silver.recentchange": 37632,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 709,
+  "gold.bot_share_hour": 9,
+  "gold.top_pages_hour": 90,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46168128793"
+ },
+ "schema_version": 1
+}
