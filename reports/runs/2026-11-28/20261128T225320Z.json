@@ -1,0 +1,410 @@
+{
+ "run_id": "20261128T225320Z",
+ "trigger": "schedule",
+ "started_at": "2026-11-28T22:53:20Z",
+ "status": "passed",
+ "finished_at": "2026-11-28T22:57:31Z",
+ "duration_s": 250.46,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 4899,
+  "bytes": 6348052,
+  "window_start": "2026-11-28T22:53:21Z",
+  "window_end": "2026-11-28T22:55:20Z"
+ },
+ "partitions": [
+  "2026-11-28T22"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-11-28T22:53:20Z",
+   "duration_s": 120.0,
+   "rows_in": null,
+   "rows_out": 4899,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-11-28T22:55:20Z",
+   "duration_s": 12.02,
+   "rows_in": 4899,
+   "rows_out": 4899,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-11-28T22"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-11-28T22:55:32Z",
+   "duration_s": 0.29,
+   "rows_in": 4899,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-11-28T22:55:32Z",
+   "duration_s": 8.23,
+   "rows_in": 4899,
+   "rows_out": 4899,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-11-28T22:55:41Z",
+   "duration_s": 9.86,
+   "rows_in": 4899,
+   "rows_out": 86,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 75,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-11-28T22:55:51Z",
+   "duration_s": 3.38,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-11-28T22:55:54Z",
+   "duration_s": 96.68,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 8824,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4899,
+  "bronze": 4899,
+  "silver": 4899,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "6f99c2d8-8278-4332-a000-07c39e525a3f",
+   "event_ts": "2026-11-28T22:55:03.341000Z",
+   "wiki": "mxwikimedia",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Pronunciamiento com\u00fan ante la propuesta de reforma a la LFMZAAH (2026)",
+   "is_bot": false,
+   "length_old": 38008,
+   "length_new": 38171
+  },
+  {
+   "event_id": "80bc2f51-2607-423e-9b85-bc423f6aef25",
+   "event_ts": "2026-11-28T22:54:31.454000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u672a\u6821\u5bf9",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "eab19e0e-03b2-4c59-8e51-b4b906ad34d9",
+   "event_ts": "2026-11-28T22:54:05.190000Z",
+   "wiki": "enwiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "Adelin",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e0431ce6-7775-4553-b3ae-471cb1f99729",
+   "event_ts": "2026-11-28T22:53:56.257000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q6801150",
+   "is_bot": false,
+   "length_old": 25276,
+   "length_new": 26524
+  },
+  {
+   "event_id": "1f085b5f-8b9c-4396-ba5a-d275d95efe85",
+   "event_ts": "2026-11-28T22:54:01.815000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q7222293",
+   "is_bot": false,
+   "length_old": 15709,
+   "length_new": 15874
+  },
+  {
+   "event_id": "ee717591-3279-41d7-bb2c-d54aae53bc29",
+   "event_ts": "2026-11-28T22:54:13.253000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:ISO 14579.png",
+   "is_bot": true,
+   "length_old": 3090,
+   "length_new": 5460
+  },
+  {
+   "event_id": "b47f5b6e-204c-468c-bf63-a0dbf7a7e8db",
+   "event_ts": "2026-11-28T22:55:04.637000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q109416940",
+   "is_bot": false,
+   "length_old": 4639,
+   "length_new": 5720
+  },
+  {
+   "event_id": "02cc8d4a-d6ec-444c-8ec9-be8ebe7b759e",
+   "event_ts": "2026-11-28T22:54:56.943000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages using the DynamicPageList extension",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "62afed6a-b787-4ce7-bab9-01fc4fbafe24",
+   "event_ts": "2026-11-28T22:55:11.490000Z",
+   "wiki": "arwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u0627\u0646\u062d\u0644\u0627\u0644\u0627\u062a \u0627\u0644\u0642\u0631\u0646 14 \u0641\u064a \u0622\u0633\u064a\u0627",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "59731370-200d-4a62-891d-b3e50dfb1162",
+   "event_ts": "2026-11-28T22:53:23.741000Z",
+   "wiki": "plwikisource",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Nie wm\u00f3wisz w mi\u0119, a cho\u0107by\u015b i wm\u00f3wie\u0142",
+   "is_bot": false,
+   "length_old": 893,
+   "length_new": 934
+  },
+  {
+   "event_id": "f61fc089-ced6-4a32-9139-e21520813eee",
+   "event_ts": "2026-11-28T22:54:44.320000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Cannabis in Colorado",
+   "is_bot": true,
+   "length_old": 38139,
+   "length_new": 38303
+  },
+  {
+   "event_id": "737a9de3-b135-4b2d-b0c7-0ab67a6e9ec6",
+   "event_ts": "2026-11-28T22:53:23.614000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Federal Senate of Brazil, 26 November 2026",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4899,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4899,
+    "silver": 4899,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2522,
+    "gold_edits": 2522
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2522,
+  "bot_share": 0.5397,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 667
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 479
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 379
+   },
+   {
+    "wiki": "enwiktionary",
+    "edits": 178
+   },
+   {
+    "wiki": "zhwikisource",
+    "edits": 111
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q1912916",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q42729483",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q6809709",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q109416940",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142326658",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 38167,
+  "silver.recentchange": 38167,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 699,
+  "gold.bot_share_hour": 9,
+  "gold.top_pages_hour": 90,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46198827809"
+ },
+ "schema_version": 1
+}

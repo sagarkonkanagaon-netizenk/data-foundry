@@ -1,52 +1,52 @@
 {
- "run_id": "20261128T170050Z",
+ "run_id": "20261128T225320Z",
  "trigger": "schedule",
- "started_at": "2026-11-28T17:00:50Z",
+ "started_at": "2026-11-28T22:53:20Z",
  "status": "passed",
- "finished_at": "2026-11-28T17:05:11Z",
- "duration_s": 261.15,
+ "finished_at": "2026-11-28T22:57:31Z",
+ "duration_s": 250.46,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.4,
-  "events": 5111,
-  "bytes": 6574016,
-  "window_start": "2026-11-28T17:00:51Z",
-  "window_end": "2026-11-28T17:02:50Z"
+  "sample_seconds": 120.0,
+  "events": 4899,
+  "bytes": 6348052,
+  "window_start": "2026-11-28T22:53:21Z",
+  "window_end": "2026-11-28T22:55:20Z"
  },
  "partitions": [
-  "2026-11-28T17"
+  "2026-11-28T22"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-11-28T17:00:50Z",
-   "duration_s": 120.37,
+   "started_at": "2026-11-28T22:53:20Z",
+   "duration_s": 120.0,
    "rows_in": null,
-   "rows_out": 5111,
+   "rows_out": 4899,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-11-28T17:02:51Z",
-   "duration_s": 15.68,
-   "rows_in": 5111,
-   "rows_out": 5111,
+   "started_at": "2026-11-28T22:55:20Z",
+   "duration_s": 12.02,
+   "rows_in": 4899,
+   "rows_out": 4899,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-11-28T17"
+     "2026-11-28T22"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-11-28T17:03:06Z",
-   "duration_s": 0.21,
-   "rows_in": 5111,
+   "started_at": "2026-11-28T22:55:32Z",
+   "duration_s": 0.29,
+   "rows_in": 4899,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-11-28T17:03:06Z",
-   "duration_s": 10.44,
-   "rows_in": 5111,
-   "rows_out": 5111,
+   "started_at": "2026-11-28T22:55:32Z",
+   "duration_s": 8.23,
+   "rows_in": 4899,
+   "rows_out": 4899,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-11-28T17:03:17Z",
-   "duration_s": 13.34,
-   "rows_in": 5111,
-   "rows_out": 91,
+   "started_at": "2026-11-28T22:55:41Z",
+   "duration_s": 9.86,
+   "rows_in": 4899,
+   "rows_out": 86,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 80,
+     "gold.edits_per_wiki_hour": 75,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-11-28T17:03:30Z",
-   "duration_s": 3.18,
+   "started_at": "2026-11-28T22:55:51Z",
+   "duration_s": 3.38,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-11-28T17:03:33Z",
-   "duration_s": 97.94,
+   "started_at": "2026-11-28T22:55:54Z",
+   "duration_s": 96.68,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8668,
+    "rows_deleted": 8824,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 5111,
-  "bronze": 5111,
-  "silver": 5111,
+  "landed": 4899,
+  "bronze": 4899,
+  "silver": 4899,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "2ec55634-a38b-4049-909d-6f1fcba1cee4",
-   "event_ts": "2026-11-28T17:01:54.568000Z",
-   "wiki": "commonswiki",
+   "event_id": "6f99c2d8-8278-4332-a000-07c39e525a3f",
+   "event_ts": "2026-11-28T22:55:03.341000Z",
+   "wiki": "mxwikimedia",
    "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Greenwood Cemetery, Atlanta, Jewish section - 1150.jpg",
+   "namespace": 0,
+   "title": "Pronunciamiento com\u00fan ante la propuesta de reforma a la LFMZAAH (2026)",
    "is_bot": false,
-   "length_old": 383,
-   "length_new": 1570
+   "length_old": 38008,
+   "length_new": 38171
   },
   {
-   "event_id": "5d4e5b3e-136a-4309-ba41-4a0cb3952e5b",
-   "event_ts": "2026-11-28T17:01:32.023000Z",
-   "wiki": "enwiktionary",
-   "change_type": "new",
+   "event_id": "80bc2f51-2607-423e-9b85-bc423f6aef25",
+   "event_ts": "2026-11-28T22:54:31.454000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Rhymes:Bulgarian/\u0254kio",
+   "title": "Category:\u672a\u6821\u5bf9",
    "is_bot": true,
    "length_old": null,
-   "length_new": 12
+   "length_new": null
   },
   {
-   "event_id": "337ba066-56bf-4191-8f37-c1b01bb9561d",
-   "event_ts": "2026-11-28T17:01:50.222000Z",
-   "wiki": "itwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Benno Albrecht",
-   "is_bot": false,
-   "length_old": 28436,
-   "length_new": 28269
-  },
-  {
-   "event_id": "0f74cc32-cf45-486d-9f3e-a1b0089dc0cb",
-   "event_ts": "2026-11-28T17:01:12.298000Z",
-   "wiki": "ptwikiquote",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Tancredo Neves",
-   "is_bot": false,
-   "length_old": 1705,
-   "length_new": 8883
-  },
-  {
-   "event_id": "dd027988-681e-4e62-a5eb-055ce85f5e5d",
-   "event_ts": "2026-11-28T17:01:04.492000Z",
+   "event_id": "eab19e0e-03b2-4c59-8e51-b4b906ad34d9",
+   "event_ts": "2026-11-28T22:54:05.190000Z",
    "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:All articles with vague or ambiguous time",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "97e5fdd4-b147-483a-bd24-233942c6bf31",
-   "event_ts": "2026-11-28T17:02:22.340000Z",
-   "wiki": "arwiki",
-   "change_type": "edit",
+   "change_type": "log",
    "namespace": 0,
-   "title": "\u0635\u0628\u062d\u064a \u0627\u0644\u0633\u0627\u0645\u0631\u0627\u0626\u064a",
-   "is_bot": true,
-   "length_old": 22234,
-   "length_new": 22434
-  },
-  {
-   "event_id": "82860690-e448-4225-b2bb-9a3bda8be17e",
-   "event_ts": "2026-11-28T17:01:49.135000Z",
-   "wiki": "jawiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u30ab\u30c6\u30b4\u30ea:\u30ed\u30b7\u30a2\u8a9e 4\u97f3\u7bc0\u8a9e",
+   "title": "Adelin",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "785fe2c2-f4db-4a0c-bec9-53e6fafeb71d",
-   "event_ts": "2026-11-28T17:01:25.816000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Media needing categories as of 28 November 2026",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9151dd77-8dc6-4cc1-9a38-ac54b7fe6699",
-   "event_ts": "2026-11-28T17:02:40.840000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Timelaea maculata 46727229.jpg",
-   "is_bot": false,
-   "length_old": 433,
-   "length_new": 638
-  },
-  {
-   "event_id": "cad41565-66e0-4ea2-a877-c65194da101c",
-   "event_ts": "2026-11-28T17:02:44.725000Z",
+   "event_id": "e0431ce6-7775-4553-b3ae-471cb1f99729",
+   "event_ts": "2026-11-28T22:53:56.257000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q60785097",
+   "title": "Q6801150",
    "is_bot": false,
-   "length_old": 26326,
-   "length_new": 27206
+   "length_old": 25276,
+   "length_new": 26524
   },
   {
-   "event_id": "ea0e56e0-b756-4087-a90a-a58ce3252f5c",
-   "event_ts": "2026-11-28T17:02:09.196000Z",
+   "event_id": "1f085b5f-8b9c-4396-ba5a-d275d95efe85",
+   "event_ts": "2026-11-28T22:54:01.815000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q7222293",
+   "is_bot": false,
+   "length_old": 15709,
+   "length_new": 15874
+  },
+  {
+   "event_id": "ee717591-3279-41d7-bb2c-d54aae53bc29",
+   "event_ts": "2026-11-28T22:54:13.253000Z",
    "wiki": "commonswiki",
-   "change_type": "log",
+   "change_type": "edit",
    "namespace": 6,
-   "title": "File:To the most reverend fathers in God, William ... 1685-1686 (IA bim early-english-books-1641-1700 to-the-most-reverend-fat james-ii-king-of-englan 1685-1686).pdf",
+   "title": "File:ISO 14579.png",
+   "is_bot": true,
+   "length_old": 3090,
+   "length_new": 5460
+  },
+  {
+   "event_id": "b47f5b6e-204c-468c-bf63-a0dbf7a7e8db",
+   "event_ts": "2026-11-28T22:55:04.637000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q109416940",
+   "is_bot": false,
+   "length_old": 4639,
+   "length_new": 5720
+  },
+  {
+   "event_id": "02cc8d4a-d6ec-444c-8ec9-be8ebe7b759e",
+   "event_ts": "2026-11-28T22:54:56.943000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages using the DynamicPageList extension",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "62afed6a-b787-4ce7-bab9-01fc4fbafe24",
+   "event_ts": "2026-11-28T22:55:11.490000Z",
+   "wiki": "arwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u0627\u0646\u062d\u0644\u0627\u0644\u0627\u062a \u0627\u0644\u0642\u0631\u0646 14 \u0641\u064a \u0622\u0633\u064a\u0627",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "48fd031e-9da6-40d6-9e48-3ba30db1c24e",
-   "event_ts": "2026-11-28T17:01:12.782000Z",
-   "wiki": "hewiki",
+   "event_id": "59731370-200d-4a62-891d-b3e50dfb1162",
+   "event_ts": "2026-11-28T22:53:23.741000Z",
+   "wiki": "plwikisource",
    "change_type": "edit",
-   "namespace": 1,
-   "title": "\u05e9\u05d9\u05d7\u05d4:\u05e0\u05d9\u05e8\u05d9\u05ea \u05e9\u05dc\u05d5-\u05db\u05dc\u05d9\u05e4\u05d0",
+   "namespace": 0,
+   "title": "Nie wm\u00f3wisz w mi\u0119, a cho\u0107by\u015b i wm\u00f3wie\u0142",
    "is_bot": false,
-   "length_old": 5150,
-   "length_new": 5807
+   "length_old": 893,
+   "length_new": 934
+  },
+  {
+   "event_id": "f61fc089-ced6-4a32-9139-e21520813eee",
+   "event_ts": "2026-11-28T22:54:44.320000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Cannabis in Colorado",
+   "is_bot": true,
+   "length_old": 38139,
+   "length_new": 38303
+  },
+  {
+   "event_id": "737a9de3-b135-4b2d-b0c7-0ab67a6e9ec6",
+   "event_ts": "2026-11-28T22:53:23.614000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Federal Senate of Brazil, 26 November 2026",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 5111,
+   "observed": 4899,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 5111,
-    "silver": 5111,
+    "bronze": 4899,
+    "silver": 4899,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2340,
-    "gold_edits": 2340
+    "silver_edits": 2522,
+    "gold_edits": 2522
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2340,
-  "bot_share": 0.4265,
+  "edits": 2522,
+  "bot_share": 0.5397,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 746
+    "edits": 667
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 452
+    "edits": 479
    },
    {
     "wiki": "enwiki",
-    "edits": 213
+    "edits": 379
+   },
+   {
+    "wiki": "enwiktionary",
+    "edits": 178
    },
    {
     "wiki": "zhwikisource",
-    "edits": 112
-   },
-   {
-    "wiki": "ruwiktionary",
-    "edits": 104
+    "edits": 111
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q796340",
-    "edits": 19
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142322761",
+    "title": "Q1912916",
     "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q75641462",
-    "edits": 7
+    "title": "Q42729483",
+    "edits": 6
    },
    {
-    "wiki": "commonswiki",
-    "title": "Category:Little Godstow Bridge",
+    "wiki": "wikidatawiki",
+    "title": "Q6809709",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q109416940",
     "edits": 5
    },
    {
-    "wiki": "plwiki",
-    "title": "Dyskusja:Obraz Matki Bo\u017cej Bolesnej z Czarnego Potoku",
+    "wiki": "wikidatawiki",
+    "title": "Q142326658",
     "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 37632,
-  "silver.recentchange": 37632,
+  "bronze.recentchange": 38167,
+  "silver.recentchange": 38167,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 709,
+  "gold.edits_per_wiki_hour": 699,
   "gold.bot_share_hour": 9,
   "gold.top_pages_hour": 90,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46168128793"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46198827809"
  },
  "schema_version": 1
 }
