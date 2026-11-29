@@ -1,52 +1,52 @@
 {
- "run_id": "20261128T225320Z",
+ "run_id": "20261129T035019Z",
  "trigger": "schedule",
- "started_at": "2026-11-28T22:53:20Z",
+ "started_at": "2026-11-29T03:50:19Z",
  "status": "passed",
- "finished_at": "2026-11-28T22:57:31Z",
- "duration_s": 250.46,
+ "finished_at": "2026-11-29T03:54:09Z",
+ "duration_s": 230.07,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 4899,
-  "bytes": 6348052,
-  "window_start": "2026-11-28T22:53:21Z",
-  "window_end": "2026-11-28T22:55:20Z"
+  "events": 3217,
+  "bytes": 4117098,
+  "window_start": "2026-11-29T03:50:20Z",
+  "window_end": "2026-11-29T03:52:19Z"
  },
  "partitions": [
-  "2026-11-28T22"
+  "2026-11-29T03"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-11-28T22:53:20Z",
-   "duration_s": 120.0,
+   "started_at": "2026-11-29T03:50:19Z",
+   "duration_s": 120.05,
    "rows_in": null,
-   "rows_out": 4899,
+   "rows_out": 3217,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-11-28T22:55:20Z",
-   "duration_s": 12.02,
-   "rows_in": 4899,
-   "rows_out": 4899,
+   "started_at": "2026-11-29T03:52:19Z",
+   "duration_s": 9.37,
+   "rows_in": 3217,
+   "rows_out": 3217,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-11-28T22"
+     "2026-11-29T03"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-11-28T22:55:32Z",
-   "duration_s": 0.29,
-   "rows_in": 4899,
+   "started_at": "2026-11-29T03:52:29Z",
+   "duration_s": 0.09,
+   "rows_in": 3217,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-11-28T22:55:32Z",
-   "duration_s": 8.23,
-   "rows_in": 4899,
-   "rows_out": 4899,
+   "started_at": "2026-11-29T03:52:29Z",
+   "duration_s": 6.3,
+   "rows_in": 3217,
+   "rows_out": 3217,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-11-28T22:55:41Z",
-   "duration_s": 9.86,
-   "rows_in": 4899,
-   "rows_out": 86,
+   "started_at": "2026-11-29T03:52:35Z",
+   "duration_s": 7.56,
+   "rows_in": 3217,
+   "rows_out": 72,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 75,
+     "gold.edits_per_wiki_hour": 61,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-11-28T22:55:51Z",
-   "duration_s": 3.38,
+   "started_at": "2026-11-29T03:52:43Z",
+   "duration_s": 2.5,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-11-28T22:55:54Z",
-   "duration_s": 96.68,
+   "started_at": "2026-11-29T03:52:45Z",
+   "duration_s": 84.2,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8824,
+    "rows_deleted": 6942,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4899,
-  "bronze": 4899,
-  "silver": 4899,
+  "landed": 3217,
+  "bronze": 3217,
+  "silver": 3217,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "6f99c2d8-8278-4332-a000-07c39e525a3f",
-   "event_ts": "2026-11-28T22:55:03.341000Z",
-   "wiki": "mxwikimedia",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Pronunciamiento com\u00fan ante la propuesta de reforma a la LFMZAAH (2026)",
-   "is_bot": false,
-   "length_old": 38008,
-   "length_new": 38171
+   "event_id": "ab078c64-f142-4731-b9f9-5b71b8e2b8dd",
+   "event_ts": "2026-11-29T03:50:27.851000Z",
+   "wiki": "ttwiki",
+   "change_type": "new",
+   "namespace": 1,
+   "title": "\u0411\u04d9\u0445\u04d9\u0441:\u0421\u0438\u043d\u043a\u043e \u0434\u0435 \u0410\u0431\u0440\u0438\u043b (\u0423\u0440\u0443\u0430\u0447\u0438)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 36
   },
   {
-   "event_id": "80bc2f51-2607-423e-9b85-bc423f6aef25",
-   "event_ts": "2026-11-28T22:54:31.454000Z",
-   "wiki": "zhwikisource",
+   "event_id": "53436d38-e4a8-4522-864b-25e082448915",
+   "event_ts": "2026-11-29T03:51:58.467000Z",
+   "wiki": "simplewiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "List of Blue Sky Studios productions",
+   "is_bot": false,
+   "length_old": 5517,
+   "length_new": 5550
+  },
+  {
+   "event_id": "57ddfc6c-68dc-4b91-92e3-32fd2091955f",
+   "event_ts": "2026-11-29T03:51:55.278000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:\u672a\u6821\u5bf9",
+   "title": "Category:Large images",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "eab19e0e-03b2-4c59-8e51-b4b906ad34d9",
-   "event_ts": "2026-11-28T22:54:05.190000Z",
-   "wiki": "enwiki",
-   "change_type": "log",
+   "event_id": "26d2b9a7-1994-4846-96b7-d6aada12b876",
+   "event_ts": "2026-11-29T03:50:21.390000Z",
+   "wiki": "eswiki",
+   "change_type": "edit",
    "namespace": 0,
-   "title": "Adelin",
+   "title": "El Monumental... va",
+   "is_bot": false,
+   "length_old": 8658,
+   "length_new": 8655
+  },
+  {
+   "event_id": "c6fa9619-7128-44e9-b28f-c9ca807b6839",
+   "event_ts": "2026-11-29T03:51:58.822000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Malkhaz Akishbaia",
+   "is_bot": true,
+   "length_old": 5517,
+   "length_new": 5508
+  },
+  {
+   "event_id": "1972a8d3-fce0-4582-93fc-83bfbf5498a2",
+   "event_ts": "2026-11-29T03:51:07.969000Z",
+   "wiki": "ruwiktionary",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u043f\u0440\u043e\u0442\u0438\u0432\u0443\u043f\u043e\u043b\u0430\u0433\u0430\u0432\u0448\u0438\u0441\u044c",
+   "is_bot": true,
+   "length_old": 4459,
+   "length_new": 4472
+  },
+  {
+   "event_id": "143c66c8-ca0e-4cf5-8cac-3ac1696b21c1",
+   "event_ts": "2026-11-29T03:51:42.396000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Template Unknown (author)",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "e0431ce6-7775-4553-b3ae-471cb1f99729",
-   "event_ts": "2026-11-28T22:53:56.257000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q6801150",
+   "event_id": "7b2b7249-ceae-46b0-9ad4-10bec00406f1",
+   "event_ts": "2026-11-29T03:52:16.870000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-BY-4.0",
    "is_bot": false,
-   "length_old": 25276,
-   "length_new": 26524
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "1f085b5f-8b9c-4396-ba5a-d275d95efe85",
-   "event_ts": "2026-11-28T22:54:01.815000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q7222293",
-   "is_bot": false,
-   "length_old": 15709,
-   "length_new": 15874
-  },
-  {
-   "event_id": "ee717591-3279-41d7-bb2c-d54aae53bc29",
-   "event_ts": "2026-11-28T22:54:13.253000Z",
+   "event_id": "0c1cf965-586a-4589-b25f-e5af3086718b",
+   "event_ts": "2026-11-29T03:51:19.077000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:ISO 14579.png",
+   "title": "File:Prophetae minores cum glossa ordinaria. - btv1b10039054j (185 of 187).jpg",
    "is_bot": true,
-   "length_old": 3090,
-   "length_new": 5460
+   "length_old": 4467,
+   "length_new": 4482
   },
   {
-   "event_id": "b47f5b6e-204c-468c-bf63-a0dbf7a7e8db",
-   "event_ts": "2026-11-28T22:55:04.637000Z",
+   "event_id": "d39751b9-5269-4c49-8a92-8fbe6d96c493",
+   "event_ts": "2026-11-29T03:51:47.889000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q109416940",
+   "title": "Q138684005",
    "is_bot": false,
-   "length_old": 4639,
-   "length_new": 5720
+   "length_old": 4966,
+   "length_new": 5382
   },
   {
-   "event_id": "02cc8d4a-d6ec-444c-8ec9-be8ebe7b759e",
-   "event_ts": "2026-11-28T22:54:56.943000Z",
-   "wiki": "enwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Pages using the DynamicPageList extension",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "62afed6a-b787-4ce7-bab9-01fc4fbafe24",
-   "event_ts": "2026-11-28T22:55:11.490000Z",
-   "wiki": "arwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u062a\u0635\u0646\u064a\u0641:\u0627\u0646\u062d\u0644\u0627\u0644\u0627\u062a \u0627\u0644\u0642\u0631\u0646 14 \u0641\u064a \u0622\u0633\u064a\u0627",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "59731370-200d-4a62-891d-b3e50dfb1162",
-   "event_ts": "2026-11-28T22:53:23.741000Z",
-   "wiki": "plwikisource",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Nie wm\u00f3wisz w mi\u0119, a cho\u0107by\u015b i wm\u00f3wie\u0142",
-   "is_bot": false,
-   "length_old": 893,
-   "length_new": 934
-  },
-  {
-   "event_id": "f61fc089-ced6-4a32-9139-e21520813eee",
-   "event_ts": "2026-11-28T22:54:44.320000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Cannabis in Colorado",
-   "is_bot": true,
-   "length_old": 38139,
-   "length_new": 38303
-  },
-  {
-   "event_id": "737a9de3-b135-4b2d-b0c7-0ab67a6e9ec6",
-   "event_ts": "2026-11-28T22:53:23.614000Z",
+   "event_id": "3cde85b6-d39f-4161-b9ff-35ee21ecd482",
+   "event_ts": "2026-11-29T03:52:11.460000Z",
    "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Federal Senate of Brazil, 26 November 2026",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Wuppertal Ronsdorfer Talsperre 2014 115.JPG",
+   "is_bot": true,
+   "length_old": 7627,
+   "length_new": 8066
+  },
+  {
+   "event_id": "34836c9f-291c-4fbb-afb7-bf44bd32c105",
+   "event_ts": "2026-11-29T03:51:51.246000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Views of Halych 15.jpg",
+   "is_bot": true,
+   "length_old": 3074,
+   "length_new": 6834
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4899,
+   "observed": 3217,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4899,
-    "silver": 4899,
+    "bronze": 3217,
+    "silver": 3217,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2522,
-    "gold_edits": 2522
+    "silver_edits": 1989,
+    "gold_edits": 1989
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2522,
-  "bot_share": 0.5397,
+  "edits": 1989,
+  "bot_share": 0.5601,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 667
+    "edits": 510
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 479
+    "edits": 428
    },
    {
     "wiki": "enwiki",
-    "edits": 379
-   },
-   {
-    "wiki": "enwiktionary",
-    "edits": 178
+    "edits": 325
    },
    {
     "wiki": "zhwikisource",
-    "edits": 111
+    "edits": 115
+   },
+   {
+    "wiki": "ruwiktionary",
+    "edits": 107
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q1912916",
+    "title": "Q21597584",
     "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q42729483",
-    "edits": 6
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q6809709",
-    "edits": 6
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q109416940",
+    "title": "Q142316646",
     "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142326658",
+    "title": "Q142328642",
     "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142328644",
+    "edits": 5
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "Category:Sal Nistico",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 38167,
-  "silver.recentchange": 38167,
+  "bronze.recentchange": 37955,
+  "silver.recentchange": 37955,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 699,
+  "gold.edits_per_wiki_hour": 687,
   "gold.bot_share_hour": 9,
   "gold.top_pages_hour": 90,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46198827809"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46222105336"
  },
  "schema_version": 1
 }
