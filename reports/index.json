@@ -1,8 +1,27 @@
 {
  "schema_version": 1,
- "updated_at": "2026-11-30T03:35:33.435226+00:00",
+ "updated_at": "2026-11-30T15:51:55.912413+00:00",
  "keep_days": 30,
  "runs": [
+  {
+   "run_id": "20261130T155155Z",
+   "trigger": "schedule",
+   "status": "passed",
+   "started_at": "2026-11-30T15:51:55Z",
+   "duration_s": 223.18,
+   "partitions": [
+    "2026-11-30T15"
+   ],
+   "rows_in": 4181,
+   "rows_out": 4181,
+   "rejects": 0,
+   "duplicates": 0,
+   "dq_failed": 0,
+   "dq_warned": 0,
+   "schema_changes": 0,
+   "error": null,
+   "path": "runs/2026-11-30/20261130T155155Z.json"
+  },
   {
    "run_id": "20261130T033533Z",
    "trigger": "schedule",
