@@ -1,0 +1,410 @@
+{
+ "run_id": "20261201T070639Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-01T07:06:39Z",
+ "status": "passed",
+ "finished_at": "2026-12-01T07:10:56Z",
+ "duration_s": 256.63,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.2,
+  "events": 3372,
+  "bytes": 4559451,
+  "window_start": "2026-12-01T07:06:39Z",
+  "window_end": "2026-12-01T07:08:39Z"
+ },
+ "partitions": [
+  "2026-12-01T07"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-01T07:06:39Z",
+   "duration_s": 120.2,
+   "rows_in": null,
+   "rows_out": 3372,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-01T07:08:39Z",
+   "duration_s": 12.47,
+   "rows_in": 3372,
+   "rows_out": 3372,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-01T07"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-01T07:08:52Z",
+   "duration_s": 0.24,
+   "rows_in": 3372,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-01T07:08:52Z",
+   "duration_s": 9.15,
+   "rows_in": 3372,
+   "rows_out": 3372,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-01T07:09:01Z",
+   "duration_s": 10.52,
+   "rows_in": 3372,
+   "rows_out": 98,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 87,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-01T07:09:12Z",
+   "duration_s": 3.46,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-01T07:09:15Z",
+   "duration_s": 100.59,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 18679,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3372,
+  "bronze": 3372,
+  "silver": 3372,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "c92ae17b-d016-41f8-97b3-302bb81081d7",
+   "event_ts": "2026-12-01T07:06:41.411000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q104852054",
+   "is_bot": false,
+   "length_old": 15448,
+   "length_new": 15736
+  },
+  {
+   "event_id": "9ebc360c-b0dc-4801-801c-e8afcd5de8b7",
+   "event_ts": "2026-12-01T07:07:43.833000Z",
+   "wiki": "urwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0632\u0645\u0631\u06c1:\u0627\u0633\u0644\u0648\u0628 \u062d\u0648\u0627\u0644\u06c1 1 \u06a9\u0627 \u0627\u0646\u062a\u0638\u0627\u0645: \u063a\u06cc\u0631 \u0622\u0631\u06a9\u0627\u0626\u06cc\u0648 \u0634\u062f\u06c1 \u0631\u0648\u0627\u0628\u0637 \u067e\u0631 \u0645\u0634\u062a\u0645\u0644 \u062d\u0648\u0627\u0644\u06c1 \u062c\u0627\u062a",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "6030c3a5-27fd-4d3e-ab0e-d65d360628a3",
+   "event_ts": "2026-12-01T07:08:28.214000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:The Child Abduction and Custody (Parties to Conventions) (Amendment) Order 2020 (UKSI 2020-277 qp).pdf",
+   "is_bot": true,
+   "length_old": 1611,
+   "length_new": 4372
+  },
+  {
+   "event_id": "86ae03b1-558a-4802-bac4-0041974c121b",
+   "event_ts": "2026-12-01T07:07:23.929000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q5733025",
+   "is_bot": false,
+   "length_old": 21016,
+   "length_new": 21395
+  },
+  {
+   "event_id": "729b47b0-e93b-4d59-8f19-020846fb8841",
+   "event_ts": "2026-12-01T07:08:13.505000Z",
+   "wiki": "hrwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "Suradnik:Cybermb/Sto sam radio - Moto\u0161port",
+   "is_bot": false,
+   "length_old": 9503,
+   "length_new": 9591
+  },
+  {
+   "event_id": "9dbb8997-9b0b-4856-b398-74403dbd3b65",
+   "event_ts": "2026-12-01T07:07:25.072000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u672a\u6821\u5bf9",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5490cfeb-8ffe-4ca6-87b7-4617fa93c102",
+   "event_ts": "2026-12-01T07:08:16.769000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q101053736",
+   "is_bot": false,
+   "length_old": 15895,
+   "length_new": 15969
+  },
+  {
+   "event_id": "b2f94cc3-22ca-48bb-b97c-386c44312048",
+   "event_ts": "2026-12-01T07:07:37.739000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Self-published work missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "52147147-5724-4bb9-927e-ac2a999fb731",
+   "event_ts": "2026-12-01T07:08:23.963000Z",
+   "wiki": "zhwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u8de8\u8a9e\u8a00\u5b57\u6bcd",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a41b404f-4773-4ae6-8df1-28e4022bacdd",
+   "event_ts": "2026-12-01T07:07:11.428000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Nature of Tajikistan",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f981bc89-a58e-4d60-951a-c49236bd47fe",
+   "event_ts": "2026-12-01T07:06:46.550000Z",
+   "wiki": "labswiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Server Admin Log",
+   "is_bot": true,
+   "length_old": 1164309,
+   "length_new": 1164545
+  },
+  {
+   "event_id": "7a420ea2-2f68-434c-b3a8-263ae38f2244",
+   "event_ts": "2026-12-01T07:08:27.101000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:R\u00f4les de tailles et pi\u00e8ces relatives \u00e0 des impositions diverses. II \u00ab Bas pais d'Auvergne, \u00bb 1437 (fol. 1), 1438 (fol. 2), 1440-1441 (fol. 21), 1445 (fol. 59), 1458-1459 (fol. 75), 1467-1468 (fol.... - btv1b90635901 (162 of 444).jpg",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3372,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3372,
+    "silver": 3372,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 1959,
+    "gold_edits": 1959
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 1959,
+  "bot_share": 0.5079,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 639
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 348
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 288
+   },
+   {
+    "wiki": "zhwikisource",
+    "edits": 104
+   },
+   {
+    "wiki": "cewiki",
+    "edits": 49
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q1723250",
+    "edits": 18
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142346347",
+    "edits": 7
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Jay Alan Klein",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q31856479",
+    "edits": 6
+   },
+   {
+    "wiki": "mediawikiwiki",
+    "title": "Extension:Semantic Bundle/cs",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 36907,
+  "silver.recentchange": 36907,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 707,
+  "gold.bot_share_hour": 9,
+  "gold.top_pages_hour": 90,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/46595647580"
+ },
+ "schema_version": 1
+}
