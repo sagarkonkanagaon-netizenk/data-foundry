@@ -1,52 +1,52 @@
 {
- "run_id": "20261204T150826Z",
+ "run_id": "20261204T223848Z",
  "trigger": "schedule",
- "started_at": "2026-12-04T15:08:26Z",
+ "started_at": "2026-12-04T22:38:48Z",
  "status": "passed",
- "finished_at": "2026-12-04T15:12:48Z",
- "duration_s": 261.22,
+ "finished_at": "2026-12-04T22:41:13Z",
+ "duration_s": 144.6,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.3,
-  "events": 3734,
-  "bytes": 4802760,
-  "window_start": "2026-12-04T15:08:26Z",
-  "window_end": "2026-12-04T15:10:26Z"
+  "sample_seconds": 120.1,
+  "events": 4733,
+  "bytes": 5862107,
+  "window_start": "2026-12-04T22:38:49Z",
+  "window_end": "2026-12-04T22:40:48Z"
  },
  "partitions": [
-  "2026-12-04T15"
+  "2026-12-04T22"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-04T15:08:26Z",
-   "duration_s": 120.26,
+   "started_at": "2026-12-04T22:38:48Z",
+   "duration_s": 120.08,
    "rows_in": null,
-   "rows_out": 3734,
+   "rows_out": 4733,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-04T15:10:27Z",
-   "duration_s": 13.12,
-   "rows_in": 3734,
-   "rows_out": 3734,
+   "started_at": "2026-12-04T22:40:48Z",
+   "duration_s": 7.76,
+   "rows_in": 4733,
+   "rows_out": 4733,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-04T15"
+     "2026-12-04T22"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-04T15:10:40Z",
-   "duration_s": 0.24,
-   "rows_in": 3734,
+   "started_at": "2026-12-04T22:40:56Z",
+   "duration_s": 0.1,
+   "rows_in": 4733,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-04T15:10:40Z",
-   "duration_s": 8.64,
-   "rows_in": 3734,
-   "rows_out": 3734,
+   "started_at": "2026-12-04T22:40:56Z",
+   "duration_s": 5.66,
+   "rows_in": 4733,
+   "rows_out": 4733,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-04T15:10:49Z",
-   "duration_s": 11.29,
-   "rows_in": 3734,
-   "rows_out": 91,
+   "started_at": "2026-12-04T22:41:02Z",
+   "duration_s": 7.07,
+   "rows_in": 4733,
+   "rows_out": 79,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 80,
+     "gold.edits_per_wiki_hour": 68,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-04T15:11:00Z",
-   "duration_s": 3.72,
+   "started_at": "2026-12-04T22:41:09Z",
+   "duration_s": 2.33,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-04T15:11:04Z",
-   "duration_s": 103.96,
+   "started_at": "2026-12-04T22:41:11Z",
+   "duration_s": 1.6,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 6842,
+    "rows_deleted": 0,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3734,
-  "bronze": 3734,
-  "silver": 3734,
+  "landed": 4733,
+  "bronze": 4733,
+  "silver": 4733,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "2205a118-2ef4-42d8-bb68-f809e99ce24e",
-   "event_ts": "2026-12-04T15:09:25.441000Z",
-   "wiki": "vowiki",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "Fons Gemmel",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": 578
-  },
-  {
-   "event_id": "aa186851-6fad-42fa-95db-08208bdb5df4",
-   "event_ts": "2026-12-04T15:09:06.689000Z",
-   "wiki": "tawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0b92\u0b9a\u0bc2\u0bb0\u0bcd \u0bb5\u0bbe\u0ba9\u0bc2\u0bb0\u0bcd\u0ba4\u0bbf \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bae\u0bcd",
-   "is_bot": true,
-   "length_old": 7666,
-   "length_new": 7665
-  },
-  {
-   "event_id": "07d33e79-5f6f-47c8-9cc1-ab4875f1254c",
-   "event_ts": "2026-12-04T15:09:01.161000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Arch bridges in Scotland",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "0781b98f-6625-4f2c-9bb8-c9798a414d7a",
-   "event_ts": "2026-12-04T15:08:52.532000Z",
-   "wiki": "mgwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "732d36d7-0842-4be3-a918-630c89134734",
-   "event_ts": "2026-12-04T15:09:08.917000Z",
+   "event_id": "9e85d499-3af2-4cea-b3d0-8600fe5121fe",
+   "event_ts": "2026-12-04T22:39:59.577000Z",
    "wiki": "wikidatawiki",
-   "change_type": "edit",
+   "change_type": "log",
    "namespace": 0,
-   "title": "Q119019571",
-   "is_bot": false,
-   "length_old": 22507,
-   "length_new": 22827
-  },
-  {
-   "event_id": "91184657-e089-4c29-a338-04bd1a4cec93",
-   "event_ts": "2026-12-04T15:10:19.368000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q63081601",
-   "is_bot": false,
-   "length_old": 4175,
-   "length_new": 4256
-  },
-  {
-   "event_id": "9590a433-4885-43fc-8d72-5db72f4d075d",
-   "event_ts": "2026-12-04T15:09:08.625000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:PD-old-100-expired",
+   "title": "Q142384747",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "654f839d-5e92-4760-a728-34a608665927",
-   "event_ts": "2026-12-04T15:10:10.674000Z",
-   "wiki": "plwiktionary",
+   "event_id": "fc12d4c4-923a-4512-91dc-cc45a7bf7d9f",
+   "event_ts": "2026-12-04T22:40:38.842000Z",
+   "wiki": "ruwiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "Kition",
+   "namespace": 2,
+   "title": "\u0423\u0447\u0430\u0441\u0442\u043d\u0438\u043a:Andrew Pertsev/\u0427\u0435\u0440\u043d\u043e\u0432\u0438\u043a/1/doc",
    "is_bot": false,
-   "length_old": 1131,
-   "length_new": 1232
+   "length_old": 67439,
+   "length_new": 67956
   },
   {
-   "event_id": "ac8d57d0-8ea8-4e08-8ace-6baf59f585d1",
-   "event_ts": "2026-12-04T15:08:49.199000Z",
+   "event_id": "e60b771e-7433-4c45-9950-83c71a2605ba",
+   "event_ts": "2026-12-04T22:39:38.801000Z",
+   "wiki": "ttwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0411\u0430\u043b\u0442\u0430\u0497\u044b (\u0414\u0438\u0497\u043b\u0435)",
+   "is_bot": true,
+   "length_old": 3214,
+   "length_new": 3238
+  },
+  {
+   "event_id": "2c34a4a9-9a5f-4f61-b316-b7496af662cd",
+   "event_ts": "2026-12-04T22:38:54.628000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Illustrations de Discours de la m\u00e9thode pour bien conduire sa raison et chercher la v\u00e9rit\u00e9 dans les sciences, plus la Dioptrique, les M\u00e9t\u00e9ores et la G\u00e9om\u00e9trie qui sont des essais de cette... - btv1b21000448 (066 of 157).jpg",
+   "title": "File:Placki ziemniaczane - 02.12.2026.jpg",
    "is_bot": true,
-   "length_old": 1787,
-   "length_new": 1783
+   "length_old": 986,
+   "length_new": 4165
   },
   {
-   "event_id": "18c6247d-a853-49c2-a745-d07acf00ce1b",
-   "event_ts": "2026-12-04T15:09:58.119000Z",
+   "event_id": "4008dd21-4863-4f6c-9159-d0a4951ef9b2",
+   "event_ts": "2026-12-04T22:40:03.175000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "NewItem",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "333cec10-965d-4e7a-aa9e-18369d691a8b",
+   "event_ts": "2026-12-04T22:40:37.615000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q122662524",
+   "is_bot": false,
+   "length_old": 2546,
+   "length_new": 2642
+  },
+  {
+   "event_id": "20b0151a-47d9-433f-b7ab-ac3ee95186a1",
+   "event_ts": "2026-12-04T22:39:41.641000Z",
+   "wiki": "enwiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "John Arquilla",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ac74a422-b005-49ba-9188-0bfefbd4a009",
+   "event_ts": "2026-12-04T22:39:39.509000Z",
    "wiki": "enwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Walter Mart\u00ednez (journalist)",
+   "title": "Tlalixcoyan",
    "is_bot": false,
-   "length_old": 4228,
-   "length_new": 4228
+   "length_old": 3699,
+   "length_new": 3701
   },
   {
-   "event_id": "89db747c-28e6-4bac-9241-4666e70e260d",
-   "event_ts": "2026-12-04T15:09:14.369000Z",
+   "event_id": "6df56625-50a3-42fa-9c29-d7e179f0fbad",
+   "event_ts": "2026-12-04T22:40:03.857000Z",
+   "wiki": "trwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Karbon tetraklor\u00fcr",
+   "is_bot": true,
+   "length_old": 162626,
+   "length_new": 162748
+  },
+  {
+   "event_id": "5e61fe49-1b4a-456e-921d-0e81d987763e",
+   "event_ts": "2026-12-04T22:39:28.980000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:H. C. \u00d8rsteds Vej",
+   "title": "Category:Creative Commons Attribution-Share Alike missing SDC copyright status",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "b566cbad-6116-468c-b76e-f9bb734f75aa",
-   "event_ts": "2026-12-04T15:09:05.148000Z",
-   "wiki": "enwiktionary",
-   "change_type": "log",
+   "event_id": "cdfec174-5b42-49d7-8402-b5ea7052789b",
+   "event_ts": "2026-12-04T22:39:17.736000Z",
+   "wiki": "plwiki",
+   "change_type": "edit",
    "namespace": 0,
-   "title": "bi\u0161t\u0113ftato",
+   "title": "Ridvan Dibra",
+   "is_bot": false,
+   "length_old": 5483,
+   "length_new": 5544
+  },
+  {
+   "event_id": "eb48a17b-f006-4ca1-97ca-bf4dc0eb6623",
+   "event_ts": "2026-12-04T22:38:56.372000Z",
+   "wiki": "enwiki",
+   "change_type": "new",
+   "namespace": 7,
+   "title": "File talk:Hunter Valley Bus Accident.jpeg",
    "is_bot": false,
    "length_old": null,
-   "length_new": null
+   "length_new": 56
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3734,
+   "observed": 4733,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3734,
-    "silver": 3734,
+    "bronze": 4733,
+    "silver": 4733,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1798,
-    "gold_edits": 1798
+    "silver_edits": 2966,
+    "gold_edits": 2966
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1798,
-  "bot_share": 0.3365,
+  "edits": 2966,
+  "bot_share": 0.4693,
   "top_wikis": [
    {
-    "wiki": "commonswiki",
-    "edits": 564
+    "wiki": "wikidatawiki",
+    "edits": 916
    },
    {
-    "wiki": "wikidatawiki",
-    "edits": 382
+    "wiki": "ttwiki",
+    "edits": 522
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 463
    },
    {
     "wiki": "enwiki",
-    "edits": 233
+    "edits": 302
    },
    {
-    "wiki": "frwiki",
-    "edits": 59
-   },
-   {
-    "wiki": "trwiktionary",
-    "edits": 45
+    "wiki": "arzwiki",
+    "edits": 82
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q122855786",
+    "title": "Q142384753",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q141857229",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q21544833",
     "edits": 8
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Lexeme:L1268786",
-    "edits": 6
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q41969576",
-    "edits": 6
-   },
-   {
     "wiki": "commonswiki",
-    "title": "File:Dr. Lyman G. Barton, Jr. - Dr. Goodhue LCCN2014699485.jpg",
+    "title": "File:Mapillary (197028428784855, ohptnycz2mwl7ygtmy31vm) (kaart 3) 2019-08-25 10H07M15S000.jpg",
     "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q122502379",
+    "title": "Q140268228",
     "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 14428,
-  "silver.recentchange": 14428,
+  "bronze.recentchange": 19161,
+  "silver.recentchange": 19161,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 289,
-  "gold.bot_share_hour": 4,
-  "gold.top_pages_hour": 40,
+  "gold.edits_per_wiki_hour": 357,
+  "gold.bot_share_hour": 5,
+  "gold.top_pages_hour": 50,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47361377756"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47439926393"
  },
  "schema_version": 1
 }

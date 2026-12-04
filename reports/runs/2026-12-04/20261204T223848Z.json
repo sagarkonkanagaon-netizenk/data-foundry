@@ -1,0 +1,410 @@
+{
+ "run_id": "20261204T223848Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-04T22:38:48Z",
+ "status": "passed",
+ "finished_at": "2026-12-04T22:41:13Z",
+ "duration_s": 144.6,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.1,
+  "events": 4733,
+  "bytes": 5862107,
+  "window_start": "2026-12-04T22:38:49Z",
+  "window_end": "2026-12-04T22:40:48Z"
+ },
+ "partitions": [
+  "2026-12-04T22"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-04T22:38:48Z",
+   "duration_s": 120.08,
+   "rows_in": null,
+   "rows_out": 4733,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-04T22:40:48Z",
+   "duration_s": 7.76,
+   "rows_in": 4733,
+   "rows_out": 4733,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-04T22"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-04T22:40:56Z",
+   "duration_s": 0.1,
+   "rows_in": 4733,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-04T22:40:56Z",
+   "duration_s": 5.66,
+   "rows_in": 4733,
+   "rows_out": 4733,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-04T22:41:02Z",
+   "duration_s": 7.07,
+   "rows_in": 4733,
+   "rows_out": 79,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 68,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-04T22:41:09Z",
+   "duration_s": 2.33,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-04T22:41:11Z",
+   "duration_s": 1.6,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4733,
+  "bronze": 4733,
+  "silver": 4733,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "9e85d499-3af2-4cea-b3d0-8600fe5121fe",
+   "event_ts": "2026-12-04T22:39:59.577000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "Q142384747",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "fc12d4c4-923a-4512-91dc-cc45a7bf7d9f",
+   "event_ts": "2026-12-04T22:40:38.842000Z",
+   "wiki": "ruwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "\u0423\u0447\u0430\u0441\u0442\u043d\u0438\u043a:Andrew Pertsev/\u0427\u0435\u0440\u043d\u043e\u0432\u0438\u043a/1/doc",
+   "is_bot": false,
+   "length_old": 67439,
+   "length_new": 67956
+  },
+  {
+   "event_id": "e60b771e-7433-4c45-9950-83c71a2605ba",
+   "event_ts": "2026-12-04T22:39:38.801000Z",
+   "wiki": "ttwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0411\u0430\u043b\u0442\u0430\u0497\u044b (\u0414\u0438\u0497\u043b\u0435)",
+   "is_bot": true,
+   "length_old": 3214,
+   "length_new": 3238
+  },
+  {
+   "event_id": "2c34a4a9-9a5f-4f61-b316-b7496af662cd",
+   "event_ts": "2026-12-04T22:38:54.628000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Placki ziemniaczane - 02.12.2026.jpg",
+   "is_bot": true,
+   "length_old": 986,
+   "length_new": 4165
+  },
+  {
+   "event_id": "4008dd21-4863-4f6c-9159-d0a4951ef9b2",
+   "event_ts": "2026-12-04T22:40:03.175000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "NewItem",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "333cec10-965d-4e7a-aa9e-18369d691a8b",
+   "event_ts": "2026-12-04T22:40:37.615000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q122662524",
+   "is_bot": false,
+   "length_old": 2546,
+   "length_new": 2642
+  },
+  {
+   "event_id": "20b0151a-47d9-433f-b7ab-ac3ee95186a1",
+   "event_ts": "2026-12-04T22:39:41.641000Z",
+   "wiki": "enwiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "John Arquilla",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ac74a422-b005-49ba-9188-0bfefbd4a009",
+   "event_ts": "2026-12-04T22:39:39.509000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Tlalixcoyan",
+   "is_bot": false,
+   "length_old": 3699,
+   "length_new": 3701
+  },
+  {
+   "event_id": "6df56625-50a3-42fa-9c29-d7e179f0fbad",
+   "event_ts": "2026-12-04T22:40:03.857000Z",
+   "wiki": "trwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Karbon tetraklor\u00fcr",
+   "is_bot": true,
+   "length_old": 162626,
+   "length_new": 162748
+  },
+  {
+   "event_id": "5e61fe49-1b4a-456e-921d-0e81d987763e",
+   "event_ts": "2026-12-04T22:39:28.980000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution-Share Alike missing SDC copyright status",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "cdfec174-5b42-49d7-8402-b5ea7052789b",
+   "event_ts": "2026-12-04T22:39:17.736000Z",
+   "wiki": "plwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Ridvan Dibra",
+   "is_bot": false,
+   "length_old": 5483,
+   "length_new": 5544
+  },
+  {
+   "event_id": "eb48a17b-f006-4ca1-97ca-bf4dc0eb6623",
+   "event_ts": "2026-12-04T22:38:56.372000Z",
+   "wiki": "enwiki",
+   "change_type": "new",
+   "namespace": 7,
+   "title": "File talk:Hunter Valley Bus Accident.jpeg",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 56
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4733,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4733,
+    "silver": 4733,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2966,
+    "gold_edits": 2966
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2966,
+  "bot_share": 0.4693,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 916
+   },
+   {
+    "wiki": "ttwiki",
+    "edits": 522
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 463
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 302
+   },
+   {
+    "wiki": "arzwiki",
+    "edits": 82
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142384753",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q141857229",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q21544833",
+    "edits": 8
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Mapillary (197028428784855, ohptnycz2mwl7ygtmy31vm) (kaart 3) 2019-08-25 10H07M15S000.jpg",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q140268228",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 19161,
+  "silver.recentchange": 19161,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 357,
+  "gold.bot_share_hour": 5,
+  "gold.top_pages_hour": 50,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47439926393"
+ },
+ "schema_version": 1
+}
