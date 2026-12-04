@@ -1,52 +1,52 @@
 {
- "run_id": "20261204T061247Z",
+ "run_id": "20261204T150826Z",
  "trigger": "schedule",
- "started_at": "2026-12-04T06:12:47Z",
+ "started_at": "2026-12-04T15:08:26Z",
  "status": "passed",
- "finished_at": "2026-12-04T06:16:32Z",
- "duration_s": 224.46,
+ "finished_at": "2026-12-04T15:12:48Z",
+ "duration_s": 261.22,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.3,
-  "events": 4285,
-  "bytes": 5420916,
-  "window_start": "2026-12-04T06:12:47Z",
-  "window_end": "2026-12-04T06:14:47Z"
+  "events": 3734,
+  "bytes": 4802760,
+  "window_start": "2026-12-04T15:08:26Z",
+  "window_end": "2026-12-04T15:10:26Z"
  },
  "partitions": [
-  "2026-12-04T06"
+  "2026-12-04T15"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-04T06:12:47Z",
-   "duration_s": 120.29,
+   "started_at": "2026-12-04T15:08:26Z",
+   "duration_s": 120.26,
    "rows_in": null,
-   "rows_out": 4285,
+   "rows_out": 3734,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-04T06:14:48Z",
-   "duration_s": 9.14,
-   "rows_in": 4285,
-   "rows_out": 4285,
+   "started_at": "2026-12-04T15:10:27Z",
+   "duration_s": 13.12,
+   "rows_in": 3734,
+   "rows_out": 3734,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-04T06"
+     "2026-12-04T15"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-04T06:14:57Z",
-   "duration_s": 0.18,
-   "rows_in": 4285,
+   "started_at": "2026-12-04T15:10:40Z",
+   "duration_s": 0.24,
+   "rows_in": 3734,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-04T06:14:57Z",
-   "duration_s": 6.13,
-   "rows_in": 4285,
-   "rows_out": 4285,
+   "started_at": "2026-12-04T15:10:40Z",
+   "duration_s": 8.64,
+   "rows_in": 3734,
+   "rows_out": 3734,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-04T06:15:03Z",
-   "duration_s": 7.33,
-   "rows_in": 4285,
-   "rows_out": 82,
+   "started_at": "2026-12-04T15:10:49Z",
+   "duration_s": 11.29,
+   "rows_in": 3734,
+   "rows_out": 91,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 71,
+     "gold.edits_per_wiki_hour": 80,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-04T06:15:11Z",
-   "duration_s": 2.43,
+   "started_at": "2026-12-04T15:11:00Z",
+   "duration_s": 3.72,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-04T06:15:13Z",
-   "duration_s": 78.95,
+   "started_at": "2026-12-04T15:11:04Z",
+   "duration_s": 103.96,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8468,
+    "rows_deleted": 6842,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4285,
-  "bronze": 4285,
-  "silver": 4285,
+  "landed": 3734,
+  "bronze": 3734,
+  "silver": 3734,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "310303ef-3029-4fab-821c-eb48489309d9",
-   "event_ts": "2026-12-04T06:13:21.944000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
+   "event_id": "2205a118-2ef4-42d8-bb68-f809e99ce24e",
+   "event_ts": "2026-12-04T15:09:25.441000Z",
+   "wiki": "vowiki",
+   "change_type": "new",
    "namespace": 0,
-   "title": "Ella discography",
+   "title": "Fons Gemmel",
    "is_bot": false,
-   "length_old": 17687,
-   "length_new": 18292
+   "length_old": null,
+   "length_new": 578
   },
   {
-   "event_id": "22e2d452-6551-4a40-8be1-d45d29fa28f5",
-   "event_ts": "2026-12-04T06:14:19.915000Z",
+   "event_id": "aa186851-6fad-42fa-95db-08208bdb5df4",
+   "event_ts": "2026-12-04T15:09:06.689000Z",
+   "wiki": "tawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0b92\u0b9a\u0bc2\u0bb0\u0bcd \u0bb5\u0bbe\u0ba9\u0bc2\u0bb0\u0bcd\u0ba4\u0bbf \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bae\u0bcd",
+   "is_bot": true,
+   "length_old": 7666,
+   "length_new": 7665
+  },
+  {
+   "event_id": "07d33e79-5f6f-47c8-9cc1-ab4875f1254c",
+   "event_ts": "2026-12-04T15:09:01.161000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:WTTC Global Summit 2024 (day 0) - global leaders' dialogue",
+   "title": "Category:Arch bridges in Scotland",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "e87c0b5a-4555-4234-8d84-295c54e81aff",
-   "event_ts": "2026-12-04T06:13:15.433000Z",
+   "event_id": "0781b98f-6625-4f2c-9bb8-c9798a414d7a",
+   "event_ts": "2026-12-04T15:08:52.532000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "732d36d7-0842-4be3-a918-630c89134734",
+   "event_ts": "2026-12-04T15:09:08.917000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q3084282",
-   "is_bot": true,
-   "length_old": 18080,
-   "length_new": 18152
-  },
-  {
-   "event_id": "add647bd-35d9-44c9-964e-4998d584e77c",
-   "event_ts": "2026-12-04T06:14:45.530000Z",
-   "wiki": "trwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
+   "title": "Q119019571",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 22507,
+   "length_new": 22827
   },
   {
-   "event_id": "97d027e7-bb1e-4ee3-9a6f-52d57e5c7363",
-   "event_ts": "2026-12-04T06:14:07.685000Z",
-   "wiki": "enwiki",
+   "event_id": "91184657-e089-4c29-a338-04bd1a4cec93",
+   "event_ts": "2026-12-04T15:10:19.368000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Kakehashi Literature Prize",
+   "title": "Q63081601",
    "is_bot": false,
-   "length_old": 3450,
-   "length_new": 3457
+   "length_old": 4175,
+   "length_new": 4256
   },
   {
-   "event_id": "5cb07b8a-b79b-463b-a3af-1cbdbb18bd39",
-   "event_ts": "2026-12-04T06:14:34.304000Z",
+   "event_id": "9590a433-4885-43fc-8d72-5db72f4d075d",
+   "event_ts": "2026-12-04T15:09:08.625000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:WTTC Global Summit 2024 (day 0) - global leaders' dialogue",
+   "title": "Category:PD-old-100-expired",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "0b8902d3-2ea1-4557-b372-76a525a08852",
-   "event_ts": "2026-12-04T06:12:51.978000Z",
-   "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:WikiProject banners without banner shells",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "3781f915-370e-47fd-8cbd-74d4f878a966",
-   "event_ts": "2026-12-04T06:14:33.102000Z",
-   "wiki": "enwiki",
+   "event_id": "654f839d-5e92-4760-a728-34a608665927",
+   "event_ts": "2026-12-04T15:10:10.674000Z",
+   "wiki": "plwiktionary",
    "change_type": "edit",
-   "namespace": 7,
-   "title": "File talk:LICKS Homeburgers.png",
+   "namespace": 0,
+   "title": "Kition",
    "is_bot": false,
-   "length_old": 77,
-   "length_new": 100
+   "length_old": 1131,
+   "length_new": 1232
   },
   {
-   "event_id": "206b1075-f6e1-4c93-9a40-ebdf4694fa3d",
-   "event_ts": "2026-12-04T06:14:28.514000Z",
+   "event_id": "ac8d57d0-8ea8-4e08-8ace-6baf59f585d1",
+   "event_ts": "2026-12-04T15:08:49.199000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:WTTC - 1JB08212 (54053940811).jpg",
-   "is_bot": false,
-   "length_old": 9640,
-   "length_new": 9712
+   "title": "File:Illustrations de Discours de la m\u00e9thode pour bien conduire sa raison et chercher la v\u00e9rit\u00e9 dans les sciences, plus la Dioptrique, les M\u00e9t\u00e9ores et la G\u00e9om\u00e9trie qui sont des essais de cette... - btv1b21000448 (066 of 157).jpg",
+   "is_bot": true,
+   "length_old": 1787,
+   "length_new": 1783
   },
   {
-   "event_id": "09cfd144-28ca-4553-83e1-b454755c9dfc",
-   "event_ts": "2026-12-04T06:12:54.781000Z",
-   "wiki": "wikidatawiki",
+   "event_id": "18c6247d-a853-49c2-a745-d07acf00ce1b",
+   "event_ts": "2026-12-04T15:09:58.119000Z",
+   "wiki": "enwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q52233",
-   "is_bot": true,
-   "length_old": 78621,
-   "length_new": 78711
+   "title": "Walter Mart\u00ednez (journalist)",
+   "is_bot": false,
+   "length_old": 4228,
+   "length_new": 4228
   },
   {
-   "event_id": "fcbbbffb-301e-4056-9822-954069b8d1aa",
-   "event_ts": "2026-12-04T06:13:24.833000Z",
-   "wiki": "arywiki",
+   "event_id": "89db747c-28e6-4bac-9241-4666e70e260d",
+   "event_ts": "2026-12-04T15:09:14.369000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u062a\u0635\u0646\u064a\u0641:\u0645\u0634\u0631\u0648\u0639 \u062f\u0648\u0627\u0648\u064a\u0631 \u0644\u0645\u063a\u0631\u064a\u0628",
+   "title": "Category:H. C. \u00d8rsteds Vej",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "59be33ac-cd9a-4394-a771-771a7876cc91",
-   "event_ts": "2026-12-04T06:13:48.473000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 7,
-   "title": "File talk:Flag Of MNF.jpg",
+   "event_id": "b566cbad-6116-468c-b76e-f9bb734f75aa",
+   "event_ts": "2026-12-04T15:09:05.148000Z",
+   "wiki": "enwiktionary",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "bi\u0161t\u0113ftato",
    "is_bot": false,
-   "length_old": 77,
-   "length_new": 99
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4285,
+   "observed": 3734,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4285,
-    "silver": 4285,
+    "bronze": 3734,
+    "silver": 3734,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1969,
-    "gold_edits": 1969
+    "silver_edits": 1798,
+    "gold_edits": 1798
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1969,
-  "bot_share": 0.4459,
+  "edits": 1798,
+  "bot_share": 0.3365,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 628
+    "edits": 564
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 458
+    "edits": 382
    },
    {
     "wiki": "enwiki",
-    "edits": 276
+    "edits": 233
    },
    {
-    "wiki": "ttwiki",
-    "edits": 75
+    "wiki": "frwiki",
+    "edits": 59
    },
    {
-    "wiki": "cewiki",
-    "edits": 65
+    "wiki": "trwiktionary",
+    "edits": 45
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q142377988",
-    "edits": 10
+    "title": "Q122855786",
+    "edits": 8
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q80171815",
-    "edits": 7
+    "title": "Lexeme:L1268786",
+    "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142378044",
-    "edits": 5
+    "title": "Q41969576",
+    "edits": 6
    },
    {
     "wiki": "commonswiki",
-    "title": "File:Home Canning of Fruits and Vegetables fig 15 - boiling snap beans.png",
-    "edits": 4
+    "title": "File:Dr. Lyman G. Barton, Jr. - Dr. Goodhue LCCN2014699485.jpg",
+    "edits": 5
    },
    {
-    "wiki": "enwiki",
-    "title": "Wikipedia:Edit filter/False positives/Reports",
-    "edits": 4
+    "wiki": "wikidatawiki",
+    "title": "Q122502379",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 14066,
-  "silver.recentchange": 14066,
+  "bronze.recentchange": 14428,
+  "silver.recentchange": 14428,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 296,
+  "gold.edits_per_wiki_hour": 289,
   "gold.bot_share_hour": 4,
   "gold.top_pages_hour": 40,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47279484430"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47361377756"
  },
  "schema_version": 1
 }
