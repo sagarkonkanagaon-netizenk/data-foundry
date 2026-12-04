@@ -1,52 +1,52 @@
 {
- "run_id": "20261203T052149Z",
+ "run_id": "20261204T061247Z",
  "trigger": "schedule",
- "started_at": "2026-12-03T05:21:49Z",
+ "started_at": "2026-12-04T06:12:47Z",
  "status": "passed",
- "finished_at": "2026-12-03T05:25:48Z",
- "duration_s": 238.95,
+ "finished_at": "2026-12-04T06:16:32Z",
+ "duration_s": 224.46,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.0,
-  "events": 3391,
-  "bytes": 4078610,
-  "window_start": "2026-12-03T05:21:49Z",
-  "window_end": "2026-12-03T05:23:49Z"
+  "sample_seconds": 120.3,
+  "events": 4285,
+  "bytes": 5420916,
+  "window_start": "2026-12-04T06:12:47Z",
+  "window_end": "2026-12-04T06:14:47Z"
  },
  "partitions": [
-  "2026-12-03T05"
+  "2026-12-04T06"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-03T05:21:49Z",
-   "duration_s": 120.01,
+   "started_at": "2026-12-04T06:12:47Z",
+   "duration_s": 120.29,
    "rows_in": null,
-   "rows_out": 3391,
+   "rows_out": 4285,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-03T05:23:49Z",
-   "duration_s": 10.36,
-   "rows_in": 3391,
-   "rows_out": 3391,
+   "started_at": "2026-12-04T06:14:48Z",
+   "duration_s": 9.14,
+   "rows_in": 4285,
+   "rows_out": 4285,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-03T05"
+     "2026-12-04T06"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-03T05:23:59Z",
+   "started_at": "2026-12-04T06:14:57Z",
    "duration_s": 0.18,
-   "rows_in": 3391,
+   "rows_in": 4285,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-03T05:23:59Z",
-   "duration_s": 7.35,
-   "rows_in": 3391,
-   "rows_out": 3391,
+   "started_at": "2026-12-04T06:14:57Z",
+   "duration_s": 6.13,
+   "rows_in": 4285,
+   "rows_out": 4285,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,9 +68,9 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-03T05:24:07Z",
-   "duration_s": 8.79,
-   "rows_in": 3391,
+   "started_at": "2026-12-04T06:15:03Z",
+   "duration_s": 7.33,
+   "rows_in": 4285,
    "rows_out": 82,
    "detail": {
     "tables": {
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-03T05:24:15Z",
-   "duration_s": 2.69,
+   "started_at": "2026-12-04T06:15:11Z",
+   "duration_s": 2.43,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-03T05:24:18Z",
-   "duration_s": 89.57,
+   "started_at": "2026-12-04T06:15:13Z",
+   "duration_s": 78.95,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 24706,
+    "rows_deleted": 8468,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3391,
-  "bronze": 3391,
-  "silver": 3391,
+  "landed": 4285,
+  "bronze": 4285,
+  "silver": 4285,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,96 +120,118 @@
  },
  "samples": [
   {
-   "event_id": "bbf29ac3-8c84-4a24-b1a8-8f40e12bd01b",
-   "event_ts": "2026-12-03T05:22:37.441000Z",
-   "wiki": "ruwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u0412\u0438\u043a\u0438\u043f\u0435\u0434\u0438\u044f:Cite web (\u043d\u0435 \u0443\u043a\u0430\u0437\u0430\u043d \u044f\u0437\u044b\u043a)",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9c45f6e1-c718-4e82-81cf-a109890e7bdf",
-   "event_ts": "2026-12-03T05:23:06.227000Z",
+   "event_id": "310303ef-3029-4fab-821c-eb48489309d9",
+   "event_ts": "2026-12-04T06:13:21.944000Z",
    "wiki": "enwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Kid Charlemagne",
+   "title": "Ella discography",
    "is_bot": false,
-   "length_old": 10179,
-   "length_new": 10190
+   "length_old": 17687,
+   "length_new": 18292
   },
   {
-   "event_id": "efa6bdad-a76e-4f91-b237-555878e7c788",
-   "event_ts": "2026-12-03T05:22:48.599000Z",
+   "event_id": "22e2d452-6551-4a40-8be1-d45d29fa28f5",
+   "event_ts": "2026-12-04T06:14:19.915000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:WTTC Global Summit 2024 (day 0) - global leaders' dialogue",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e87c0b5a-4555-4234-8d84-295c54e81aff",
+   "event_ts": "2026-12-04T06:13:15.433000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q3084282",
+   "is_bot": true,
+   "length_old": 18080,
+   "length_new": 18152
+  },
+  {
+   "event_id": "add647bd-35d9-44c9-964e-4998d584e77c",
+   "event_ts": "2026-12-04T06:14:45.530000Z",
+   "wiki": "trwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "97d027e7-bb1e-4ee3-9a6f-52d57e5c7363",
+   "event_ts": "2026-12-04T06:14:07.685000Z",
    "wiki": "enwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Amin Tarif",
+   "title": "Kakehashi Literature Prize",
    "is_bot": false,
-   "length_old": 10123,
-   "length_new": 10257
+   "length_old": 3450,
+   "length_new": 3457
   },
   {
-   "event_id": "1a8092ce-d878-4e97-88fe-e340a73493c6",
-   "event_ts": "2026-12-03T05:22:07.439000Z",
-   "wiki": "zhwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:\u67091\u500b\u8a5e\u689d\u7684\u9801\u9762",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "8da1d9ba-968c-486f-a400-eadb4c1fd58b",
-   "event_ts": "2026-12-03T05:22:08.201000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q54850507",
-   "is_bot": false,
-   "length_old": 14230,
-   "length_new": 14297
-  },
-  {
-   "event_id": "3430363c-e03c-40ab-8c93-d1459ac0b6f7",
-   "event_ts": "2026-12-03T05:23:16.918000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q54850583",
-   "is_bot": false,
-   "length_old": 9744,
-   "length_new": 9811
-  },
-  {
-   "event_id": "fb15aae4-b8d3-4741-9610-f84105a3d326",
-   "event_ts": "2026-12-03T05:22:34.599000Z",
+   "event_id": "5cb07b8a-b79b-463b-a3af-1cbdbb18bd39",
+   "event_ts": "2026-12-04T06:14:34.304000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Files with coordinates missing SDC location of creation",
+   "title": "Category:WTTC Global Summit 2024 (day 0) - global leaders' dialogue",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "639a7cfc-a776-44d9-9ace-bbb4811c0da0",
-   "event_ts": "2026-12-03T05:23:47.919000Z",
-   "wiki": "commonswiki",
+   "event_id": "0b8902d3-2ea1-4557-b372-76a525a08852",
+   "event_ts": "2026-12-04T06:12:51.978000Z",
+   "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Files with coordinates missing SDC location of creation",
-   "is_bot": true,
+   "title": "Category:WikiProject banners without banner shells",
+   "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "dc71917d-bd30-4719-9578-c072de117799",
-   "event_ts": "2026-12-03T05:22:18.278000Z",
+   "event_id": "3781f915-370e-47fd-8cbd-74d4f878a966",
+   "event_ts": "2026-12-04T06:14:33.102000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 7,
+   "title": "File talk:LICKS Homeburgers.png",
+   "is_bot": false,
+   "length_old": 77,
+   "length_new": 100
+  },
+  {
+   "event_id": "206b1075-f6e1-4c93-9a40-ebdf4694fa3d",
+   "event_ts": "2026-12-04T06:14:28.514000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:WTTC - 1JB08212 (54053940811).jpg",
+   "is_bot": false,
+   "length_old": 9640,
+   "length_new": 9712
+  },
+  {
+   "event_id": "09cfd144-28ca-4553-83e1-b454755c9dfc",
+   "event_ts": "2026-12-04T06:12:54.781000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q52233",
+   "is_bot": true,
+   "length_old": 78621,
+   "length_new": 78711
+  },
+  {
+   "event_id": "fcbbbffb-301e-4056-9822-954069b8d1aa",
+   "event_ts": "2026-12-04T06:13:24.833000Z",
    "wiki": "arywiki",
    "change_type": "categorize",
    "namespace": 14,
@@ -219,37 +241,15 @@
    "length_new": null
   },
   {
-   "event_id": "6a142242-9f56-4a0e-b98c-230001d38471",
-   "event_ts": "2026-12-03T05:22:41.522000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:USMC-070208-M-1145B-019.jpg",
-   "is_bot": true,
-   "length_old": 5642,
-   "length_new": 7665
-  },
-  {
-   "event_id": "0d01abb8-e8a4-4aa3-92f3-f22993daac3e",
-   "event_ts": "2026-12-03T05:22:31.267000Z",
+   "event_id": "59be33ac-cd9a-4394-a771-771a7876cc91",
+   "event_ts": "2026-12-04T06:13:48.473000Z",
    "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:NA-importance Germany pages",
+   "change_type": "edit",
+   "namespace": 7,
+   "title": "File talk:Flag Of MNF.jpg",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "ec393b2c-72e4-4f84-bb43-1f63e01934cb",
-   "event_ts": "2026-12-03T05:22:44.191000Z",
-   "wiki": "ttwiki",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "Xrastovle",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 32
+   "length_old": 77,
+   "length_new": 99
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3391,
+   "observed": 4285,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3391,
-    "silver": 3391,
+    "bronze": 4285,
+    "silver": 4285,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1559,
-    "gold_edits": 1559
+    "silver_edits": 1969,
+    "gold_edits": 1969
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1559,
-  "bot_share": 0.5061,
+  "edits": 1969,
+  "bot_share": 0.4459,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 347
+    "edits": 628
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 340
+    "edits": 458
    },
    {
     "wiki": "enwiki",
-    "edits": 254
+    "edits": 276
    },
    {
     "wiki": "ttwiki",
-    "edits": 108
+    "edits": 75
    },
    {
     "wiki": "cewiki",
-    "edits": 59
+    "edits": 65
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q1031946",
-    "edits": 8
-   },
-   {
-    "wiki": "knwiki",
-    "title": "\u0cb8\u0ca6\u0cb8\u0ccd\u0caf:Druv m/\u0ca8\u0cbe\u0c97\u0cae\u0ca3\u0cbf \u0cb6\u0ccd\u0cb0\u0cc0\u0ca8\u0cbe\u0ca5\u0ccd",
-    "edits": 5
+    "title": "Q142377988",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142366074",
-    "edits": 5
+    "title": "Q80171815",
+    "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142366075",
+    "title": "Q142378044",
     "edits": 5
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q30115747",
-    "edits": 5
+    "wiki": "commonswiki",
+    "title": "File:Home Canning of Fruits and Vegetables fig 15 - boiling snap beans.png",
+    "edits": 4
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Wikipedia:Edit filter/False positives/Reports",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 13962,
-  "silver.recentchange": 13962,
+  "bronze.recentchange": 14066,
+  "silver.recentchange": 14066,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 320,
+  "gold.edits_per_wiki_hour": 296,
   "gold.bot_share_hour": 4,
   "gold.top_pages_hour": 40,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47041954462"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47279484430"
  },
  "schema_version": 1
 }
