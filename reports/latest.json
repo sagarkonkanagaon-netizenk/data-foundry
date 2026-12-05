@@ -1,52 +1,52 @@
 {
- "run_id": "20261205T143425Z",
+ "run_id": "20261205T222520Z",
  "trigger": "schedule",
- "started_at": "2026-12-05T14:34:25Z",
+ "started_at": "2026-12-05T22:25:20Z",
  "status": "passed",
- "finished_at": "2026-12-05T14:38:29Z",
- "duration_s": 243.59,
+ "finished_at": "2026-12-05T22:27:56Z",
+ "duration_s": 155.97,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.9,
-  "events": 4436,
-  "bytes": 5615089,
-  "window_start": "2026-12-05T14:34:25Z",
-  "window_end": "2026-12-05T14:36:25Z"
+  "sample_seconds": 120.2,
+  "events": 3650,
+  "bytes": 4588151,
+  "window_start": "2026-12-05T22:25:19Z",
+  "window_end": "2026-12-05T22:27:19Z"
  },
  "partitions": [
-  "2026-12-05T14"
+  "2026-12-05T22"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-05T14:34:25Z",
-   "duration_s": 120.92,
+   "started_at": "2026-12-05T22:25:20Z",
+   "duration_s": 120.18,
    "rows_in": null,
-   "rows_out": 4436,
+   "rows_out": 3650,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-05T14:36:26Z",
-   "duration_s": 11.14,
-   "rows_in": 4436,
-   "rows_out": 4436,
+   "started_at": "2026-12-05T22:27:20Z",
+   "duration_s": 11.93,
+   "rows_in": 3650,
+   "rows_out": 3650,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-05T14"
+     "2026-12-05T22"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-05T14:36:37Z",
-   "duration_s": 0.16,
-   "rows_in": 4436,
+   "started_at": "2026-12-05T22:27:32Z",
+   "duration_s": 0.13,
+   "rows_in": 3650,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-05T14:36:37Z",
-   "duration_s": 7.16,
-   "rows_in": 4436,
-   "rows_out": 4436,
+   "started_at": "2026-12-05T22:27:32Z",
+   "duration_s": 7.77,
+   "rows_in": 3650,
+   "rows_out": 3650,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-05T14:36:45Z",
-   "duration_s": 9.29,
-   "rows_in": 4436,
-   "rows_out": 111,
+   "started_at": "2026-12-05T22:27:40Z",
+   "duration_s": 9.98,
+   "rows_in": 3650,
+   "rows_out": 85,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 100,
+     "gold.edits_per_wiki_hour": 74,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-05T14:36:54Z",
-   "duration_s": 3.46,
+   "started_at": "2026-12-05T22:27:50Z",
+   "duration_s": 3.61,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-05T14:36:57Z",
-   "duration_s": 91.45,
+   "started_at": "2026-12-05T22:27:53Z",
+   "duration_s": 2.37,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 6114,
+    "rows_deleted": 0,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4436,
-  "bronze": 4436,
-  "silver": 4436,
+  "landed": 3650,
+  "bronze": 3650,
+  "silver": 3650,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,133 +120,133 @@
  },
  "samples": [
   {
-   "event_id": "ee097e04-0e41-4e62-a9a9-bc2626de2708",
-   "event_ts": "2026-12-05T14:34:29.009000Z",
+   "event_id": "9cdd84fd-7355-4f36-86f7-e670af34abc1",
+   "event_ts": "2026-12-05T22:26:01.215000Z",
+   "wiki": "trwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9a025851-a845-4977-8674-17abb666ead6",
+   "event_ts": "2026-12-05T22:26:25.663000Z",
+   "wiki": "ruwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u042f\u043f\u043e\u043d\u0441\u043a\u0438\u0439 \u044f\u0437\u044b\u043a",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "fafcfea5-88c5-4a75-a30c-efb6733fa4ea",
+   "event_ts": "2026-12-05T22:26:07.185000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:ISS047-E-18621 - View of Earth.jpg",
+   "title": "File:JPL-20022563 - (22563) Xinwang - orbital diagram.svg",
    "is_bot": true,
-   "length_old": 9469,
-   "length_new": 11847
+   "length_old": 3605,
+   "length_new": 3961
   },
   {
-   "event_id": "0c662832-3b62-442f-9a29-ecc5e13ca8ba",
-   "event_ts": "2026-12-05T14:35:57.028000Z",
-   "wiki": "slwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategorija:Preusmeritve iz znanstvenega imena za sesalce",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "74946dd1-75fc-4cf0-9ebb-5d22b3d0904f",
-   "event_ts": "2026-12-05T14:34:58.517000Z",
-   "wiki": "wikidatawiki",
+   "event_id": "083a92c9-4b7b-4eb4-9a74-de0862fc00b4",
+   "event_ts": "2026-12-05T22:25:53.560000Z",
+   "wiki": "cewiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q63313137",
-   "is_bot": false,
-   "length_old": 4093,
-   "length_new": 4173
+   "title": "\u0413\u0440\u043e\u0434\u0437\u0435\u043d\u044c",
+   "is_bot": true,
+   "length_old": 4259,
+   "length_new": 4249
   },
   {
-   "event_id": "3570e184-cd32-4b9b-83a4-51dd0ac643c0",
-   "event_ts": "2026-12-05T14:36:14.475000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q63934442",
-   "is_bot": false,
-   "length_old": 4583,
-   "length_new": 4657
-  },
-  {
-   "event_id": "898a8bd2-40e0-4e81-92c8-f2bbeba0d1c8",
-   "event_ts": "2026-12-05T14:35:29.937000Z",
+   "event_id": "f0cb9347-b7ca-4845-b714-ec4e19aaf68b",
+   "event_ts": "2026-12-05T22:26:07.876000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:May 15, 1976 maps of Africa",
+   "title": "Category:Photos uploaded by OKA.wiki",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "23195a23-47e9-4738-80c8-cbeb7dbb57e6",
-   "event_ts": "2026-12-05T14:36:24.709000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q83784438",
-   "is_bot": false,
-   "length_old": 27931,
-   "length_new": 28004
+   "event_id": "d616c501-8d86-4793-b92f-a994096b892f",
+   "event_ts": "2026-12-05T22:27:09.374000Z",
+   "wiki": "cewiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438:\u0412\u0438\u043a\u0438\u043f\u0435\u0434\u0438:\u0413\u043e\u0447\u0439\u0438\u043d\u0430 \u0439\u0430\u043b\u0430\u043d\u0437\u0430 \u0430\u0433\u04c0\u043e\u043d\u0430\u0448",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "a2d51065-ac2d-43ac-870c-60d3a2998f3a",
-   "event_ts": "2026-12-05T14:34:27.252000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q63291766",
+   "event_id": "51e615ca-c153-439f-a23d-37c2ec5e75b0",
+   "event_ts": "2026-12-05T22:26:53.691000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Items with VRTS permission confirmed",
    "is_bot": false,
-   "length_old": 4103,
-   "length_new": 4184
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "da1a93f4-79b4-458a-94ee-15bd27c60895",
-   "event_ts": "2026-12-05T14:34:58.727000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q63291796",
-   "is_bot": false,
-   "length_old": 4096,
-   "length_new": 4177
+   "event_id": "88f820e3-51c3-4ba9-9733-4bedfb04f585",
+   "event_ts": "2026-12-05T22:26:04.651000Z",
+   "wiki": "trwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:\u0130ngilizce \u00e7ekimli adlar",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "8fc368ea-7397-4c44-b85e-33fe7ec9ca49",
-   "event_ts": "2026-12-05T14:34:29.806000Z",
+   "event_id": "b6d0e1a3-19b0-4299-bdc0-46e1232dc41d",
+   "event_ts": "2026-12-05T22:27:19.884000Z",
    "wiki": "enwiktionary",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0430\u0433\u0443\u043b\u044c",
+   "namespace": 10,
+   "title": "Template:RQ:az:Balthasar",
    "is_bot": false,
-   "length_old": 2188,
-   "length_new": 2117
+   "length_old": 408,
+   "length_new": 436
   },
   {
-   "event_id": "e4ea7e53-ecbb-4621-a8e1-28df6b17454e",
-   "event_ts": "2026-12-05T14:34:43.280000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 15,
-   "title": "Category talk:Nature reserves in Arizona",
-   "is_bot": false,
-   "length_old": 130,
-   "length_new": 134
-  },
-  {
-   "event_id": "ec8dff99-07e9-4048-a47d-227679bc8957",
-   "event_ts": "2026-12-05T14:35:31.790000Z",
-   "wiki": "commonswiki",
+   "event_id": "92fa8c97-ebf5-4a61-8ff1-89fceec71bb9",
+   "event_ts": "2026-12-05T22:25:44.498000Z",
+   "wiki": "plwikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Infrared aerial photographs by swisstopo in 1984",
-   "is_bot": true,
+   "title": "Kategoria:Uwierzytelniona",
+   "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "995a6b9a-345f-46e5-9f3a-58cf5ba2f44d",
-   "event_ts": "2026-12-05T14:35:32.047000Z",
-   "wiki": "commonswiki",
+   "event_id": "f6cd63bf-3d85-4c2e-9cc2-02f955b3d9ac",
+   "event_ts": "2026-12-05T22:25:22.192000Z",
+   "wiki": "glwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:United States House of Representatives election maps of Connecticut",
+   "title": "Categor\u00eda:Concellos do departamento da Mancha",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "98d2b89d-a002-476d-b4fa-d908dae78566",
+   "event_ts": "2026-12-05T22:25:37.578000Z",
+   "wiki": "trwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
    "is_bot": false,
    "length_old": null,
    "length_new": null
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4436,
+   "observed": 3650,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4436,
-    "silver": 4436,
+    "bronze": 3650,
+    "silver": 3650,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2273,
-    "gold_edits": 2273
+    "silver_edits": 2035,
+    "gold_edits": 2035
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2273,
-  "bot_share": 0.2855,
+  "edits": 2035,
+  "bot_share": 0.4948,
   "top_wikis": [
    {
-    "wiki": "wikidatawiki",
-    "edits": 883
+    "wiki": "commonswiki",
+    "edits": 481
    },
    {
-    "wiki": "commonswiki",
-    "edits": 438
+    "wiki": "wikidatawiki",
+    "edits": 378
    },
    {
     "wiki": "enwiki",
-    "edits": 229
+    "edits": 230
    },
    {
-    "wiki": "cewiki",
-    "edits": 54
+    "wiki": "euwiki",
+    "edits": 166
    },
    {
-    "wiki": "itwiki",
-    "edits": 54
+    "wiki": "trwiktionary",
+    "edits": 110
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q22084137",
-    "edits": 12
+    "title": "Lexeme:L1821147",
+    "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142388255",
-    "edits": 11
+    "title": "Q112361706",
+    "edits": 7
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Balakhna 2026-08 1787588732.JPG",
+    "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142388257",
-    "edits": 9
+    "title": "Q142391668",
+    "edits": 6
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q98246767",
-    "edits": 9
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142388236",
-    "edits": 8
+    "wiki": "commonswiki",
+    "title": "File:Balakhna 2026-08 1787588793.JPG",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 24392,
-  "silver.recentchange": 24392,
+  "bronze.recentchange": 28042,
+  "silver.recentchange": 28042,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 461,
-  "gold.bot_share_hour": 6,
-  "gold.top_pages_hour": 60,
+  "gold.edits_per_wiki_hour": 535,
+  "gold.bot_share_hour": 7,
+  "gold.top_pages_hour": 70,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47531240003"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47576746750"
  },
  "schema_version": 1
 }
