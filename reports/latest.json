@@ -1,52 +1,54 @@
 {
- "run_id": "20261206T134555Z",
+ "run_id": "20261206T215907Z",
  "trigger": "schedule",
- "started_at": "2026-12-06T13:45:55Z",
+ "started_at": "2026-12-06T21:59:07Z",
  "status": "passed",
- "finished_at": "2026-12-06T13:49:49Z",
- "duration_s": 233.29,
+ "finished_at": "2026-12-06T22:01:48Z",
+ "duration_s": 160.34,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.2,
-  "events": 4979,
-  "bytes": 6574325,
-  "window_start": "2026-12-06T13:45:55Z",
-  "window_end": "2026-12-06T13:47:54Z"
+  "sample_seconds": 120.1,
+  "events": 4452,
+  "bytes": 5757345,
+  "window_start": "2026-12-06T21:59:08Z",
+  "window_end": "2026-12-06T22:01:07Z"
  },
  "partitions": [
-  "2026-12-06T13"
+  "2026-12-06T21",
+  "2026-12-06T22"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-06T13:45:55Z",
-   "duration_s": 120.18,
+   "started_at": "2026-12-06T21:59:07Z",
+   "duration_s": 120.05,
    "rows_in": null,
-   "rows_out": 4979,
+   "rows_out": 4452,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-06T13:47:56Z",
-   "duration_s": 11.08,
-   "rows_in": 4979,
-   "rows_out": 4979,
+   "started_at": "2026-12-06T22:01:07Z",
+   "duration_s": 12.56,
+   "rows_in": 4452,
+   "rows_out": 4452,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-06T13"
+     "2026-12-06T21",
+     "2026-12-06T22"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-06T13:48:07Z",
-   "duration_s": 0.2,
-   "rows_in": 4979,
+   "started_at": "2026-12-06T22:01:20Z",
+   "duration_s": 0.32,
+   "rows_in": 4452,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +58,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-06T13:48:07Z",
-   "duration_s": 7.61,
-   "rows_in": 4979,
-   "rows_out": 4979,
+   "started_at": "2026-12-06T22:01:20Z",
+   "duration_s": 9.03,
+   "rows_in": 4452,
+   "rows_out": 4452,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,23 +70,23 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-06T13:48:14Z",
-   "duration_s": 8.65,
-   "rows_in": 4979,
-   "rows_out": 103,
+   "started_at": "2026-12-06T22:01:29Z",
+   "duration_s": 11.0,
+   "rows_in": 4452,
+   "rows_out": 148,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 92,
-     "gold.bot_share_hour": 1,
-     "gold.top_pages_hour": 10
+     "gold.edits_per_wiki_hour": 126,
+     "gold.bot_share_hour": 2,
+     "gold.top_pages_hour": 20
     }
    }
   },
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-06T13:48:23Z",
-   "duration_s": 2.85,
+   "started_at": "2026-12-06T22:01:40Z",
+   "duration_s": 4.81,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +97,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-06T13:48:26Z",
-   "duration_s": 82.71,
+   "started_at": "2026-12-06T22:01:45Z",
+   "duration_s": 2.57,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 6864,
+    "rows_deleted": 0,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4979,
-  "bronze": 4979,
-  "silver": 4979,
+  "landed": 4452,
+  "bronze": 4452,
+  "silver": 4452,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +122,136 @@
  },
  "samples": [
   {
-   "event_id": "3ff2ba8c-0bfa-4136-a3b8-8a33153ada27",
-   "event_ts": "2026-12-06T13:47:36.398000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Major Historical and Cultural Sites Protected at the Provincial Level in Guangdong",
+   "event_id": "1254566a-bdd8-43e5-ad47-6dba54a56897",
+   "event_ts": "2026-12-06T21:59:28.492000Z",
+   "wiki": "bewikisource",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "\u041a\u0440\u044b\u0432\u0456\u0447 (\u0447\u0430\u0441\u043e\u043f\u0456\u0441)/1923/1/\u041f\u0440\u044b\u043f\u043e\u0432\u0435\u0441\u044c\u0446\u044c \u0430\u0431 \u0441\u0442\u0430\u0440\u044b\u043c \u043c\u0443\u0436\u0443 \u0456 \u0433\u043e\u0436\u0430\u0439 \u0434\u0437\u0435\u0432\u0435",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "a140a59a-aa57-45da-ad81-7d8a8bc4df94",
-   "event_ts": "2026-12-06T13:47:30.571000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q29467088",
-   "is_bot": false,
-   "length_old": 8779,
-   "length_new": 8871
-  },
-  {
-   "event_id": "dc61b906-c162-4d52-9bfa-ee41ec6f5d0e",
-   "event_ts": "2026-12-06T13:46:44.306000Z",
-   "wiki": "ttwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0424\u0430\u043c\u0438\u043b\u0438\u044f \u0413\u0430\u043b\u0432\u0430\u043d, \u042d\u0445\u0438\u0434\u043e \u0421\u0438\u043d\u0430\u043b\u043e\u0430 (\u041c\u0435\u043a\u0441\u0438\u043a\u0430\u043b\u0438)",
-   "is_bot": true,
-   "length_old": 9153,
-   "length_new": 9372
-  },
-  {
-   "event_id": "bb0eefdd-229a-4296-a8ea-374f20d4d61d",
-   "event_ts": "2026-12-06T13:47:34.775000Z",
-   "wiki": "gawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "1363",
-   "is_bot": false,
-   "length_old": 106,
-   "length_new": 107
-  },
-  {
-   "event_id": "b8106f23-aabd-4b8d-a780-b39a19facd78",
-   "event_ts": "2026-12-06T13:47:46.342000Z",
-   "wiki": "ttwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0424\u0430\u043c\u0438\u043b\u0438\u044f \u0413\u0438\u043b\u044c\u0435\u043d, \u042d\u0445\u0438\u0434\u043e \u0411\u0435\u043d\u0438\u0442\u043e \u0425\u0443\u0430\u0440\u0435\u0437 (\u041c\u0435\u043a\u0441\u0438\u043a\u0430\u043b\u0438)",
-   "is_bot": true,
-   "length_old": 9194,
-   "length_new": 9413
-  },
-  {
-   "event_id": "54619f97-75b2-446c-8c57-e305e7c3611a",
-   "event_ts": "2026-12-06T13:47:00.805000Z",
+   "event_id": "f2bb5d3d-dcfc-4a56-a9ac-eccc4a300c99",
+   "event_ts": "2026-12-06T21:59:34.837000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Historical and Cultural Sites Protected at the Provincial Level in Fujian",
+   "title": "Category:Files from Mapillary uploaded by PantheraLeo1359531",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "eb4421fa-d666-40d7-80e9-06f50a819726",
-   "event_ts": "2026-12-06T13:47:23.513000Z",
-   "wiki": "ukwiki",
-   "change_type": "new",
+   "event_id": "f9c5a7ed-0402-4916-a592-a41c6eacba19",
+   "event_ts": "2026-12-06T22:00:37.620000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
    "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u044f:\u0417\u0430\u0441\u043d\u043e\u0432\u0430\u043d\u0456 \u0432 \u0427\u0435\u0445\u0456\u0457 1939",
+   "title": "Category:CC-BY-SA-4.0",
    "is_bot": false,
    "length_old": null,
-   "length_new": 19
+   "length_new": null
   },
   {
-   "event_id": "986b2eeb-00d6-4d09-aeee-3f1a7c213ee5",
-   "event_ts": "2026-12-06T13:47:51.680000Z",
+   "event_id": "861c43e2-fb70-4ec1-b1b8-86646779582d",
+   "event_ts": "2026-12-06T22:00:43.586000Z",
+   "wiki": "ruwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u044f \u00ab\u041f\u043e\u0438\u0441\u043a \u0432\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u0438\u00bb",
+   "is_bot": false,
+   "length_old": 22668,
+   "length_new": 22661
+  },
+  {
+   "event_id": "bb2c24bf-eed3-4910-9630-f716c1021a03",
+   "event_ts": "2026-12-06T21:59:27.939000Z",
    "wiki": "arwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0631\u0648\u0632\u0648\u0646\u062f\u0627 \u062a\u0648\u0645\u0627\u0633",
-   "is_bot": true,
-   "length_old": 10827,
-   "length_new": 10782
-  },
-  {
-   "event_id": "ceadd936-7463-45cc-b58e-c800abf698cf",
-   "event_ts": "2026-12-06T13:46:59.254000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:ISS048-E-67233 - View of Earth.jpg",
-   "is_bot": true,
-   "length_old": 7131,
-   "length_new": 9155
-  },
-  {
-   "event_id": "c60d4875-a165-4000-87be-3959510f2b12",
-   "event_ts": "2026-12-06T13:46:44.222000Z",
-   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Major Historical and Cultural Sites Protected at the Provincial Level in Guangdong",
-   "is_bot": false,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u0644\u0627\u0639\u0628\u0648 \u062f\u0648\u0631\u064a \u0627\u0644\u062f\u0631\u062c\u0629 \u0627\u0644\u062b\u0627\u0644\u062b\u0629 \u0627\u0644\u062a\u0634\u064a\u0644\u064a",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "148939e3-472d-41fe-b198-07c4199d87e4",
-   "event_ts": "2026-12-06T13:46:49.405000Z",
-   "wiki": "bnwiki",
+   "event_id": "b03bdf99-3cf3-4dc4-a407-b74dec90cc37",
+   "event_ts": "2026-12-06T22:00:36.558000Z",
+   "wiki": "commonswiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "\u09b9\u09bf\u09b2\u09bf, \u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u09a6\u09bf\u09a8\u09be\u099c\u09aa\u09c1\u09b0",
+   "namespace": 14,
+   "title": "Category:Bus Route 444 (LACMTA)",
    "is_bot": false,
-   "length_old": 25763,
-   "length_new": 25909
+   "length_old": 57,
+   "length_new": 68
   },
   {
-   "event_id": "a3c521ac-814c-4511-892b-9d5d50573564",
-   "event_ts": "2026-12-06T13:46:12.769000Z",
+   "event_id": "423638ae-bc02-4f36-93f9-a6c30e29d6a9",
+   "event_ts": "2026-12-06T22:00:01.396000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Ozamia clarefacta - John Rosford - 534609269.jpeg",
+   "title": "File:Roosevelt Yearbook 1924; Mirror 1924 - DPLA - 17d3a0eb7267013c7b482051d6f6359a (page 44).jpg",
    "is_bot": true,
-   "length_old": 5464,
-   "length_new": 7491
+   "length_old": 736,
+   "length_new": 4035
+  },
+  {
+   "event_id": "2c0f8c5d-7f92-4949-970b-06028d3dba5f",
+   "event_ts": "2026-12-06T22:00:54.586000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Russian 3-syllable words",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "3a59170c-a7e6-48b3-99fd-bbe105544293",
+   "event_ts": "2026-12-06T22:00:09.915000Z",
+   "wiki": "euwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Svindersviken",
+   "is_bot": true,
+   "length_old": 3043,
+   "length_new": 3196
+  },
+  {
+   "event_id": "7a507f07-bb9d-4b47-afad-d161d4c7f963",
+   "event_ts": "2026-12-06T22:00:28.948000Z",
+   "wiki": "cywiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Rin Yamashita",
+   "is_bot": true,
+   "length_old": 4099,
+   "length_new": 3867
+  },
+  {
+   "event_id": "bcce575c-7e9b-4d17-9319-f2cb0d54939b",
+   "event_ts": "2026-12-06T21:59:56.976000Z",
+   "wiki": "kaawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "58156 1989 GL",
+   "is_bot": true,
+   "length_old": 2228,
+   "length_new": 2252
+  },
+  {
+   "event_id": "f01e4d3c-c199-4c19-a834-6d4545f0670d",
+   "event_ts": "2026-12-06T21:59:10.195000Z",
+   "wiki": "ruwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u0421\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0432 \u043e\u0433\u043b\u0430\u0432\u043b\u0435\u043d\u0438\u0438 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u0430",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +259,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4979,
+   "observed": 4452,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +305,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4979,
-    "silver": 4979,
+    "bronze": 4452,
+    "silver": 4452,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +319,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2646,
-    "gold_edits": 2646
+    "silver_edits": 2577,
+    "gold_edits": 2577
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +339,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2646,
-  "bot_share": 0.4078,
+  "edits": 2577,
+  "bot_share": 0.5173,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 1167
+    "edits": 625
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 479
+    "edits": 519
    },
    {
     "wiki": "enwiki",
-    "edits": 174
+    "edits": 310
    },
    {
     "wiki": "ttwiki",
-    "edits": 132
+    "edits": 257
    },
    {
-    "wiki": "cewiki",
-    "edits": 57
+    "wiki": "arwiki",
+    "edits": 209
    }
   ],
   "top_pages": [
    {
-    "wiki": "metawiki",
-    "title": "Movement Strategy/Initiatives/nl",
-    "edits": 24
+    "wiki": "enwiki",
+    "title": "User talk:Hjspuppies812",
+    "edits": 10
+   },
+   {
+    "wiki": "enwiki",
+    "title": "User:Liz/CSD log",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142396028",
-    "edits": 6
+    "title": "Q75314381",
+    "edits": 8
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Abdelfattah Kato",
+    "edits": 4
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142396031",
-    "edits": 6
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:Dupeljsko jezero s ko\u010do pri krnskih jezerih 2.jpg",
-    "edits": 5
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142395233",
-    "edits": 5
+    "title": "Q6220593",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 33198,
-  "silver.recentchange": 33198,
+  "bronze.recentchange": 37650,
+  "silver.recentchange": 37650,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 629,
-  "gold.bot_share_hour": 8,
-  "gold.top_pages_hour": 80,
+  "gold.edits_per_wiki_hour": 755,
+  "gold.bot_share_hour": 10,
+  "gold.top_pages_hour": 100,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +406,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47656825457"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47707171577"
  },
  "schema_version": 1
 }

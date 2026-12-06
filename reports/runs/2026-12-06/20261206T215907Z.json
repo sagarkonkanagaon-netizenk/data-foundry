@@ -1,0 +1,412 @@
+{
+ "run_id": "20261206T215907Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-06T21:59:07Z",
+ "status": "passed",
+ "finished_at": "2026-12-06T22:01:48Z",
+ "duration_s": 160.34,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.1,
+  "events": 4452,
+  "bytes": 5757345,
+  "window_start": "2026-12-06T21:59:08Z",
+  "window_end": "2026-12-06T22:01:07Z"
+ },
+ "partitions": [
+  "2026-12-06T21",
+  "2026-12-06T22"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-06T21:59:07Z",
+   "duration_s": 120.05,
+   "rows_in": null,
+   "rows_out": 4452,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-06T22:01:07Z",
+   "duration_s": 12.56,
+   "rows_in": 4452,
+   "rows_out": 4452,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-06T21",
+     "2026-12-06T22"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-06T22:01:20Z",
+   "duration_s": 0.32,
+   "rows_in": 4452,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-06T22:01:20Z",
+   "duration_s": 9.03,
+   "rows_in": 4452,
+   "rows_out": 4452,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-06T22:01:29Z",
+   "duration_s": 11.0,
+   "rows_in": 4452,
+   "rows_out": 148,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 126,
+     "gold.bot_share_hour": 2,
+     "gold.top_pages_hour": 20
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-06T22:01:40Z",
+   "duration_s": 4.81,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-06T22:01:45Z",
+   "duration_s": 2.57,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4452,
+  "bronze": 4452,
+  "silver": 4452,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "1254566a-bdd8-43e5-ad47-6dba54a56897",
+   "event_ts": "2026-12-06T21:59:28.492000Z",
+   "wiki": "bewikisource",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "\u041a\u0440\u044b\u0432\u0456\u0447 (\u0447\u0430\u0441\u043e\u043f\u0456\u0441)/1923/1/\u041f\u0440\u044b\u043f\u043e\u0432\u0435\u0441\u044c\u0446\u044c \u0430\u0431 \u0441\u0442\u0430\u0440\u044b\u043c \u043c\u0443\u0436\u0443 \u0456 \u0433\u043e\u0436\u0430\u0439 \u0434\u0437\u0435\u0432\u0435",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f2bb5d3d-dcfc-4a56-a9ac-eccc4a300c99",
+   "event_ts": "2026-12-06T21:59:34.837000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Mapillary uploaded by PantheraLeo1359531",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f9c5a7ed-0402-4916-a592-a41c6eacba19",
+   "event_ts": "2026-12-06T22:00:37.620000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-BY-SA-4.0",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "861c43e2-fb70-4ec1-b1b8-86646779582d",
+   "event_ts": "2026-12-06T22:00:43.586000Z",
+   "wiki": "ruwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u044f \u00ab\u041f\u043e\u0438\u0441\u043a \u0432\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u0438\u00bb",
+   "is_bot": false,
+   "length_old": 22668,
+   "length_new": 22661
+  },
+  {
+   "event_id": "bb2c24bf-eed3-4910-9630-f716c1021a03",
+   "event_ts": "2026-12-06T21:59:27.939000Z",
+   "wiki": "arwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u0644\u0627\u0639\u0628\u0648 \u062f\u0648\u0631\u064a \u0627\u0644\u062f\u0631\u062c\u0629 \u0627\u0644\u062b\u0627\u0644\u062b\u0629 \u0627\u0644\u062a\u0634\u064a\u0644\u064a",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b03bdf99-3cf3-4dc4-a407-b74dec90cc37",
+   "event_ts": "2026-12-06T22:00:36.558000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 14,
+   "title": "Category:Bus Route 444 (LACMTA)",
+   "is_bot": false,
+   "length_old": 57,
+   "length_new": 68
+  },
+  {
+   "event_id": "423638ae-bc02-4f36-93f9-a6c30e29d6a9",
+   "event_ts": "2026-12-06T22:00:01.396000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Roosevelt Yearbook 1924; Mirror 1924 - DPLA - 17d3a0eb7267013c7b482051d6f6359a (page 44).jpg",
+   "is_bot": true,
+   "length_old": 736,
+   "length_new": 4035
+  },
+  {
+   "event_id": "2c0f8c5d-7f92-4949-970b-06028d3dba5f",
+   "event_ts": "2026-12-06T22:00:54.586000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Russian 3-syllable words",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "3a59170c-a7e6-48b3-99fd-bbe105544293",
+   "event_ts": "2026-12-06T22:00:09.915000Z",
+   "wiki": "euwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Svindersviken",
+   "is_bot": true,
+   "length_old": 3043,
+   "length_new": 3196
+  },
+  {
+   "event_id": "7a507f07-bb9d-4b47-afad-d161d4c7f963",
+   "event_ts": "2026-12-06T22:00:28.948000Z",
+   "wiki": "cywiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Rin Yamashita",
+   "is_bot": true,
+   "length_old": 4099,
+   "length_new": 3867
+  },
+  {
+   "event_id": "bcce575c-7e9b-4d17-9319-f2cb0d54939b",
+   "event_ts": "2026-12-06T21:59:56.976000Z",
+   "wiki": "kaawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "58156 1989 GL",
+   "is_bot": true,
+   "length_old": 2228,
+   "length_new": 2252
+  },
+  {
+   "event_id": "f01e4d3c-c199-4c19-a834-6d4545f0670d",
+   "event_ts": "2026-12-06T21:59:10.195000Z",
+   "wiki": "ruwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u0421\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0432 \u043e\u0433\u043b\u0430\u0432\u043b\u0435\u043d\u0438\u0438 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u0430",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4452,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4452,
+    "silver": 4452,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2577,
+    "gold_edits": 2577
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2577,
+  "bot_share": 0.5173,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 625
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 519
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 310
+   },
+   {
+    "wiki": "ttwiki",
+    "edits": 257
+   },
+   {
+    "wiki": "arwiki",
+    "edits": 209
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "enwiki",
+    "title": "User talk:Hjspuppies812",
+    "edits": 10
+   },
+   {
+    "wiki": "enwiki",
+    "title": "User:Liz/CSD log",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q75314381",
+    "edits": 8
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Abdelfattah Kato",
+    "edits": 4
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q6220593",
+    "edits": 4
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 37650,
+  "silver.recentchange": 37650,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 755,
+  "gold.bot_share_hour": 10,
+  "gold.top_pages_hour": 100,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47707171577"
+ },
+ "schema_version": 1
+}
