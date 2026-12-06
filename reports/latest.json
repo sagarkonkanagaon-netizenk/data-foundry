@@ -1,52 +1,52 @@
 {
- "run_id": "20261206T040556Z",
+ "run_id": "20261206T134555Z",
  "trigger": "schedule",
- "started_at": "2026-12-06T04:05:56Z",
+ "started_at": "2026-12-06T13:45:55Z",
  "status": "passed",
- "finished_at": "2026-12-06T04:08:32Z",
- "duration_s": 156.09,
+ "finished_at": "2026-12-06T13:49:49Z",
+ "duration_s": 233.29,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.0,
-  "events": 3568,
-  "bytes": 4445785,
-  "window_start": "2026-12-06T04:05:56Z",
-  "window_end": "2026-12-06T04:07:56Z"
+  "sample_seconds": 120.2,
+  "events": 4979,
+  "bytes": 6574325,
+  "window_start": "2026-12-06T13:45:55Z",
+  "window_end": "2026-12-06T13:47:54Z"
  },
  "partitions": [
-  "2026-12-06T04"
+  "2026-12-06T13"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-06T04:05:56Z",
-   "duration_s": 120.0,
+   "started_at": "2026-12-06T13:45:55Z",
+   "duration_s": 120.18,
    "rows_in": null,
-   "rows_out": 3568,
+   "rows_out": 4979,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-06T04:07:56Z",
-   "duration_s": 12.61,
-   "rows_in": 3568,
-   "rows_out": 3568,
+   "started_at": "2026-12-06T13:47:56Z",
+   "duration_s": 11.08,
+   "rows_in": 4979,
+   "rows_out": 4979,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-06T04"
+     "2026-12-06T13"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-06T04:08:08Z",
-   "duration_s": 0.17,
-   "rows_in": 3568,
+   "started_at": "2026-12-06T13:48:07Z",
+   "duration_s": 0.2,
+   "rows_in": 4979,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-06T04:08:09Z",
-   "duration_s": 8.09,
-   "rows_in": 3568,
-   "rows_out": 3568,
+   "started_at": "2026-12-06T13:48:07Z",
+   "duration_s": 7.61,
+   "rows_in": 4979,
+   "rows_out": 4979,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-06T04:08:17Z",
-   "duration_s": 9.73,
-   "rows_in": 3568,
-   "rows_out": 84,
+   "started_at": "2026-12-06T13:48:14Z",
+   "duration_s": 8.65,
+   "rows_in": 4979,
+   "rows_out": 103,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 73,
+     "gold.edits_per_wiki_hour": 92,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-06T04:08:26Z",
-   "duration_s": 3.19,
+   "started_at": "2026-12-06T13:48:23Z",
+   "duration_s": 2.85,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-06T04:08:30Z",
-   "duration_s": 2.29,
+   "started_at": "2026-12-06T13:48:26Z",
+   "duration_s": 82.71,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 0,
+    "rows_deleted": 6864,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3568,
-  "bronze": 3568,
-  "silver": 3568,
+  "landed": 4979,
+  "bronze": 4979,
+  "silver": 4979,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "861ae959-522f-4cfa-824e-4006eeca9ad2",
-   "event_ts": "2026-12-06T04:06:40.238000Z",
+   "event_id": "3ff2ba8c-0bfa-4136-a3b8-8a33153ada27",
+   "event_ts": "2026-12-06T13:47:36.398000Z",
    "wiki": "commonswiki",
-   "change_type": "log",
-   "namespace": 6,
-   "title": "File:Schale, Inventarnummer J122Lc (5).jpg",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Major Historical and Cultural Sites Protected at the Provincial Level in Guangdong",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "a5456b65-6868-40b1-92bd-8a1f78ae0bbc",
-   "event_ts": "2026-12-06T04:07:54.898000Z",
-   "wiki": "euwiki",
+   "event_id": "a140a59a-aa57-45da-ad81-7d8a8bc4df94",
+   "event_ts": "2026-12-06T13:47:30.571000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q29467088",
+   "is_bot": false,
+   "length_old": 8779,
+   "length_new": 8871
+  },
+  {
+   "event_id": "dc61b906-c162-4d52-9bfa-ee41ec6f5d0e",
+   "event_ts": "2026-12-06T13:46:44.306000Z",
+   "wiki": "ttwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0424\u0430\u043c\u0438\u043b\u0438\u044f \u0413\u0430\u043b\u0432\u0430\u043d, \u042d\u0445\u0438\u0434\u043e \u0421\u0438\u043d\u0430\u043b\u043e\u0430 (\u041c\u0435\u043a\u0441\u0438\u043a\u0430\u043b\u0438)",
+   "is_bot": true,
+   "length_old": 9153,
+   "length_new": 9372
+  },
+  {
+   "event_id": "bb0eefdd-229a-4296-a8ea-374f20d4d61d",
+   "event_ts": "2026-12-06T13:47:34.775000Z",
+   "wiki": "gawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "1363",
+   "is_bot": false,
+   "length_old": 106,
+   "length_new": 107
+  },
+  {
+   "event_id": "b8106f23-aabd-4b8d-a780-b39a19facd78",
+   "event_ts": "2026-12-06T13:47:46.342000Z",
+   "wiki": "ttwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0424\u0430\u043c\u0438\u043b\u0438\u044f \u0413\u0438\u043b\u044c\u0435\u043d, \u042d\u0445\u0438\u0434\u043e \u0411\u0435\u043d\u0438\u0442\u043e \u0425\u0443\u0430\u0440\u0435\u0437 (\u041c\u0435\u043a\u0441\u0438\u043a\u0430\u043b\u0438)",
+   "is_bot": true,
+   "length_old": 9194,
+   "length_new": 9413
+  },
+  {
+   "event_id": "54619f97-75b2-446c-8c57-e305e7c3611a",
+   "event_ts": "2026-12-06T13:47:00.805000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Historical and Cultural Sites Protected at the Provincial Level in Fujian",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "eb4421fa-d666-40d7-80e9-06f50a819726",
+   "event_ts": "2026-12-06T13:47:23.513000Z",
+   "wiki": "ukwiki",
    "change_type": "new",
-   "namespace": 0,
-   "title": "S. insulae",
-   "is_bot": true,
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u044f:\u0417\u0430\u0441\u043d\u043e\u0432\u0430\u043d\u0456 \u0432 \u0427\u0435\u0445\u0456\u0457 1939",
+   "is_bot": false,
    "length_old": null,
-   "length_new": 34
+   "length_new": 19
   },
   {
-   "event_id": "f35883b7-85fb-418f-8a56-d9b31071b01b",
-   "event_ts": "2026-12-06T04:07:27.590000Z",
-   "wiki": "cebwiki",
+   "event_id": "986b2eeb-00d6-4d09-aeee-3f1a7c213ee5",
+   "event_ts": "2026-12-06T13:47:51.680000Z",
+   "wiki": "arwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Isla La Ceiba (pulo sa Kolombiya, Departamento de Norte de Santander)",
+   "title": "\u0631\u0648\u0632\u0648\u0646\u062f\u0627 \u062a\u0648\u0645\u0627\u0633",
    "is_bot": true,
-   "length_old": 5355,
-   "length_new": 5371
+   "length_old": 10827,
+   "length_new": 10782
   },
   {
-   "event_id": "f4d65e6a-6992-4c69-b477-5355f5abb741",
-   "event_ts": "2026-12-06T04:06:13.767000Z",
+   "event_id": "ceadd936-7463-45cc-b58e-c800abf698cf",
+   "event_ts": "2026-12-06T13:46:59.254000Z",
    "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "c434c80f-6672-45e8-94ae-6daa2aa7cee2",
-   "event_ts": "2026-12-06T04:06:20.585000Z",
-   "wiki": "mgwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "cd9c3f95-7a92-4217-9077-793565fbbe1c",
-   "event_ts": "2026-12-06T04:06:18.603000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Self-published work",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "fb2f1755-9351-4f40-ae0c-de66866565ef",
-   "event_ts": "2026-12-06T04:07:07.885000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Moynihan Train Hall",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "fa2209c3-9cf9-498a-a535-f1c65319b3c9",
-   "event_ts": "2026-12-06T04:07:31.387000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:PD NASA",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "e1a5a629-9606-444b-b169-8d932953d812",
-   "event_ts": "2026-12-06T04:06:21.079000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Flickr images missing SDC inception",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9323a7b6-7938-4364-ae19-6b107008d75f",
-   "event_ts": "2026-12-06T04:06:30.572000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "99f050da-18c0-4d21-becd-9c4204556b3e",
-   "event_ts": "2026-12-06T04:07:08.893000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Moynihan Train Hall",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "dc1a36da-9f5c-471a-b8b0-51b6c82240a3",
-   "event_ts": "2026-12-06T04:06:44.638000Z",
-   "wiki": "enwiki",
    "change_type": "edit",
-   "namespace": 2,
-   "title": "User:Dropbear2",
+   "namespace": 6,
+   "title": "File:ISS048-E-67233 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 7131,
+   "length_new": 9155
+  },
+  {
+   "event_id": "c60d4875-a165-4000-87be-3959510f2b12",
+   "event_ts": "2026-12-06T13:46:44.222000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Major Historical and Cultural Sites Protected at the Provincial Level in Guangdong",
    "is_bot": false,
-   "length_old": 4158,
-   "length_new": 4160
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "148939e3-472d-41fe-b198-07c4199d87e4",
+   "event_ts": "2026-12-06T13:46:49.405000Z",
+   "wiki": "bnwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u09b9\u09bf\u09b2\u09bf, \u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u09a6\u09bf\u09a8\u09be\u099c\u09aa\u09c1\u09b0",
+   "is_bot": false,
+   "length_old": 25763,
+   "length_new": 25909
+  },
+  {
+   "event_id": "a3c521ac-814c-4511-892b-9d5d50573564",
+   "event_ts": "2026-12-06T13:46:12.769000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Ozamia clarefacta - John Rosford - 534609269.jpeg",
+   "is_bot": true,
+   "length_old": 5464,
+   "length_new": 7491
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3568,
+   "observed": 4979,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3568,
-    "silver": 3568,
+    "bronze": 4979,
+    "silver": 4979,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1915,
-    "gold_edits": 1915
+    "silver_edits": 2646,
+    "gold_edits": 2646
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1915,
-  "bot_share": 0.4574,
+  "edits": 2646,
+  "bot_share": 0.4078,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 426
+    "edits": 1167
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 408
-   },
-   {
-    "wiki": "euwiki",
-    "edits": 159
+    "edits": 479
    },
    {
     "wiki": "enwiki",
-    "edits": 150
+    "edits": 174
    },
    {
-    "wiki": "plwikisource",
-    "edits": 125
+    "wiki": "ttwiki",
+    "edits": 132
+   },
+   {
+    "wiki": "cewiki",
+    "edits": 57
    }
   ],
   "top_pages": [
    {
-    "wiki": "enwiki",
-    "title": "Jennifer Fulwiler",
+    "wiki": "metawiki",
+    "title": "Movement Strategy/Initiatives/nl",
+    "edits": 24
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142396028",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142396031",
+    "edits": 6
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Dupeljsko jezero s ko\u010do pri krnskih jezerih 2.jpg",
     "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q99521019",
+    "title": "Q142395233",
     "edits": 5
-   },
-   {
-    "wiki": "enwiki",
-    "title": "Bob Lendrum",
-    "edits": 4
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142392474",
-    "edits": 4
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q4853432",
-    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 31610,
-  "silver.recentchange": 31610,
+  "bronze.recentchange": 33198,
+  "silver.recentchange": 33198,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 608,
+  "gold.edits_per_wiki_hour": 629,
   "gold.bot_share_hour": 8,
   "gold.top_pages_hour": 80,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47606461993"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47656825457"
  },
  "schema_version": 1
 }
