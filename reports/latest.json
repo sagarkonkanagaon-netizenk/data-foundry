@@ -1,52 +1,52 @@
 {
- "run_id": "20261205T222520Z",
+ "run_id": "20261206T040556Z",
  "trigger": "schedule",
- "started_at": "2026-12-05T22:25:20Z",
+ "started_at": "2026-12-06T04:05:56Z",
  "status": "passed",
- "finished_at": "2026-12-05T22:27:56Z",
- "duration_s": 155.97,
+ "finished_at": "2026-12-06T04:08:32Z",
+ "duration_s": 156.09,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.2,
-  "events": 3650,
-  "bytes": 4588151,
-  "window_start": "2026-12-05T22:25:19Z",
-  "window_end": "2026-12-05T22:27:19Z"
+  "sample_seconds": 120.0,
+  "events": 3568,
+  "bytes": 4445785,
+  "window_start": "2026-12-06T04:05:56Z",
+  "window_end": "2026-12-06T04:07:56Z"
  },
  "partitions": [
-  "2026-12-05T22"
+  "2026-12-06T04"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-05T22:25:20Z",
-   "duration_s": 120.18,
+   "started_at": "2026-12-06T04:05:56Z",
+   "duration_s": 120.0,
    "rows_in": null,
-   "rows_out": 3650,
+   "rows_out": 3568,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-05T22:27:20Z",
-   "duration_s": 11.93,
-   "rows_in": 3650,
-   "rows_out": 3650,
+   "started_at": "2026-12-06T04:07:56Z",
+   "duration_s": 12.61,
+   "rows_in": 3568,
+   "rows_out": 3568,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-05T22"
+     "2026-12-06T04"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-05T22:27:32Z",
-   "duration_s": 0.13,
-   "rows_in": 3650,
+   "started_at": "2026-12-06T04:08:08Z",
+   "duration_s": 0.17,
+   "rows_in": 3568,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-05T22:27:32Z",
-   "duration_s": 7.77,
-   "rows_in": 3650,
-   "rows_out": 3650,
+   "started_at": "2026-12-06T04:08:09Z",
+   "duration_s": 8.09,
+   "rows_in": 3568,
+   "rows_out": 3568,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-05T22:27:40Z",
-   "duration_s": 9.98,
-   "rows_in": 3650,
-   "rows_out": 85,
+   "started_at": "2026-12-06T04:08:17Z",
+   "duration_s": 9.73,
+   "rows_in": 3568,
+   "rows_out": 84,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 74,
+     "gold.edits_per_wiki_hour": 73,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-05T22:27:50Z",
-   "duration_s": 3.61,
+   "started_at": "2026-12-06T04:08:26Z",
+   "duration_s": 3.19,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,8 +95,8 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-05T22:27:53Z",
-   "duration_s": 2.37,
+   "started_at": "2026-12-06T04:08:30Z",
+   "duration_s": 2.29,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -106,9 +106,9 @@
   }
  ],
  "rows": {
-  "landed": 3650,
-  "bronze": 3650,
-  "silver": 3650,
+  "landed": 3568,
+  "bronze": 3568,
+  "silver": 3568,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "9cdd84fd-7355-4f36-86f7-e670af34abc1",
-   "event_ts": "2026-12-05T22:26:01.215000Z",
-   "wiki": "trwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9a025851-a845-4977-8674-17abb666ead6",
-   "event_ts": "2026-12-05T22:26:25.663000Z",
-   "wiki": "ruwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u042f\u043f\u043e\u043d\u0441\u043a\u0438\u0439 \u044f\u0437\u044b\u043a",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "fafcfea5-88c5-4a75-a30c-efb6733fa4ea",
-   "event_ts": "2026-12-05T22:26:07.185000Z",
+   "event_id": "861ae959-522f-4cfa-824e-4006eeca9ad2",
+   "event_ts": "2026-12-06T04:06:40.238000Z",
    "wiki": "commonswiki",
-   "change_type": "edit",
+   "change_type": "log",
    "namespace": 6,
-   "title": "File:JPL-20022563 - (22563) Xinwang - orbital diagram.svg",
-   "is_bot": true,
-   "length_old": 3605,
-   "length_new": 3961
+   "title": "File:Schale, Inventarnummer J122Lc (5).jpg",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "083a92c9-4b7b-4eb4-9a74-de0862fc00b4",
-   "event_ts": "2026-12-05T22:25:53.560000Z",
-   "wiki": "cewiki",
+   "event_id": "a5456b65-6868-40b1-92bd-8a1f78ae0bbc",
+   "event_ts": "2026-12-06T04:07:54.898000Z",
+   "wiki": "euwiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "S. insulae",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 34
+  },
+  {
+   "event_id": "f35883b7-85fb-418f-8a56-d9b31071b01b",
+   "event_ts": "2026-12-06T04:07:27.590000Z",
+   "wiki": "cebwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "\u0413\u0440\u043e\u0434\u0437\u0435\u043d\u044c",
+   "title": "Isla La Ceiba (pulo sa Kolombiya, Departamento de Norte de Santander)",
    "is_bot": true,
-   "length_old": 4259,
-   "length_new": 4249
+   "length_old": 5355,
+   "length_new": 5371
   },
   {
-   "event_id": "f0cb9347-b7ca-4845-b714-ec4e19aaf68b",
-   "event_ts": "2026-12-05T22:26:07.876000Z",
+   "event_id": "f4d65e6a-6992-4c69-b477-5355f5abb741",
+   "event_ts": "2026-12-06T04:06:13.767000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Photos uploaded by OKA.wiki",
+   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "d616c501-8d86-4793-b92f-a994096b892f",
-   "event_ts": "2026-12-05T22:27:09.374000Z",
-   "wiki": "cewiki",
+   "event_id": "c434c80f-6672-45e8-94ae-6daa2aa7cee2",
+   "event_ts": "2026-12-06T04:06:20.585000Z",
+   "wiki": "mgwiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438:\u0412\u0438\u043a\u0438\u043f\u0435\u0434\u0438:\u0413\u043e\u0447\u0439\u0438\u043d\u0430 \u0439\u0430\u043b\u0430\u043d\u0437\u0430 \u0430\u0433\u04c0\u043e\u043d\u0430\u0448",
+   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "51e615ca-c153-439f-a23d-37c2ec5e75b0",
-   "event_ts": "2026-12-05T22:26:53.691000Z",
+   "event_id": "cd9c3f95-7a92-4217-9077-793565fbbe1c",
+   "event_ts": "2026-12-06T04:06:18.603000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Items with VRTS permission confirmed",
+   "title": "Category:Self-published work",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "88f820e3-51c3-4ba9-9733-4bedfb04f585",
-   "event_ts": "2026-12-05T22:26:04.651000Z",
-   "wiki": "trwiktionary",
+   "event_id": "fb2f1755-9351-4f40-ae0c-de66866565ef",
+   "event_ts": "2026-12-06T04:07:07.885000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Kategori:\u0130ngilizce \u00e7ekimli adlar",
+   "title": "Category:Moynihan Train Hall",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "fa2209c3-9cf9-498a-a535-f1c65319b3c9",
+   "event_ts": "2026-12-06T04:07:31.387000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD NASA",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "b6d0e1a3-19b0-4299-bdc0-46e1232dc41d",
-   "event_ts": "2026-12-05T22:27:19.884000Z",
-   "wiki": "enwiktionary",
+   "event_id": "e1a5a629-9606-444b-b169-8d932953d812",
+   "event_ts": "2026-12-06T04:06:21.079000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Flickr images missing SDC inception",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9323a7b6-7938-4364-ae19-6b107008d75f",
+   "event_ts": "2026-12-06T04:06:30.572000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "99f050da-18c0-4d21-becd-9c4204556b3e",
+   "event_ts": "2026-12-06T04:07:08.893000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Moynihan Train Hall",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "dc1a36da-9f5c-471a-b8b0-51b6c82240a3",
+   "event_ts": "2026-12-06T04:06:44.638000Z",
+   "wiki": "enwiki",
    "change_type": "edit",
-   "namespace": 10,
-   "title": "Template:RQ:az:Balthasar",
+   "namespace": 2,
+   "title": "User:Dropbear2",
    "is_bot": false,
-   "length_old": 408,
-   "length_new": 436
-  },
-  {
-   "event_id": "92fa8c97-ebf5-4a61-8ff1-89fceec71bb9",
-   "event_ts": "2026-12-05T22:25:44.498000Z",
-   "wiki": "plwikisource",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategoria:Uwierzytelniona",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "f6cd63bf-3d85-4c2e-9cc2-02f955b3d9ac",
-   "event_ts": "2026-12-05T22:25:22.192000Z",
-   "wiki": "glwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categor\u00eda:Concellos do departamento da Mancha",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "98d2b89d-a002-476d-b4fa-d908dae78566",
-   "event_ts": "2026-12-05T22:25:37.578000Z",
-   "wiki": "trwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 4158,
+   "length_new": 4160
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3650,
+   "observed": 3568,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3650,
-    "silver": 3650,
+    "bronze": 3568,
+    "silver": 3568,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2035,
-    "gold_edits": 2035
+    "silver_edits": 1915,
+    "gold_edits": 1915
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2035,
-  "bot_share": 0.4948,
+  "edits": 1915,
+  "bot_share": 0.4574,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 481
+    "edits": 426
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 378
-   },
-   {
-    "wiki": "enwiki",
-    "edits": 230
+    "edits": 408
    },
    {
     "wiki": "euwiki",
-    "edits": 166
+    "edits": 159
    },
    {
-    "wiki": "trwiktionary",
-    "edits": 110
+    "wiki": "enwiki",
+    "edits": 150
+   },
+   {
+    "wiki": "plwikisource",
+    "edits": 125
    }
   ],
   "top_pages": [
    {
-    "wiki": "wikidatawiki",
-    "title": "Lexeme:L1821147",
-    "edits": 7
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q112361706",
-    "edits": 7
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:Balakhna 2026-08 1787588732.JPG",
-    "edits": 6
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142391668",
-    "edits": 6
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:Balakhna 2026-08 1787588793.JPG",
+    "wiki": "enwiki",
+    "title": "Jennifer Fulwiler",
     "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q99521019",
+    "edits": 5
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Bob Lendrum",
+    "edits": 4
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142392474",
+    "edits": 4
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q4853432",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 28042,
-  "silver.recentchange": 28042,
+  "bronze.recentchange": 31610,
+  "silver.recentchange": 31610,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 535,
-  "gold.bot_share_hour": 7,
-  "gold.top_pages_hour": 70,
+  "gold.edits_per_wiki_hour": 608,
+  "gold.bot_share_hour": 8,
+  "gold.top_pages_hour": 80,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47576746750"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47606461993"
  },
  "schema_version": 1
 }

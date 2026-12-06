@@ -1,0 +1,410 @@
+{
+ "run_id": "20261206T040556Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-06T04:05:56Z",
+ "status": "passed",
+ "finished_at": "2026-12-06T04:08:32Z",
+ "duration_s": 156.09,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 3568,
+  "bytes": 4445785,
+  "window_start": "2026-12-06T04:05:56Z",
+  "window_end": "2026-12-06T04:07:56Z"
+ },
+ "partitions": [
+  "2026-12-06T04"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-06T04:05:56Z",
+   "duration_s": 120.0,
+   "rows_in": null,
+   "rows_out": 3568,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-06T04:07:56Z",
+   "duration_s": 12.61,
+   "rows_in": 3568,
+   "rows_out": 3568,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-06T04"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-06T04:08:08Z",
+   "duration_s": 0.17,
+   "rows_in": 3568,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-06T04:08:09Z",
+   "duration_s": 8.09,
+   "rows_in": 3568,
+   "rows_out": 3568,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-06T04:08:17Z",
+   "duration_s": 9.73,
+   "rows_in": 3568,
+   "rows_out": 84,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 73,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-06T04:08:26Z",
+   "duration_s": 3.19,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-06T04:08:30Z",
+   "duration_s": 2.29,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3568,
+  "bronze": 3568,
+  "silver": 3568,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "861ae959-522f-4cfa-824e-4006eeca9ad2",
+   "event_ts": "2026-12-06T04:06:40.238000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:Schale, Inventarnummer J122Lc (5).jpg",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a5456b65-6868-40b1-92bd-8a1f78ae0bbc",
+   "event_ts": "2026-12-06T04:07:54.898000Z",
+   "wiki": "euwiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "S. insulae",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 34
+  },
+  {
+   "event_id": "f35883b7-85fb-418f-8a56-d9b31071b01b",
+   "event_ts": "2026-12-06T04:07:27.590000Z",
+   "wiki": "cebwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Isla La Ceiba (pulo sa Kolombiya, Departamento de Norte de Santander)",
+   "is_bot": true,
+   "length_old": 5355,
+   "length_new": 5371
+  },
+  {
+   "event_id": "f4d65e6a-6992-4c69-b477-5355f5abb741",
+   "event_ts": "2026-12-06T04:06:13.767000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c434c80f-6672-45e8-94ae-6daa2aa7cee2",
+   "event_ts": "2026-12-06T04:06:20.585000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "cd9c3f95-7a92-4217-9077-793565fbbe1c",
+   "event_ts": "2026-12-06T04:06:18.603000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Self-published work",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "fb2f1755-9351-4f40-ae0c-de66866565ef",
+   "event_ts": "2026-12-06T04:07:07.885000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Moynihan Train Hall",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "fa2209c3-9cf9-498a-a535-f1c65319b3c9",
+   "event_ts": "2026-12-06T04:07:31.387000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD NASA",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e1a5a629-9606-444b-b169-8d932953d812",
+   "event_ts": "2026-12-06T04:06:21.079000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Flickr images missing SDC inception",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9323a7b6-7938-4364-ae19-6b107008d75f",
+   "event_ts": "2026-12-06T04:06:30.572000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "99f050da-18c0-4d21-becd-9c4204556b3e",
+   "event_ts": "2026-12-06T04:07:08.893000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Moynihan Train Hall",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "dc1a36da-9f5c-471a-b8b0-51b6c82240a3",
+   "event_ts": "2026-12-06T04:06:44.638000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "User:Dropbear2",
+   "is_bot": false,
+   "length_old": 4158,
+   "length_new": 4160
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3568,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3568,
+    "silver": 3568,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 1915,
+    "gold_edits": 1915
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 1915,
+  "bot_share": 0.4574,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 426
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 408
+   },
+   {
+    "wiki": "euwiki",
+    "edits": 159
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 150
+   },
+   {
+    "wiki": "plwikisource",
+    "edits": 125
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "enwiki",
+    "title": "Jennifer Fulwiler",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q99521019",
+    "edits": 5
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Bob Lendrum",
+    "edits": 4
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142392474",
+    "edits": 4
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q4853432",
+    "edits": 4
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 31610,
+  "silver.recentchange": 31610,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 608,
+  "gold.bot_share_hour": 8,
+  "gold.top_pages_hour": 80,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47606461993"
+ },
+ "schema_version": 1
+}
