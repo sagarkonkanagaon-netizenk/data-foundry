@@ -1,0 +1,410 @@
+{
+ "run_id": "20261207T034019Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-07T03:40:19Z",
+ "status": "passed",
+ "finished_at": "2026-12-07T03:42:58Z",
+ "duration_s": 158.89,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 3413,
+  "bytes": 4295827,
+  "window_start": "2026-12-07T03:40:20Z",
+  "window_end": "2026-12-07T03:42:19Z"
+ },
+ "partitions": [
+  "2026-12-07T03"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-07T03:40:19Z",
+   "duration_s": 120.05,
+   "rows_in": null,
+   "rows_out": 3413,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-07T03:42:19Z",
+   "duration_s": 13.23,
+   "rows_in": 3413,
+   "rows_out": 3413,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-07T03"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-07T03:42:33Z",
+   "duration_s": 0.24,
+   "rows_in": 3413,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-07T03:42:33Z",
+   "duration_s": 8.56,
+   "rows_in": 3413,
+   "rows_out": 3413,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-07T03:42:42Z",
+   "duration_s": 10.88,
+   "rows_in": 3413,
+   "rows_out": 71,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 60,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-07T03:42:52Z",
+   "duration_s": 3.42,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-07T03:42:56Z",
+   "duration_s": 2.51,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3413,
+  "bronze": 3413,
+  "silver": 3413,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "422397ff-a4d7-4586-9200-cda01e20882f",
+   "event_ts": "2026-12-07T03:41:03.660000Z",
+   "wiki": "ruwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u041f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u0438 \u0432 \u0436\u0443\u0440\u043d\u0430\u043b\u0435 \u00ab\u0420\u0443\u0441\u0441\u043a\u0430\u044f \u0441\u0442\u0430\u0440\u0438\u043d\u0430\u00bb",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c46dbad4-4edc-495c-a49d-ae471538f74e",
+   "event_ts": "2026-12-07T03:40:44.647000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Escuela Rural Nro. 76..JPG",
+   "is_bot": true,
+   "length_old": 8280,
+   "length_new": 8719
+  },
+  {
+   "event_id": "652584c3-de0e-4afe-9a71-30295cf10aaa",
+   "event_ts": "2026-12-07T03:41:20.181000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Procopio Bonifacio at the Bonifacio Memorial at Mount Nagpatong, Maragondon, Cavite.jpg",
+   "is_bot": false,
+   "length_old": 392,
+   "length_new": 1181
+  },
+  {
+   "event_id": "43cfce73-20eb-4c58-b0d2-3f8ca2366e0c",
+   "event_ts": "2026-12-07T03:42:03.067000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with local object coordinates and missing SDC coordinates",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d20309e7-4e8c-4d38-9ea9-f58164def561",
+   "event_ts": "2026-12-07T03:41:59.435000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-BY-4.0",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "1bd6863a-0ce5-4818-8ee4-ba95ab061205",
+   "event_ts": "2026-12-07T03:42:19.526000Z",
+   "wiki": "cebwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategoriya:CS1 maint: unflagged free DOI",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "db6345b2-9fb6-421a-b2f3-f7cb56b312f2",
+   "event_ts": "2026-12-07T03:41:22.134000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:IA uploads needing categories",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e15eaea0-32f1-4371-876e-7669402da6ca",
+   "event_ts": "2026-12-07T03:41:01.697000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:ISS073-E-965567 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 747,
+   "length_new": 8707
+  },
+  {
+   "event_id": "aa6c2e49-22c0-47c7-beaa-a4b155774504",
+   "event_ts": "2026-12-07T03:41:27.577000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with local object coordinates and missing SDC coordinates",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "78d59480-46c0-4e57-8917-21c1382b25fb",
+   "event_ts": "2026-12-07T03:41:53.318000Z",
+   "wiki": "ruwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u041f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u0438 \u0432 \u0436\u0443\u0440\u043d\u0430\u043b\u0435 \u00ab\u041b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u043d\u0430\u044f \u0433\u0430\u0437\u0435\u0442\u0430\u00bb",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "60dddaa1-a3e3-403a-b289-35c999a0bd2b",
+   "event_ts": "2026-12-07T03:42:19.364000Z",
+   "wiki": "astwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Ciud\u00e1 de Panam\u00e1",
+   "is_bot": true,
+   "length_old": 92029,
+   "length_new": 92029
+  },
+  {
+   "event_id": "b6b42025-f03a-44a0-bc5a-3057fc3ea4ec",
+   "event_ts": "2026-12-07T03:41:21.599000Z",
+   "wiki": "ttwiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Kir\u0131lina",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 30
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3413,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3413,
+    "silver": 3413,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 1873,
+    "gold_edits": 1873
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 1873,
+  "bot_share": 0.6199,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 713
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 265
+   },
+   {
+    "wiki": "ttwiki",
+    "edits": 203
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 186
+   },
+   {
+    "wiki": "ruwikisource",
+    "edits": 87
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "commonswiki",
+    "title": "User talk:\u0645\u0647\u0631\u062f\u0627\u062f \u0641\u0631\u0627\u062f\u06cc\u0633",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142401138",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Wikidata:News/ko",
+    "edits": 4
+   },
+   {
+    "wiki": "enwiki",
+    "title": "RTI Producciones",
+    "edits": 3
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Ross Swartz",
+    "edits": 3
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 41063,
+  "silver.recentchange": 41063,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 815,
+  "gold.bot_share_hour": 11,
+  "gold.top_pages_hour": 110,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47743895061"
+ },
+ "schema_version": 1
+}
