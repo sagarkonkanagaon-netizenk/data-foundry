@@ -1,0 +1,410 @@
+{
+ "run_id": "20261207T155114Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-07T15:51:14Z",
+ "status": "passed",
+ "finished_at": "2026-12-07T15:54:54Z",
+ "duration_s": 219.99,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 5479,
+  "bytes": 6916893,
+  "window_start": "2026-12-07T15:51:14Z",
+  "window_end": "2026-12-07T15:53:14Z"
+ },
+ "partitions": [
+  "2026-12-07T15"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-07T15:51:14Z",
+   "duration_s": 120.01,
+   "rows_in": null,
+   "rows_out": 5479,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-07T15:53:14Z",
+   "duration_s": 10.17,
+   "rows_in": 5479,
+   "rows_out": 5479,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-07T15"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-07T15:53:24Z",
+   "duration_s": 0.21,
+   "rows_in": 5479,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-07T15:53:24Z",
+   "duration_s": 7.38,
+   "rows_in": 5479,
+   "rows_out": 5479,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-07T15:53:32Z",
+   "duration_s": 8.84,
+   "rows_in": 5479,
+   "rows_out": 101,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 90,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-07T15:53:41Z",
+   "duration_s": 2.72,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-07T15:53:43Z",
+   "duration_s": 70.64,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 8652,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5479,
+  "bronze": 5479,
+  "silver": 5479,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "0b9b5ac0-1e0a-41cf-a577-03e573f34eea",
+   "event_ts": "2026-12-07T15:51:16.728000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Team Mildenhall executes first-ever taxiway flight operations (10139234).jpg",
+   "is_bot": true,
+   "length_old": 9671,
+   "length_new": 11726
+  },
+  {
+   "event_id": "1fe7077b-d860-4c40-82ef-372508b8b2ed",
+   "event_ts": "2026-12-07T15:52:21.448000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q13647915",
+   "is_bot": false,
+   "length_old": 15669,
+   "length_new": 16848
+  },
+  {
+   "event_id": "e20afed2-f7d2-4ec3-9e1e-5f486db5072b",
+   "event_ts": "2026-12-07T15:51:20.775000Z",
+   "wiki": "nlwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "Gebruiker:Jane023/schilderijen van Gerard Dou",
+   "is_bot": false,
+   "length_old": 139947,
+   "length_new": 141605
+  },
+  {
+   "event_id": "0d467184-a6f6-49a7-a6ce-773be04e0ba1",
+   "event_ts": "2026-12-07T15:52:55.391000Z",
+   "wiki": "astwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Choi Kyu-hah",
+   "is_bot": true,
+   "length_old": 4041,
+   "length_new": 4041
+  },
+  {
+   "event_id": "f72250e7-a534-4254-a920-0f474f427711",
+   "event_ts": "2026-12-07T15:53:09.104000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Uncategorized from December 2026",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a8fb81c2-f955-463c-b44d-9e96de897f02",
+   "event_ts": "2026-12-07T15:51:47.122000Z",
+   "wiki": "dewikisource",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "RE:Herakleides 5",
+   "is_bot": false,
+   "length_old": 491,
+   "length_new": 487
+  },
+  {
+   "event_id": "51b6ca05-02ff-4535-8632-6f7a1e320aff",
+   "event_ts": "2026-12-07T15:52:08.661000Z",
+   "wiki": "bewiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "\u0420. \u0411\u043e\u0439\u043a\u0430",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 24
+  },
+  {
+   "event_id": "fb3388a7-8e52-4663-9a89-f9afa9fb15f0",
+   "event_ts": "2026-12-07T15:52:03.820000Z",
+   "wiki": "trwiktionary",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "tutmayalarm\u0131\u015f",
+   "is_bot": false,
+   "length_old": 97,
+   "length_new": 98
+  },
+  {
+   "event_id": "ebdad4e4-3024-4f9b-ae89-81ccaa4f12fe",
+   "event_ts": "2026-12-07T15:51:15.164000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD-old missing SDC copyright status",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9539fa37-9131-4cf9-b309-244bef63776b",
+   "event_ts": "2026-12-07T15:53:07.305000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Black and white aerial photographs by swisstopo in 1996",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b2e52acf-9ab1-4250-875d-23c4bbb2347e",
+   "event_ts": "2026-12-07T15:51:31.716000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD-algorithm",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d8755b7b-f806-41b6-9ed4-9db98d2d50a1",
+   "event_ts": "2026-12-07T15:52:26.522000Z",
+   "wiki": "ptwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Categoria:!Artigos de import\u00e2ncia desconhecida sobre sa\u00fade",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5479,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5479,
+    "silver": 5479,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 3125,
+    "gold_edits": 3125
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 3125,
+  "bot_share": 0.449,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 934
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 854
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 226
+   },
+   {
+    "wiki": "bewiki",
+    "edits": 222
+   },
+   {
+    "wiki": "ttwiki",
+    "edits": 146
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142406566",
+    "edits": 15
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q19559832",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q65097472",
+    "edits": 8
+   },
+   {
+    "wiki": "dewiki",
+    "title": "Robert Weller",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q1704731",
+    "edits": 6
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 42257,
+  "silver.recentchange": 42257,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 834,
+  "gold.bot_share_hour": 11,
+  "gold.top_pages_hour": 110,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47859002143"
+ },
+ "schema_version": 1
+}
