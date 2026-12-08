@@ -1,52 +1,52 @@
 {
- "run_id": "20261208T051500Z",
+ "run_id": "20261208T165711Z",
  "trigger": "schedule",
- "started_at": "2026-12-08T05:15:00Z",
+ "started_at": "2026-12-08T16:57:11Z",
  "status": "passed",
- "finished_at": "2026-12-08T05:19:16Z",
- "duration_s": 256.51,
+ "finished_at": "2026-12-08T17:01:35Z",
+ "duration_s": 264.27,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.3,
-  "events": 4655,
-  "bytes": 6054178,
-  "window_start": "2026-12-08T05:15:00Z",
-  "window_end": "2026-12-08T05:16:59Z"
+  "sample_seconds": 120.4,
+  "events": 4218,
+  "bytes": 5504275,
+  "window_start": "2026-12-08T16:57:11Z",
+  "window_end": "2026-12-08T16:59:11Z"
  },
  "partitions": [
-  "2026-12-08T05"
+  "2026-12-08T16"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-08T05:15:00Z",
-   "duration_s": 120.33,
+   "started_at": "2026-12-08T16:57:11Z",
+   "duration_s": 120.35,
    "rows_in": null,
-   "rows_out": 4655,
+   "rows_out": 4218,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-08T05:17:00Z",
-   "duration_s": 13.55,
-   "rows_in": 4655,
-   "rows_out": 4655,
+   "started_at": "2026-12-08T16:59:12Z",
+   "duration_s": 13.22,
+   "rows_in": 4218,
+   "rows_out": 4218,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-08T05"
+     "2026-12-08T16"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-08T05:17:14Z",
-   "duration_s": 0.28,
-   "rows_in": 4655,
+   "started_at": "2026-12-08T16:59:25Z",
+   "duration_s": 0.27,
+   "rows_in": 4218,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,25 +56,25 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-08T05:17:14Z",
-   "duration_s": 9.05,
-   "rows_in": 4655,
-   "rows_out": 4653,
+   "started_at": "2026-12-08T16:59:25Z",
+   "duration_s": 8.5,
+   "rows_in": 4218,
+   "rows_out": 4218,
    "detail": {
-    "quarantined": 2,
+    "quarantined": 0,
     "duplicates": 0
    }
   },
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-08T05:17:23Z",
-   "duration_s": 10.8,
-   "rows_in": 4653,
-   "rows_out": 91,
+   "started_at": "2026-12-08T16:59:33Z",
+   "duration_s": 11.13,
+   "rows_in": 4218,
+   "rows_out": 108,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 80,
+     "gold.edits_per_wiki_hour": 97,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-08T05:17:34Z",
-   "duration_s": 4.66,
+   "started_at": "2026-12-08T16:59:45Z",
+   "duration_s": 3.58,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,178 +95,161 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-08T05:17:38Z",
-   "duration_s": 97.84,
+   "started_at": "2026-12-08T16:59:48Z",
+   "duration_s": 107.22,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 24812,
+    "rows_deleted": 8983,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4655,
-  "bronze": 4655,
-  "silver": 4653,
-  "quarantine": 2,
+  "landed": 4218,
+  "bronze": 4218,
+  "silver": 4218,
+  "quarantine": 0,
   "duplicates": 0
  },
  "rejects": {
-  "total": 2,
-  "rate": 0.0004,
-  "by_reason": {
-   "filtered:domain": 2
-  },
-  "samples": [
-   {
-    "reason": "filtered:domain",
-    "event_id": "c0975367-67f3-4286-bbf6-495128d74575",
-    "event_hour": "2026-12-08T05",
-    "line": 1903,
-    "raw": "{\"$schema\":\"/mediawiki/recentchange/1.0.1\",\"meta\":{\"dt\":\"2026-12-08T05:15:00.000Z\",\"stream\":\"mediawiki.recentchange\",\"domain\":\"canary\",\"id\":\"c0975367-67f3-4286-bbf6-495128d74575\",\"request_id\":\"84c144be-ca35-4741-988f-871ca0a3c1ed\",\"topic\":\"eqiad.mediawiki.recentchange\",\"partition\":0,\"offset\":6652844"
-   },
-   {
-    "reason": "filtered:domain",
-    "event_id": "0c7b188d-70bf-421e-bbda-d6bf4203a1a6",
-    "event_hour": "2026-12-08T05",
-    "line": 1918,
-    "raw": "{\"$schema\":\"/mediawiki/recentchange/1.0.1\",\"meta\":{\"dt\":\"2026-12-08T05:15:00.000Z\",\"stream\":\"mediawiki.recentchange\",\"domain\":\"canary\",\"id\":\"0c7b188d-70bf-421e-bbda-d6bf4203a1a6\",\"request_id\":\"d1f83dfd-2fcc-4b8c-bea8-88c5bccdf4ea\",\"topic\":\"codfw.mediawiki.recentchange\",\"partition\":0,\"offset\":2224841"
-   }
-  ]
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
  },
  "samples": [
   {
-   "event_id": "b16dc27c-e52d-4e11-b58d-5df3de3765ff",
-   "event_ts": "2026-12-08T05:15:08.520000Z",
-   "wiki": "commonswiki",
+   "event_id": "72c71437-6a01-461a-a29b-6d774ec46029",
+   "event_ts": "2026-12-08T16:57:46.560000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Dimitrios Kontodimos",
+   "is_bot": false,
+   "length_old": 5172,
+   "length_new": 5258
+  },
+  {
+   "event_id": "4bd0fee9-c77e-494f-a302-6346bff6bb5c",
+   "event_ts": "2026-12-08T16:58:26.223000Z",
+   "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Files from Flickr with bad file names",
+   "title": "Category:Articles containing suspected AI-generated texts from January 2026",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "0808cb5d-1af2-43a7-8486-e1d745f065f3",
-   "event_ts": "2026-12-08T05:16:50.293000Z",
+   "event_id": "ae355b94-3eb4-4c1e-ad5b-60c08229a342",
+   "event_ts": "2026-12-08T16:58:32.801000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Oxygyne myanmarensis",
+   "is_bot": false,
+   "length_old": 2308,
+   "length_new": 2326
+  },
+  {
+   "event_id": "a336f2b6-30ef-4483-8ee0-46831b08ae8d",
+   "event_ts": "2026-12-08T16:57:48.239000Z",
+   "wiki": "etwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "K\u00f5nnu m\u00f5is (Kuusalu)",
+   "is_bot": true,
+   "length_old": 2007,
+   "length_new": 1996
+  },
+  {
+   "event_id": "a669e427-7ae5-439e-9b20-0eb0d82a7812",
+   "event_ts": "2026-12-08T16:59:03.704000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q138411877",
+   "title": "Q23925022",
    "is_bot": false,
-   "length_old": 5937,
-   "length_new": 7080
+   "length_old": 53814,
+   "length_new": 53900
   },
   {
-   "event_id": "84c4729b-aacd-4a11-b84e-1154a8e556e5",
-   "event_ts": "2026-12-08T05:16:00.599000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Smb1469k (19406971549).jpg",
-   "is_bot": false,
-   "length_old": 7875,
-   "length_new": 7926
-  },
-  {
-   "event_id": "1e1c6d57-631c-4aa0-800d-b1471e4f1258",
-   "event_ts": "2026-12-08T05:15:31.676000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Taken with Nikon Z 9",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "3a97c55d-15c3-4311-b459-0a9d48e6d1d4",
-   "event_ts": "2026-12-08T05:16:07.774000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Pa669b (19029181904).jpg",
-   "is_bot": false,
-   "length_old": 8973,
-   "length_new": 9024
-  },
-  {
-   "event_id": "f10a22d2-eae7-4d8e-9e46-53437b3bd005",
-   "event_ts": "2026-12-08T05:15:45.410000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Day Lane descending to Low Lane - geograph.org.uk - 7947232.jpg",
-   "is_bot": false,
-   "length_old": 11789,
-   "length_new": 11827
-  },
-  {
-   "event_id": "4b40bbd5-a314-461a-8140-125da1965325",
-   "event_ts": "2026-12-08T05:15:57.259000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:ISS Expedition 73 Crew Earth Observations (dump)",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "245b0654-fe17-4749-b6e9-cd8530005c0c",
-   "event_ts": "2026-12-08T05:16:00.476000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Files with PermissionTicket template but without P6305 SDC statement",
+   "event_id": "e49b0ed5-ea8b-4bb0-813d-d6703d9f5fc7",
+   "event_ts": "2026-12-08T16:58:13.781000Z",
+   "wiki": "itwiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "Romeo Benetti",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "c56a6c7d-a85a-4f70-8261-57fc4ea5bd8b",
-   "event_ts": "2026-12-08T05:15:37.341000Z",
-   "wiki": "commonswiki",
+   "event_id": "e5177ea5-4fe4-4df8-8265-34bc456d36dc",
+   "event_ts": "2026-12-08T16:57:37.294000Z",
+   "wiki": "ukwiki",
    "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Zygmunt Sidorowicz - Matka Boska pod krzy\u017cem.jpg",
-   "is_bot": true,
-   "length_old": 2916,
-   "length_new": 5367
-  },
-  {
-   "event_id": "97268751-1558-4a7e-9017-1462abaa61f9",
-   "event_ts": "2026-12-08T05:15:29.957000Z",
-   "wiki": "arwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u062a\u0635\u0646\u064a\u0641:\u062a\u062d\u0648\u064a\u0644\u0627\u062a \u0628\u0639\u062f \u0627\u0644\u0646\u0642\u0644",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "c15131a2-bb4d-48f5-ad02-5690cb345383",
-   "event_ts": "2026-12-08T05:15:27.816000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Asv10 (16265947864).jpg",
+   "namespace": 0,
+   "title": "McDonnell F2H Banshee",
    "is_bot": false,
-   "length_old": 10719,
-   "length_new": 10770
+   "length_old": 33814,
+   "length_new": 34702
   },
   {
-   "event_id": "042933a3-b763-48ce-b91e-2033a08cd69a",
-   "event_ts": "2026-12-08T05:15:26.046000Z",
+   "event_id": "bf7317e5-b41d-4375-a851-0e62e9e79e1a",
+   "event_ts": "2026-12-08T16:58:59.240000Z",
+   "wiki": "ptwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "IFK Norrk\u00f6ping",
+   "is_bot": false,
+   "length_old": 12361,
+   "length_new": 12380
+  },
+  {
+   "event_id": "d7b23d60-c681-4a8c-b97f-214ace20479e",
+   "event_ts": "2026-12-08T16:57:40.730000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "List of songs based on literary works",
+   "is_bot": true,
+   "length_old": 157179,
+   "length_new": 157361
+  },
+  {
+   "event_id": "7003b812-4804-41b1-bc9e-8323a8d32633",
+   "event_ts": "2026-12-08T16:58:25.331000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "2026\u201327 New Jersey Devils season",
+   "is_bot": false,
+   "length_old": 50551,
+   "length_new": 50566
+  },
+  {
+   "event_id": "9cfe6b2d-a8ae-4118-a912-4a13ccee7265",
+   "event_ts": "2026-12-08T16:57:32.769000Z",
    "wiki": "fawiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u0631\u062f\u0647:\u0635\u0641\u062d\u0647\u200c\u0647\u0627\u06cc \u062d\u0627\u0648\u06cc \u0627\u0644\u06af\u0648\u06cc \u062f\u0631\u06af\u0627\u0647 \u062e\u0627\u0644\u06cc",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0698\u0627\u0646 \u06cc\u06a9\u0645 (\u062f\u0648\u06a9 \u0628\u0648\u0631\u06af\u0648\u0646\u06cc)",
    "is_bot": true,
-   "length_old": null,
-   "length_new": null
+   "length_old": 4267,
+   "length_new": 4264
+  },
+  {
+   "event_id": "2648d882-fffa-46e5-ac4a-049a3c9833c3",
+   "event_ts": "2026-12-08T16:59:08.461000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q89139429",
+   "is_bot": false,
+   "length_old": 66797,
+   "length_new": 66869
   }
  ],
  "dq": [
@@ -274,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4655,
+   "observed": 4218,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -320,9 +303,9 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4655,
-    "silver": 4653,
-    "quarantine": 2,
+    "bronze": 4218,
+    "silver": 4218,
+    "quarantine": 0,
     "duplicates": 0
    },
    "threshold": "bronze = silver + quarantine + duplicates",
@@ -334,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2695,
-    "gold_edits": 2695
+    "silver_edits": 2373,
+    "gold_edits": 2373
    },
    "threshold": "equal",
    "severity": "error",
@@ -345,7 +328,7 @@
    "check": "reject_rate",
    "target": "silver.quarantine",
    "status": "pass",
-   "observed": 0.0004,
+   "observed": 0.0,
    "threshold": "<= 0.05",
    "severity": "warn",
    "detail": ""
@@ -354,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2695,
-  "bot_share": 0.4564,
+  "edits": 2373,
+  "bot_share": 0.3308,
   "top_wikis": [
    {
-    "wiki": "commonswiki",
-    "edits": 1446
+    "wiki": "wikidatawiki",
+    "edits": 672
    },
    {
-    "wiki": "wikidatawiki",
-    "edits": 520
+    "wiki": "commonswiki",
+    "edits": 379
    },
    {
     "wiki": "enwiki",
-    "edits": 202
+    "edits": 340
    },
    {
-    "wiki": "trwiktionary",
-    "edits": 35
+    "wiki": "arwiktionary",
+    "edits": 96
    },
    {
-    "wiki": "frwiki",
-    "edits": 33
+    "wiki": "kawiki",
+    "edits": 80
    }
   ],
   "top_pages": [
    {
-    "wiki": "wikidatawiki",
-    "title": "Q142401610",
-    "edits": 5
-   },
-   {
-    "wiki": "astwiki",
-    "title": "Hipertensi\u00f3n arterial",
-    "edits": 4
-   },
-   {
-    "wiki": "idwiki",
-    "title": "Knives Out",
-    "edits": 4
+    "wiki": "wikifunctionswiki",
+    "title": "Wikifunctions:OpenFunctions/ro",
+    "edits": 14
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q140191060",
-    "edits": 4
+    "title": "Q541936",
+    "edits": 8
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142410089",
-    "edits": 4
+    "title": "Q142210667",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142418946",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q3130566",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 34632,
-  "silver.recentchange": 34630,
+  "bronze.recentchange": 34414,
+  "silver.recentchange": 34412,
   "silver.quarantine": 2,
-  "gold.edits_per_wiki_hour": 695,
+  "gold.edits_per_wiki_hour": 692,
   "gold.bot_share_hour": 9,
   "gold.top_pages_hour": 90,
   "keep_hours": 72,
@@ -421,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/47992704972"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/48112189183"
  },
  "schema_version": 1
 }
