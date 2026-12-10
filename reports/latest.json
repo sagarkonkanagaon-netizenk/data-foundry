@@ -1,52 +1,52 @@
 {
- "run_id": "20261209T170517Z",
+ "run_id": "20261210T070051Z",
  "trigger": "schedule",
- "started_at": "2026-12-09T17:05:17Z",
+ "started_at": "2026-12-10T07:00:51Z",
  "status": "passed",
- "finished_at": "2026-12-09T17:09:04Z",
- "duration_s": 226.59,
+ "finished_at": "2026-12-10T07:04:50Z",
+ "duration_s": 239.82,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 4528,
-  "bytes": 5824385,
-  "window_start": "2026-12-09T17:05:17Z",
-  "window_end": "2026-12-09T17:07:17Z"
+  "events": 3688,
+  "bytes": 4764377,
+  "window_start": "2026-12-10T07:00:51Z",
+  "window_end": "2026-12-10T07:02:51Z"
  },
  "partitions": [
-  "2026-12-09T17"
+  "2026-12-10T07"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-09T17:05:17Z",
-   "duration_s": 120.01,
+   "started_at": "2026-12-10T07:00:51Z",
+   "duration_s": 120.03,
    "rows_in": null,
-   "rows_out": 4528,
+   "rows_out": 3688,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-09T17:07:17Z",
-   "duration_s": 9.88,
-   "rows_in": 4528,
-   "rows_out": 4528,
+   "started_at": "2026-12-10T07:02:51Z",
+   "duration_s": 10.34,
+   "rows_in": 3688,
+   "rows_out": 3688,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-09T17"
+     "2026-12-10T07"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-09T17:07:27Z",
+   "started_at": "2026-12-10T07:03:01Z",
    "duration_s": 0.17,
-   "rows_in": 4528,
+   "rows_in": 3688,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-09T17:07:27Z",
-   "duration_s": 6.92,
-   "rows_in": 4528,
-   "rows_out": 4528,
+   "started_at": "2026-12-10T07:03:01Z",
+   "duration_s": 6.84,
+   "rows_in": 3688,
+   "rows_out": 3688,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-09T17:07:34Z",
-   "duration_s": 8.68,
-   "rows_in": 4528,
-   "rows_out": 101,
+   "started_at": "2026-12-10T07:03:08Z",
+   "duration_s": 8.7,
+   "rows_in": 3688,
+   "rows_out": 88,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 90,
+     "gold.edits_per_wiki_hour": 77,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-09T17:07:43Z",
-   "duration_s": 3.06,
+   "started_at": "2026-12-10T07:03:17Z",
+   "duration_s": 2.94,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-09T17:07:46Z",
-   "duration_s": 77.86,
+   "started_at": "2026-12-10T07:03:20Z",
+   "duration_s": 90.78,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 17281,
+    "rows_deleted": 15949,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4528,
-  "bronze": 4528,
-  "silver": 4528,
+  "landed": 3688,
+  "bronze": 3688,
+  "silver": 3688,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,134 +120,134 @@
  },
  "samples": [
   {
-   "event_id": "53cc4a27-cccb-4fac-8679-b402a0fc7557",
-   "event_ts": "2026-12-09T17:06:01.843000Z",
-   "wiki": "ruwiki",
-   "change_type": "edit",
-   "namespace": 4,
-   "title": "\u0412\u0438\u043a\u0438\u043f\u0435\u0434\u0438\u044f:\u041a \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044e/15 \u0441\u0442\u0430\u0442\u0435\u0439 \u0432 \u043c\u0435\u0441\u044f\u0446/\u041e\u0442\u0447\u0451\u0442\u044b \u043e \u0440\u0430\u0431\u043e\u0442\u0435",
-   "is_bot": false,
-   "length_old": 59068,
-   "length_new": 59198
-  },
-  {
-   "event_id": "4261ab30-b54c-48e3-b332-ffa46961034c",
-   "event_ts": "2026-12-09T17:05:55.678000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q29016910",
-   "is_bot": false,
-   "length_old": 14257,
-   "length_new": 14442
-  },
-  {
-   "event_id": "9bf45374-a6ec-40f1-8c0c-ba5df14d8ce4",
-   "event_ts": "2026-12-09T17:06:48.755000Z",
+   "event_id": "359d144c-0f66-49bf-9882-5d979a3e362f",
+   "event_ts": "2026-12-10T07:02:32.751000Z",
    "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:COLLECTION DE BRIENNE. 220-226 \u00ab Assembl\u00e9es g\u00e9n\u00e9rales politiques de ceux de la Religion pr\u00e9tendue r\u00e9form\u00e9e \u00bb tenues en France. (1572-1625). 222 III. Ann\u00e9es 1601-1611. - btv1b52506553q (250 of 660).jpg",
-   "is_bot": true,
-   "length_old": 2788,
-   "length_new": 2784
-  },
-  {
-   "event_id": "0388303e-84eb-425a-b5d8-ad0744c4fd2e",
-   "event_ts": "2026-12-09T17:05:44.235000Z",
-   "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Pages using infobox song with deprecated parameters",
+   "title": "Category:Books in the Bayerische Staatsbibliothek",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "30fd3996-88c8-46c3-8918-ac42801f898e",
-   "event_ts": "2026-12-09T17:06:07.886000Z",
-   "wiki": "elwiktionary",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Auriol",
-   "is_bot": true,
-   "length_old": 475,
-   "length_new": 475
+   "event_id": "bb42fba2-09d5-48e9-93a8-89635eb5101e",
+   "event_ts": "2026-12-10T07:02:48.594000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:Catalogue d'une curieuse collection de livres sur l'histoire g\u00e9n\u00e9rale et particuli\u00e8re et sur les idiomes des provinces de la France - dont la vente aura lieu le 20 mars p (IA gri cataloguedun00regn).pdf",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "bd489b39-1a27-419b-b395-348ab2e2af30",
-   "event_ts": "2026-12-09T17:05:46.763000Z",
+   "event_id": "c63a41a0-3263-4618-bb83-2e76e5fece90",
+   "event_ts": "2026-12-10T07:02:07.819000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "df84fc2e-1dd7-4be9-a21d-bb4f78d1e0cb",
+   "event_ts": "2026-12-10T07:00:54.247000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Isocossus telisai - dhfischer - 401894124.jpeg",
+   "is_bot": true,
+   "length_old": 5265,
+   "length_new": 7293
+  },
+  {
+   "event_id": "c4b4a235-2007-48d3-9098-020a2fe916ae",
+   "event_ts": "2026-12-10T07:02:50.602000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:ISS Expedition 73 Crew Earth Observations (dump)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ac2333a3-2c69-4cff-942d-ba2b24217bc7",
+   "event_ts": "2026-12-10T07:02:06.519000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:ISS053-E-430038 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 7585,
+   "length_new": 9612
+  },
+  {
+   "event_id": "f18aa3a5-7a2c-4514-baa8-a01e46bbc841",
+   "event_ts": "2026-12-10T07:02:45.030000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Body and tail proportions in Cheirodon fish species.svg",
+   "is_bot": false,
+   "length_old": 689,
+   "length_new": 2543
+  },
+  {
+   "event_id": "4189d1b1-cd6c-4d5c-baf7-71498b59f8fd",
+   "event_ts": "2026-12-10T07:00:53.797000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:20th-century black and white portrait photographs of sitting women at full length",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f913d7d8-e022-4e33-bfbd-bb31b3d38b04",
+   "event_ts": "2026-12-10T07:02:15.747000Z",
+   "wiki": "itwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Categoria:Trascrizione ISO/TR 11941 delle parole in coreano",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b7364f0a-c437-459a-bf9c-5fd460ccc018",
+   "event_ts": "2026-12-10T07:01:57.859000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q142438311",
-   "is_bot": false,
-   "length_old": 2246,
-   "length_new": 2679
-  },
-  {
-   "event_id": "e804bf95-2065-44e7-9da1-012087b9f1f5",
-   "event_ts": "2026-12-09T17:07:16.206000Z",
-   "wiki": "trwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0130skilip",
-   "is_bot": false,
-   "length_old": 56674,
-   "length_new": 56670
-  },
-  {
-   "event_id": "817a3e77-58e0-4433-9c50-460d1dd9c749",
-   "event_ts": "2026-12-09T17:06:07.539000Z",
-   "wiki": "frwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Ettahrir",
+   "title": "Q5185954",
    "is_bot": true,
-   "length_old": 2062,
-   "length_new": 2106
+   "length_old": 59648,
+   "length_new": 59884
   },
   {
-   "event_id": "a62b6972-00cf-4e5d-8cec-6292e4553233",
-   "event_ts": "2026-12-09T17:06:36.620000Z",
+   "event_id": "00ad5137-5462-41c6-a49c-56816ba3927b",
+   "event_ts": "2026-12-10T07:00:58.279000Z",
    "wiki": "enwiki",
-   "change_type": "new",
-   "namespace": 3,
-   "title": "User talk:180.211.26.133",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": 37
-  },
-  {
-   "event_id": "9fdac7f3-52f2-4bc0-a774-f274cae33227",
-   "event_ts": "2026-12-09T17:06:09.794000Z",
-   "wiki": "mgwiktionary",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "\u00e9vtizedekben",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 272
-  },
-  {
-   "event_id": "24a3144c-eb8a-4ca4-be72-757f2448d1ca",
-   "event_ts": "2026-12-09T17:07:04.257000Z",
-   "wiki": "cywiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Kara Bela",
-   "is_bot": true,
-   "length_old": 2620,
-   "length_new": 2579
-  },
-  {
-   "event_id": "4b6a7ba6-01c6-4c25-85f3-211b2a32a1e1",
-   "event_ts": "2026-12-09T17:05:41.349000Z",
-   "wiki": "frwiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Cat\u00e9gorie:Wiktionnaire:Sections utilisant un alias",
+   "title": "Category:WikiProject banners without banner shells",
    "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "0f64da47-0892-444d-a1c9-0b858323f6bd",
+   "event_ts": "2026-12-10T07:01:20.911000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Egyptian Arabic 3-letter roots",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   }
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4528,
+   "observed": 3688,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4528,
-    "silver": 4528,
+    "bronze": 3688,
+    "silver": 3688,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2627,
-    "gold_edits": 2627
+    "silver_edits": 2316,
+    "gold_edits": 2316
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2627,
-  "bot_share": 0.4439,
+  "edits": 2316,
+  "bot_share": 0.5712,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 952
+    "edits": 833
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 781
+    "edits": 713
    },
    {
     "wiki": "enwiki",
-    "edits": 266
+    "edits": 207
    },
    {
-    "wiki": "elwiktionary",
-    "edits": 137
+    "wiki": "dewiki",
+    "edits": 71
    },
    {
     "wiki": "frwiki",
-    "edits": 60
+    "edits": 37
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q142433876",
-    "edits": 22
+    "title": "Q141111027",
+    "edits": 19
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142429307",
-    "edits": 21
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142438312",
-    "edits": 16
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142438289",
+    "title": "Q134541",
     "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q103322482",
+    "title": "Q142443012",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142443014",
     "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q65931129",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 30143,
-  "silver.recentchange": 30141,
+  "bronze.recentchange": 25966,
+  "silver.recentchange": 25964,
   "silver.quarantine": 2,
-  "gold.edits_per_wiki_hour": 603,
-  "gold.bot_share_hour": 8,
-  "gold.top_pages_hour": 80,
+  "gold.edits_per_wiki_hour": 494,
+  "gold.bot_share_hour": 6,
+  "gold.top_pages_hour": 60,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/48357021538"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/48491945173"
  },
  "schema_version": 1
 }
