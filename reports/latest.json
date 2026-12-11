@@ -1,52 +1,52 @@
 {
- "run_id": "20261210T070051Z",
+ "run_id": "20261211T002540Z",
  "trigger": "schedule",
- "started_at": "2026-12-10T07:00:51Z",
+ "started_at": "2026-12-11T00:25:40Z",
  "status": "passed",
- "finished_at": "2026-12-10T07:04:50Z",
- "duration_s": 239.82,
+ "finished_at": "2026-12-11T00:29:33Z",
+ "duration_s": 233.19,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 3688,
-  "bytes": 4764377,
-  "window_start": "2026-12-10T07:00:51Z",
-  "window_end": "2026-12-10T07:02:51Z"
+  "events": 3375,
+  "bytes": 4315807,
+  "window_start": "2026-12-11T00:25:40Z",
+  "window_end": "2026-12-11T00:27:40Z"
  },
  "partitions": [
-  "2026-12-10T07"
+  "2026-12-11T00"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-10T07:00:51Z",
-   "duration_s": 120.03,
+   "started_at": "2026-12-11T00:25:40Z",
+   "duration_s": 120.02,
    "rows_in": null,
-   "rows_out": 3688,
+   "rows_out": 3375,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-10T07:02:51Z",
-   "duration_s": 10.34,
-   "rows_in": 3688,
-   "rows_out": 3688,
+   "started_at": "2026-12-11T00:27:40Z",
+   "duration_s": 9.99,
+   "rows_in": 3375,
+   "rows_out": 3375,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-10T07"
+     "2026-12-11T00"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-10T07:03:01Z",
-   "duration_s": 0.17,
-   "rows_in": 3688,
+   "started_at": "2026-12-11T00:27:50Z",
+   "duration_s": 0.18,
+   "rows_in": 3375,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-10T07:03:01Z",
-   "duration_s": 6.84,
-   "rows_in": 3688,
-   "rows_out": 3688,
+   "started_at": "2026-12-11T00:27:50Z",
+   "duration_s": 6.83,
+   "rows_in": 3375,
+   "rows_out": 3375,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-10T07:03:08Z",
-   "duration_s": 8.7,
-   "rows_in": 3688,
-   "rows_out": 88,
+   "started_at": "2026-12-11T00:27:57Z",
+   "duration_s": 8.72,
+   "rows_in": 3375,
+   "rows_out": 76,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 77,
+     "gold.edits_per_wiki_hour": 65,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-10T07:03:17Z",
-   "duration_s": 2.94,
+   "started_at": "2026-12-11T00:28:05Z",
+   "duration_s": 2.8,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-10T07:03:20Z",
-   "duration_s": 90.78,
+   "started_at": "2026-12-11T00:28:08Z",
+   "duration_s": 84.65,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 15949,
+    "rows_deleted": 11059,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3688,
-  "bronze": 3688,
-  "silver": 3688,
+  "landed": 3375,
+  "bronze": 3375,
+  "silver": 3375,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,30 +120,52 @@
  },
  "samples": [
   {
-   "event_id": "359d144c-0f66-49bf-9882-5d979a3e362f",
-   "event_ts": "2026-12-10T07:02:32.751000Z",
-   "wiki": "commonswiki",
+   "event_id": "b5246a8f-83b9-4f8c-828e-cf66c30ec20b",
+   "event_ts": "2026-12-11T00:26:39.686000Z",
+   "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Books in the Bayerische Staatsbibliothek",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "bb42fba2-09d5-48e9-93a8-89635eb5101e",
-   "event_ts": "2026-12-10T07:02:48.594000Z",
-   "wiki": "commonswiki",
-   "change_type": "log",
-   "namespace": 6,
-   "title": "File:Catalogue d'une curieuse collection de livres sur l'histoire g\u00e9n\u00e9rale et particuli\u00e8re et sur les idiomes des provinces de la France - dont la vente aura lieu le 20 mars p (IA gri cataloguedun00regn).pdf",
+   "title": "Category:WikiProject Television articles",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "c63a41a0-3263-4618-bb83-2e76e5fece90",
-   "event_ts": "2026-12-10T07:02:07.819000Z",
+   "event_id": "f8380eb3-8521-439d-a33a-fe89a9334ffc",
+   "event_ts": "2026-12-11T00:27:03.425000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Luigi Garzi - Le voyage de Jacob 2.jpg",
+   "is_bot": true,
+   "length_old": 6185,
+   "length_new": 8213
+  },
+  {
+   "event_id": "e7447fd4-23bd-4d53-a563-d771ebb7668e",
+   "event_ts": "2026-12-11T00:26:38.685000Z",
+   "wiki": "jawiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u30ab\u30c6\u30b4\u30ea:\u30cb\u30f4\u30d5\u8a9e",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "949f5e4c-0377-4c7f-8f8a-a2d34e709f94",
+   "event_ts": "2026-12-11T00:26:49.708000Z",
+   "wiki": "trwiktionary",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "yaylansan\u0131z",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 101
+  },
+  {
+   "event_id": "6db4f91c-f10e-4458-b77d-a7da3efa0fc2",
+   "event_ts": "2026-12-11T00:26:48.122000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
@@ -153,103 +175,81 @@
    "length_new": null
   },
   {
-   "event_id": "df84fc2e-1dd7-4be9-a21d-bb4f78d1e0cb",
-   "event_ts": "2026-12-10T07:00:54.247000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Isocossus telisai - dhfischer - 401894124.jpeg",
-   "is_bot": true,
-   "length_old": 5265,
-   "length_new": 7293
-  },
-  {
-   "event_id": "c4b4a235-2007-48d3-9098-020a2fe916ae",
-   "event_ts": "2026-12-10T07:02:50.602000Z",
-   "wiki": "commonswiki",
+   "event_id": "8e95b0da-bf83-420c-8167-403ab16de68a",
+   "event_ts": "2026-12-11T00:27:27.567000Z",
+   "wiki": "nowiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:ISS Expedition 73 Crew Earth Observations (dump)",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "ac2333a3-2c69-4cff-942d-ba2b24217bc7",
-   "event_ts": "2026-12-10T07:02:06.519000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:ISS053-E-430038 - View of Earth.jpg",
-   "is_bot": true,
-   "length_old": 7585,
-   "length_new": 9612
-  },
-  {
-   "event_id": "f18aa3a5-7a2c-4514-baa8-a01e46bbc841",
-   "event_ts": "2026-12-10T07:02:45.030000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Body and tail proportions in Cheirodon fish species.svg",
-   "is_bot": false,
-   "length_old": 689,
-   "length_new": 2543
-  },
-  {
-   "event_id": "4189d1b1-cd6c-4d5c-baf7-71498b59f8fd",
-   "event_ts": "2026-12-10T07:00:53.797000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:20th-century black and white portrait photographs of sitting women at full length",
+   "title": "Kategori:Personer fra Podgorica",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "f913d7d8-e022-4e33-bfbd-bb31b3d38b04",
-   "event_ts": "2026-12-10T07:02:15.747000Z",
-   "wiki": "itwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categoria:Trascrizione ISO/TR 11941 delle parole in coreano",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
+   "event_id": "2ff3b7de-b13a-4f3e-a8e4-ac084a5fe999",
+   "event_ts": "2026-12-11T00:26:18.529000Z",
+   "wiki": "thwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "\u0e1c\u0e39\u0e49\u0e43\u0e0a\u0e49:Nookoneses77",
+   "is_bot": false,
+   "length_old": 2635,
+   "length_new": 2112
   },
   {
-   "event_id": "b7364f0a-c437-459a-bf9c-5fd460ccc018",
-   "event_ts": "2026-12-10T07:01:57.859000Z",
+   "event_id": "d1c90ca2-79ec-4b68-a5ea-fe5c329de112",
+   "event_ts": "2026-12-11T00:26:34.881000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Seattle - Edgewater Inn from Elliott Bay 01.jpg",
+   "is_bot": true,
+   "length_old": 6254,
+   "length_new": 8277
+  },
+  {
+   "event_id": "65368439-e5eb-4b8f-892c-bf2b1bf9451d",
+   "event_ts": "2026-12-11T00:27:12.493000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q5185954",
-   "is_bot": true,
-   "length_old": 59648,
-   "length_new": 59884
+   "title": "Q55609274",
+   "is_bot": false,
+   "length_old": 23699,
+   "length_new": 25201
   },
   {
-   "event_id": "00ad5137-5462-41c6-a49c-56816ba3927b",
-   "event_ts": "2026-12-10T07:00:58.279000Z",
-   "wiki": "enwiki",
+   "event_id": "ec4ddd9c-d18e-45b2-b569-eff316dff64c",
+   "event_ts": "2026-12-11T00:26:42.293000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Olympia Andritsou 20 Greece 20261207 (6).JPG",
+   "is_bot": false,
+   "length_old": 777,
+   "length_new": 6565
+  },
+  {
+   "event_id": "4d9748db-a4d8-41ce-9c67-caaf21b33223",
+   "event_ts": "2026-12-11T00:26:21.830000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:WikiProject banners without banner shells",
+   "title": "Category:PD-old missing SDC copyright status",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "0f64da47-0892-444d-a1c9-0b858323f6bd",
-   "event_ts": "2026-12-10T07:01:20.911000Z",
-   "wiki": "enwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Egyptian Arabic 3-letter roots",
+   "event_id": "3226c475-1776-4b9d-9bb7-07c64220be22",
+   "event_ts": "2026-12-11T00:26:48.842000Z",
+   "wiki": "huwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Forest Stream",
    "is_bot": true,
-   "length_old": null,
-   "length_new": null
+   "length_old": 1392,
+   "length_new": 1410
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3688,
+   "observed": 3375,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3688,
-    "silver": 3688,
+    "bronze": 3375,
+    "silver": 3375,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2316,
-    "gold_edits": 2316
+    "silver_edits": 2209,
+    "gold_edits": 2209
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2316,
-  "bot_share": 0.5712,
+  "edits": 2209,
+  "bot_share": 0.5383,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 833
+    "edits": 844
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 713
+    "edits": 521
    },
    {
     "wiki": "enwiki",
-    "edits": 207
+    "edits": 316
    },
    {
-    "wiki": "dewiki",
+    "wiki": "frwiktionary",
     "edits": 71
    },
    {
     "wiki": "frwiki",
-    "edits": 37
+    "edits": 38
    }
   ],
   "top_pages": [
    {
-    "wiki": "wikidatawiki",
-    "title": "Q141111027",
-    "edits": 19
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-PHF-1935 - Junta Geral do Funchal na esquina das avenidas Arriaga e Zarco, 1940.jpg",
+    "edits": 24
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q134541",
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-PER-1229 - Monumento a Zarco e demoli\u00e7\u00f5es junto \u00e0 Junta Geral, Funchal.jpg",
+    "edits": 14
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Monumento a Jo\u00e3o Gon\u00e7alves Zarco com as demoli\u00e7\u00f5es para abertura da Avenida Zarco, Funchal - c. 1937 - Image 28795.jpg",
     "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142443012",
-    "edits": 9
+    "title": "Q142459578",
+    "edits": 8
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142443014",
-    "edits": 7
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q65931129",
-    "edits": 6
+    "title": "Q841079",
+    "edits": 8
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 25966,
-  "silver.recentchange": 25964,
+  "bronze.recentchange": 23862,
+  "silver.recentchange": 23860,
   "silver.quarantine": 2,
-  "gold.edits_per_wiki_hour": 494,
+  "gold.edits_per_wiki_hour": 469,
   "gold.bot_share_hour": 6,
   "gold.top_pages_hour": 60,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/48491945173"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/48681371715"
  },
  "schema_version": 1
 }
