@@ -1,0 +1,410 @@
+{
+ "run_id": "20261211T163728Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-11T16:37:28Z",
+ "status": "passed",
+ "finished_at": "2026-12-11T16:41:22Z",
+ "duration_s": 233.39,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 106.6,
+  "events": 4126,
+  "bytes": 5401977,
+  "window_start": "2026-12-11T16:37:29Z",
+  "window_end": "2026-12-11T16:39:15Z"
+ },
+ "partitions": [
+  "2026-12-11T16"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-11T16:37:28Z",
+   "duration_s": 106.56,
+   "rows_in": null,
+   "rows_out": 4126,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-11T16:39:15Z",
+   "duration_s": 10.98,
+   "rows_in": 4126,
+   "rows_out": 4126,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-11T16"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-11T16:39:26Z",
+   "duration_s": 0.22,
+   "rows_in": 4126,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-11T16:39:26Z",
+   "duration_s": 7.06,
+   "rows_in": 4126,
+   "rows_out": 4126,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-11T16:39:33Z",
+   "duration_s": 9.12,
+   "rows_in": 4126,
+   "rows_out": 91,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 80,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-11T16:39:42Z",
+   "duration_s": 2.99,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-11T16:39:45Z",
+   "duration_s": 96.46,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 9401,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4126,
+  "bronze": 4126,
+  "silver": 4126,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "8917942f-a0e2-4e53-8519-6002e1bebbb8",
+   "event_ts": "2026-12-11T16:38:49.130000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "db9283d6-6b11-45d9-9118-40425d10d300",
+   "event_ts": "2026-12-11T16:38:36.773000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "POWA",
+   "is_bot": true,
+   "length_old": 3236,
+   "length_new": 3214
+  },
+  {
+   "event_id": "9910aae9-0a1c-495e-abb2-6cb48f6e85a8",
+   "event_ts": "2026-12-11T16:39:07.687000Z",
+   "wiki": "nlwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Karien Robbers",
+   "is_bot": true,
+   "length_old": 5512,
+   "length_new": 5510
+  },
+  {
+   "event_id": "87e2e272-301d-48df-b085-262768e40658",
+   "event_ts": "2026-12-11T16:38:59.706000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5a26d9f4-fd5d-4873-9089-65a1c53343d7",
+   "event_ts": "2026-12-11T16:39:06.045000Z",
+   "wiki": "enwikiquote",
+   "change_type": "edit",
+   "namespace": 1,
+   "title": "Talk:Poetry",
+   "is_bot": false,
+   "length_old": 2982,
+   "length_new": 3209
+  },
+  {
+   "event_id": "02e1a8ae-ee94-4952-b657-51dc375c6294",
+   "event_ts": "2026-12-11T16:37:41.428000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Denis Diderot. \u0152uvres. I-II Lettres autographes de Diderot. NAF 24931 - btv1b105286679 (418 of 466).jpg",
+   "is_bot": true,
+   "length_old": 2390,
+   "length_new": 2386
+  },
+  {
+   "event_id": "227b6fe6-d43d-4a0c-87bc-979bbab3a527",
+   "event_ts": "2026-12-11T16:37:46.535000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q6852168",
+   "is_bot": false,
+   "length_old": 9609,
+   "length_new": 9745
+  },
+  {
+   "event_id": "1903d1a3-4ee4-40ff-bdd8-7898aece977f",
+   "event_ts": "2026-12-11T16:39:14.390000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Type 2 diabetes",
+   "is_bot": false,
+   "length_old": 110247,
+   "length_new": 109215
+  },
+  {
+   "event_id": "2d40398c-c924-4415-8b80-ce4c74d85c9c",
+   "event_ts": "2026-12-11T16:38:25.138000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Kotabe Foundry",
+   "is_bot": true,
+   "length_old": 2230,
+   "length_new": 2207
+  },
+  {
+   "event_id": "b41f5eb0-5020-4524-ac5b-1dc1d6f6cb8d",
+   "event_ts": "2026-12-11T16:37:35.361000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q127599332",
+   "is_bot": false,
+   "length_old": 12412,
+   "length_new": 12506
+  },
+  {
+   "event_id": "3e1c0a9c-9c34-49e4-9abd-e94a51a509fd",
+   "event_ts": "2026-12-11T16:38:29.361000Z",
+   "wiki": "fawiki",
+   "change_type": "edit",
+   "namespace": 3,
+   "title": "\u0628\u062d\u062b \u06a9\u0627\u0631\u0628\u0631:Ali.parsaie",
+   "is_bot": false,
+   "length_old": 8920,
+   "length_new": 9400
+  },
+  {
+   "event_id": "a90a6de5-5b2d-4e65-94d3-41812ef479bd",
+   "event_ts": "2026-12-11T16:37:56.249000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Weingarten Blutritt 2012-by-RaBoe 520.jpg",
+   "is_bot": true,
+   "length_old": 7045,
+   "length_new": 9065
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4126,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -1.8,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4126,
+    "silver": 4126,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2490,
+    "gold_edits": 2490
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2490,
+  "bot_share": 0.4217,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 1003
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 719
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 261
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 72
+   },
+   {
+    "wiki": "dewiki",
+    "edits": 41
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q12036851",
+    "edits": 90
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142319961",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q5302052",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q131192209",
+    "edits": 6
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Stine N\u00f8rklit L\u00f8nborg 2 Denmark 20261205 (cropped).JPG",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 23333,
+  "silver.recentchange": 23333,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 469,
+  "gold.bot_share_hour": 6,
+  "gold.top_pages_hour": 60,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/48826938778"
+ },
+ "schema_version": 1
+}
