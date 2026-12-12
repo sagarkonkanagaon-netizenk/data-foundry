@@ -1,0 +1,410 @@
+{
+ "run_id": "20261212T085244Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-12T08:52:44Z",
+ "status": "passed",
+ "finished_at": "2026-12-12T08:56:32Z",
+ "duration_s": 228.09,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.1,
+  "events": 3972,
+  "bytes": 5146131,
+  "window_start": "2026-12-12T08:52:45Z",
+  "window_end": "2026-12-12T08:54:44Z"
+ },
+ "partitions": [
+  "2026-12-12T08"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-12T08:52:44Z",
+   "duration_s": 120.07,
+   "rows_in": null,
+   "rows_out": 3972,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-12T08:54:44Z",
+   "duration_s": 9.67,
+   "rows_in": 3972,
+   "rows_out": 3972,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-12T08"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-12T08:54:54Z",
+   "duration_s": 0.16,
+   "rows_in": 3972,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-12T08:54:54Z",
+   "duration_s": 6.95,
+   "rows_in": 3972,
+   "rows_out": 3972,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-12T08:55:01Z",
+   "duration_s": 8.28,
+   "rows_in": 3972,
+   "rows_out": 99,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 88,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-12T08:55:09Z",
+   "duration_s": 3.78,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-12T08:55:13Z",
+   "duration_s": 79.18,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 15411,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3972,
+  "bronze": 3972,
+  "silver": 3972,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "6ecdee41-cea8-452d-9668-2faa0c927f2b",
+   "event_ts": "2026-12-12T08:54:09.527000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Extraits du cartulaire de REDON. - btv1b90027485 (074 of 138).jpg",
+   "is_bot": true,
+   "length_old": 1952,
+   "length_new": 1948
+  },
+  {
+   "event_id": "a958dfbe-ced7-4c57-a3a1-57edd32ec61c",
+   "event_ts": "2026-12-12T08:53:04.413000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Images with watermarks",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c0b44222-ff6a-4197-bcd5-41bedf894543",
+   "event_ts": "2026-12-12T08:53:07.338000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "171b19e1-7a7b-4af5-992e-98be72870631",
+   "event_ts": "2026-12-12T08:53:01.844000Z",
+   "wiki": "arwiki",
+   "change_type": "edit",
+   "namespace": 10,
+   "title": "\u0642\u0627\u0644\u0628:\u062c\u062f\u0648\u0644 \u062f\u0648\u0631\u064a \u0627\u0644\u0645\u062d\u062a\u0631\u0641\u064a\u0646 \u0627\u0644\u0633\u0639\u0648\u062f\u064a 2026\u201327",
+   "is_bot": false,
+   "length_old": 8218,
+   "length_new": 8218
+  },
+  {
+   "event_id": "9e1b6f95-6e1d-4c3a-a299-45ac60d64dce",
+   "event_ts": "2026-12-12T08:52:58.919000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:ISS056-E-160522 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 6794,
+   "length_new": 9603
+  },
+  {
+   "event_id": "fe0a8916-917b-4177-871c-2933d4ad1ebe",
+   "event_ts": "2026-12-12T08:54:02.112000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Les oeuvres issues de la soudure \u00e0 larque au togo 17.jpg",
+   "is_bot": true,
+   "length_old": 7329,
+   "length_new": 9356
+  },
+  {
+   "event_id": "a19f001a-8d57-4712-a4e7-4ffcb2e8cdf0",
+   "event_ts": "2026-12-12T08:54:41.929000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q89540811",
+   "is_bot": false,
+   "length_old": 3730,
+   "length_new": 3804
+  },
+  {
+   "event_id": "362cd50f-2ec3-4c6f-8f1d-404bb6b022a6",
+   "event_ts": "2026-12-12T08:54:16.865000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q142517820",
+   "is_bot": false,
+   "length_old": 1592,
+   "length_new": 2032
+  },
+  {
+   "event_id": "e6174f41-1bd6-402c-8127-d74ad5690ad5",
+   "event_ts": "2026-12-12T08:53:59.021000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:ISS056-E-160592 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 6790,
+   "length_new": 9599
+  },
+  {
+   "event_id": "003788b2-9204-49e9-b1e7-2ba132af8942",
+   "event_ts": "2026-12-12T08:53:54.203000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q89539992",
+   "is_bot": false,
+   "length_old": 3553,
+   "length_new": 3628
+  },
+  {
+   "event_id": "936780a3-2413-4ba4-8121-3f0c7cc8bcb4",
+   "event_ts": "2026-12-12T08:53:29.168000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "882f289d-a263-4a20-80cc-d832afefa344",
+   "event_ts": "2026-12-12T08:52:53.548000Z",
+   "wiki": "incubatorwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Maintenance:Pages with script errors",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3972,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3972,
+    "silver": 3972,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2266,
+    "gold_edits": 2266
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2266,
+  "bot_share": 0.5371,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 926
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 548
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 160
+   },
+   {
+    "wiki": "arwiki",
+    "edits": 94
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 62
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q12765281",
+    "edits": 12
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142517732",
+    "edits": 11
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q75267192",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142524704",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q106428236",
+    "edits": 6
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 19689,
+  "silver.recentchange": 19689,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 400,
+  "gold.bot_share_hour": 5,
+  "gold.top_pages_hour": 50,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/48954543882"
+ },
+ "schema_version": 1
+}
