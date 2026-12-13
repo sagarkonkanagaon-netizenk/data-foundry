@@ -1,52 +1,52 @@
 {
- "run_id": "20261213T012219Z",
+ "run_id": "20261213T144552Z",
  "trigger": "schedule",
- "started_at": "2026-12-13T01:22:19Z",
+ "started_at": "2026-12-13T14:45:52Z",
  "status": "passed",
- "finished_at": "2026-12-13T01:26:02Z",
- "duration_s": 223.29,
+ "finished_at": "2026-12-13T14:50:18Z",
+ "duration_s": 266.36,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.1,
-  "events": 3289,
-  "bytes": 4292091,
-  "window_start": "2026-12-13T01:22:19Z",
-  "window_end": "2026-12-13T01:24:19Z"
+  "sample_seconds": 120.3,
+  "events": 4671,
+  "bytes": 5823864,
+  "window_start": "2026-12-13T14:45:52Z",
+  "window_end": "2026-12-13T14:47:52Z"
  },
  "partitions": [
-  "2026-12-13T01"
+  "2026-12-13T14"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-13T01:22:19Z",
-   "duration_s": 120.08,
+   "started_at": "2026-12-13T14:45:52Z",
+   "duration_s": 120.31,
    "rows_in": null,
-   "rows_out": 3289,
+   "rows_out": 4671,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-13T01:24:19Z",
-   "duration_s": 10.03,
-   "rows_in": 3289,
-   "rows_out": 3289,
+   "started_at": "2026-12-13T14:47:52Z",
+   "duration_s": 13.68,
+   "rows_in": 4671,
+   "rows_out": 4671,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-13T01"
+     "2026-12-13T14"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-13T01:24:29Z",
-   "duration_s": 0.1,
-   "rows_in": 3289,
+   "started_at": "2026-12-13T14:48:06Z",
+   "duration_s": 0.28,
+   "rows_in": 4671,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-13T01:24:29Z",
-   "duration_s": 6.45,
-   "rows_in": 3289,
-   "rows_out": 3289,
+   "started_at": "2026-12-13T14:48:06Z",
+   "duration_s": 9.86,
+   "rows_in": 4671,
+   "rows_out": 4671,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-13T01:24:35Z",
-   "duration_s": 8.24,
-   "rows_in": 3289,
-   "rows_out": 68,
+   "started_at": "2026-12-13T14:48:16Z",
+   "duration_s": 11.72,
+   "rows_in": 4671,
+   "rows_out": 101,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 57,
+     "gold.edits_per_wiki_hour": 90,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-13T01:24:44Z",
-   "duration_s": 2.71,
+   "started_at": "2026-12-13T14:48:28Z",
+   "duration_s": 3.52,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-13T01:24:46Z",
-   "duration_s": 75.67,
+   "started_at": "2026-12-13T14:48:31Z",
+   "duration_s": 107.0,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 9157,
+    "rows_deleted": 7464,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3289,
-  "bronze": 3289,
-  "silver": 3289,
+  "landed": 4671,
+  "bronze": 4671,
+  "silver": 4671,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "6ae0bb29-d9fe-4fdf-8c11-9789ce501b6d",
-   "event_ts": "2026-12-13T01:23:24.237000Z",
+   "event_id": "612c7911-9b1d-4400-8713-1dd430b5c46a",
+   "event_ts": "2026-12-13T14:47:21.604000Z",
    "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Yamamoto demko 9 28 (53221232867).jpg",
-   "is_bot": true,
-   "length_old": 8957,
-   "length_new": 10985
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Photographs of Pecos Wilderness by Hikerandy taken with Insta360 X6 from Mapillary (2026-10-01)",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "d7df4c6c-98db-4ec9-9c81-4743afbeb48a",
-   "event_ts": "2026-12-13T01:24:11.244000Z",
-   "wiki": "thwiki",
+   "event_id": "7fc2f6ea-11a0-450b-89e0-c851f3dc13d7",
+   "event_ts": "2026-12-13T14:46:50.894000Z",
+   "wiki": "nlwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "\u0e40\u0e14\u0e27\u0e34\u0e14 \u0e04\u0e39\u0e15",
-   "is_bot": true,
-   "length_old": 19488,
-   "length_new": 19628
-  },
-  {
-   "event_id": "23efc991-732a-4ea2-b1e3-40c45ac8cfeb",
-   "event_ts": "2026-12-13T01:24:10.332000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:PT-ABM-BPI-ARM-1479 - S\u00e9 do Funchal e corsa de bois, Paul Schaefer n.\u00ba 10, mensagem na margem (verso).jpg",
+   "title": "Hacker",
    "is_bot": false,
-   "length_old": 4182,
-   "length_new": 4319
+   "length_old": 44542,
+   "length_new": 47119
   },
   {
-   "event_id": "496baeb7-e7e5-4f17-adfe-f90bda00c094",
-   "event_ts": "2026-12-13T01:22:31.829000Z",
+   "event_id": "16b64ed1-69f3-4485-80ac-1c7edef488b2",
+   "event_ts": "2026-12-13T14:46:38.346000Z",
    "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Gedichte der Br\u00fcder Christian und Friedrich Leopold Grafen zu Stolberg. 2 (IA 10120819bsb).pdf",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Non-empty category redirects",
    "is_bot": true,
-   "length_old": 919,
-   "length_new": 973
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "bb2f7c73-1506-4c59-bb34-deb3baa6ae7a",
-   "event_ts": "2026-12-13T01:23:14.724000Z",
+   "event_id": "01b5ca86-ec72-43e9-8c12-e7e5bc40aad6",
+   "event_ts": "2026-12-13T14:47:01.233000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Photographs of Pecos Wilderness by Hikerandy taken with Insta360 X6 from Mapillary (2026-10-01)",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "bab533d3-86a2-4737-9a00-845a07e0e87d",
+   "event_ts": "2026-12-13T14:46:02.681000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "1980\u201381 Scottish First Division",
+   "is_bot": false,
+   "length_old": 4399,
+   "length_new": 5189
+  },
+  {
+   "event_id": "d05da8a9-bd36-497e-85c4-c83a56777127",
+   "event_ts": "2026-12-13T14:47:30.035000Z",
    "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:C-Class football in Germany articles",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "bbff149e-79d2-4a06-a608-29b15df525cf",
-   "event_ts": "2026-12-13T01:22:43.817000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Plaques referencing 1790 in unidentified countries",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "a6ab9f50-afcd-4d7e-9bfb-48c58126dee7",
-   "event_ts": "2026-12-13T01:24:18.393000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Tombs of Talpur Mirs - view 3.JPG",
+   "title": "Category:Pages with deprecated parameters",
    "is_bot": true,
-   "length_old": 6047,
-   "length_new": 8070
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "77cb53f2-9700-4213-a964-d207e2ba2508",
-   "event_ts": "2026-12-13T01:24:04.636000Z",
-   "wiki": "cebwiki",
+   "event_id": "057a7e78-363b-4507-8544-ddad14494b16",
+   "event_ts": "2026-12-13T14:47:04.778000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Sar\u012b Khazn\u012b",
-   "is_bot": true,
-   "length_old": 6996,
-   "length_new": 7012
-  },
-  {
-   "event_id": "28b7995d-8a97-47eb-9276-84803fc84509",
-   "event_ts": "2026-12-13T01:24:10.663000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Images by RaBoe",
+   "title": "Q30141908",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 20968,
+   "length_new": 23082
   },
   {
-   "event_id": "99cd2b54-7921-4c4c-8b8a-49492f09fce9",
-   "event_ts": "2026-12-13T01:22:42.236000Z",
+   "event_id": "21638f24-6e88-4ba1-95fd-ce99ed9c8f52",
+   "event_ts": "2026-12-13T14:45:53.240000Z",
    "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Remove Trump IMG 4510a (49471238256).jpg",
-   "is_bot": true,
-   "length_old": 9334,
-   "length_new": 11357
-  },
-  {
-   "event_id": "04c80061-a4cd-4282-96ab-3958e9f50c35",
-   "event_ts": "2026-12-13T01:23:34.499000Z",
-   "wiki": "zhwikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:190\u5e74 (\u63d0\u53ca)",
+   "title": "Category:Files from Gallica",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "59226089-f144-42c9-8488-246c0dbcd8d1",
-   "event_ts": "2026-12-13T01:23:40.320000Z",
+   "event_id": "9dd1b680-e86b-435e-b847-2b9a5b5ff14a",
+   "event_ts": "2026-12-13T14:47:29.275000Z",
    "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:ISS056-E-8103 - View of Earth.jpg",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
    "is_bot": true,
-   "length_old": 7150,
-   "length_new": 9606
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "abcb007a-8a09-4811-bad8-758314c47f11",
+   "event_ts": "2026-12-13T14:47:35.052000Z",
+   "wiki": "ruwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u041f\u0420\u041e:\u0410\u0422\u0414:\u041f\u043e\u0441\u043b\u0435\u0434\u043d\u044f\u044f \u043f\u0440\u0430\u0432\u043a\u0430: \u0432 \u0442\u0435\u043a\u0443\u0449\u0435\u043c \u0433\u043e\u0434\u0443",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "14430291-b411-4332-a1a7-9282cb0c121a",
+   "event_ts": "2026-12-13T14:47:22.396000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "3148d4e7-2789-4dac-ac69-b5e6cdc1c5bd",
+   "event_ts": "2026-12-13T14:46:02.893000Z",
+   "wiki": "ruwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u041a\u0430\u0440\u043b\u0435\u0443\u0448\u0430, \u0415\u043b\u0435\u043d\u0430",
+   "is_bot": false,
+   "length_old": 64336,
+   "length_new": 64332
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3289,
+   "observed": 4671,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3289,
-    "silver": 3289,
+    "bronze": 4671,
+    "silver": 4671,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1965,
-    "gold_edits": 1965
+    "silver_edits": 2666,
+    "gold_edits": 2666
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1965,
-  "bot_share": 0.541,
+  "edits": 2666,
+  "bot_share": 0.4332,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 851
+    "edits": 900
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 382
+    "edits": 684
    },
    {
     "wiki": "enwiki",
-    "edits": 220
+    "edits": 218
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 108
    },
    {
     "wiki": "euwiki",
-    "edits": 79
-   },
-   {
-    "wiki": "trwiktionary",
-    "edits": 58
+    "edits": 82
    }
   ],
   "top_pages": [
    {
-    "wiki": "commonswiki",
-    "title": "File:PT-ABM-BPI-ARM-1479 - S\u00e9 do Funchal e corsa de bois, Paul Schaefer n.\u00ba 10, mensagem na margem (frente).jpg",
-    "edits": 22
+    "wiki": "metawiki",
+    "title": "Safety Resource Center/Wikimedia, Safety and Human Rights/Safety Glossary/fr",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q3376943",
-    "edits": 17
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:PT-ABM-BPI-ARM-1479 - S\u00e9 do Funchal e corsa de bois, Paul Schaefer n.\u00ba 10, mensagem na margem (verso).jpg",
-    "edits": 14
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:Estrel\u00edcia, estampa I de A Selection of Madeira Flowers, Augusta J. Robley, 1845.jpg",
+    "title": "Q119802913",
     "edits": 7
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Jambro (The Jambro or Rose Apple), estampa III de A Selection of Madeira Flowers, Augusta J. Robley, 1845.jpg",
-    "edits": 7
+    "wiki": "wikidatawiki",
+    "title": "Q1044834",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q124660694",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q139083791",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 18450,
-  "silver.recentchange": 18450,
+  "bronze.recentchange": 19433,
+  "silver.recentchange": 19433,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 367,
+  "gold.edits_per_wiki_hour": 380,
   "gold.bot_share_hour": 5,
   "gold.top_pages_hour": 50,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49050659861"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49123382435"
  },
  "schema_version": 1
 }
