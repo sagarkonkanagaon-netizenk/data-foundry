@@ -1,0 +1,410 @@
+{
+ "run_id": "20261214T054701Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-14T05:47:01Z",
+ "status": "passed",
+ "finished_at": "2026-12-14T05:51:10Z",
+ "duration_s": 249.04,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.1,
+  "events": 3435,
+  "bytes": 4429115,
+  "window_start": "2026-12-14T05:47:02Z",
+  "window_end": "2026-12-14T05:49:01Z"
+ },
+ "partitions": [
+  "2026-12-14T05"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-14T05:47:01Z",
+   "duration_s": 120.07,
+   "rows_in": null,
+   "rows_out": 3435,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-14T05:49:01Z",
+   "duration_s": 11.19,
+   "rows_in": 3435,
+   "rows_out": 3435,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-14T05"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-14T05:49:13Z",
+   "duration_s": 0.22,
+   "rows_in": 3435,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-14T05:49:13Z",
+   "duration_s": 8.36,
+   "rows_in": 3435,
+   "rows_out": 3435,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-14T05:49:21Z",
+   "duration_s": 9.89,
+   "rows_in": 3435,
+   "rows_out": 78,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 67,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-14T05:49:31Z",
+   "duration_s": 3.31,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-14T05:49:34Z",
+   "duration_s": 96.01,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 6826,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3435,
+  "bronze": 3435,
+  "silver": 3435,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "18b66d88-80e6-4145-9862-790d6aed082e",
+   "event_ts": "2026-12-14T05:48:23.719000Z",
+   "wiki": "fawiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0631\u062f\u0647:\u062c\u0639\u0628\u0647 \u0627\u0637\u0644\u0627\u0639\u0627\u062a \u06a9\u0645\u0648\u0646 \u0641\u0631\u0627\u0646\u0633\u0647 \u0646\u06cc\u0627\u0632\u0645\u0646\u062f \u062a\u0639\u0645\u06cc\u0631",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "eb0f83e5-939f-45f0-bfd3-aa524cf64a59",
+   "event_ts": "2026-12-14T05:47:58.044000Z",
+   "wiki": "fawiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0631\u062f\u0647:\u0628\u0627\u0632\u0628\u06cc\u0646\u06cc \u0631\u0628\u0627\u062a PeneBot",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "1d0d67ea-6e54-48ef-92df-725b20b1fd8b",
+   "event_ts": "2026-12-14T05:48:16.129000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-PD-Mark",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "1f74e47a-4376-4034-8dd2-2b0efd70917a",
+   "event_ts": "2026-12-14T05:47:26.291000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Taken on missing SDC inception",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b06147b8-9f61-47ba-86f2-ab952c817c4a",
+   "event_ts": "2026-12-14T05:48:23.242000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Number 1087 - DPLA - 379c6ca64ab5acf778abfb97280416e4 (page 925).jpg",
+   "is_bot": true,
+   "length_old": 1107,
+   "length_new": 3924
+  },
+  {
+   "event_id": "6a354aab-a239-4ca9-951b-2dfda7122bb8",
+   "event_ts": "2026-12-14T05:48:37.203000Z",
+   "wiki": "fawiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0631\u062f\u0647:\u0628\u0627\u0632\u0628\u06cc\u0646\u06cc \u0631\u0628\u0627\u062a PeneBot",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "244e92cb-34cd-435d-9abd-8a4c09faa962",
+   "event_ts": "2026-12-14T05:47:31.148000Z",
+   "wiki": "plwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "Wikipedysta:Malarz pl/szablony/Polska miejscowo\u015b\u0107 infobox/rodzaje cz\u0119\u015bci",
+   "is_bot": true,
+   "length_old": 108524,
+   "length_new": 130453
+  },
+  {
+   "event_id": "f8b6f296-eefd-4792-8ca5-177011af933a",
+   "event_ts": "2026-12-14T05:47:06.873000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q87253714",
+   "is_bot": false,
+   "length_old": 11920,
+   "length_new": 11994
+  },
+  {
+   "event_id": "c24546eb-681a-491f-a705-e276d45ba261",
+   "event_ts": "2026-12-14T05:47:10.862000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Martin Boyle",
+   "is_bot": false,
+   "length_old": 4383,
+   "length_new": 4389
+  },
+  {
+   "event_id": "be58fa4f-58d3-47dd-9692-10202e351205",
+   "event_ts": "2026-12-14T05:47:39.988000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q22405697",
+   "is_bot": false,
+   "length_old": 6468,
+   "length_new": 6533
+  },
+  {
+   "event_id": "ef2026f7-64a3-436c-958d-1f8ba497e20e",
+   "event_ts": "2026-12-14T05:47:06.503000Z",
+   "wiki": "trwiktionary",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "and\u0131n\u0131zd\u0131",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 97
+  },
+  {
+   "event_id": "9d594c5e-8dc2-416b-a426-87e9ff19f40e",
+   "event_ts": "2026-12-14T05:48:11.711000Z",
+   "wiki": "arwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u0628\u0630\u0631\u0629 \u0633\u0641\u0627\u0631\u0629 \u0641\u064a \u0628\u064a\u0644\u0627\u0631\u0648\u0633",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3435,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3435,
+    "silver": 3435,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2071,
+    "gold_edits": 2071
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2071,
+  "bot_share": 0.6548,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 733
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 500
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 233
+   },
+   {
+    "wiki": "enwiktionary",
+    "edits": 116
+   },
+   {
+    "wiki": "euwiki",
+    "edits": 81
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q13022212",
+    "edits": 13
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q130767427",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q57414807",
+    "edits": 4
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Paul von Hindenburg-2.png",
+    "edits": 3
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Anglo-Saxon Chronicle",
+    "edits": 3
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 19493,
+  "silver.recentchange": 19493,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 382,
+  "gold.bot_share_hour": 5,
+  "gold.top_pages_hour": 50,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49221929051"
+ },
+ "schema_version": 1
+}
