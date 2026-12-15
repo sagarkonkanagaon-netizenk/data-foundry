@@ -1,52 +1,52 @@
 {
- "run_id": "20261215T021852Z",
+ "run_id": "20261215T215440Z",
  "trigger": "schedule",
- "started_at": "2026-12-15T02:18:52Z",
+ "started_at": "2026-12-15T21:54:40Z",
  "status": "passed",
- "finished_at": "2026-12-15T02:22:51Z",
- "duration_s": 239.11,
+ "finished_at": "2026-12-15T21:58:25Z",
+ "duration_s": 225.12,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 3418,
-  "bytes": 4496922,
-  "window_start": "2026-12-15T02:18:53Z",
-  "window_end": "2026-12-15T02:20:52Z"
+  "events": 3975,
+  "bytes": 5069015,
+  "window_start": "2026-12-15T21:54:40Z",
+  "window_end": "2026-12-15T21:56:39Z"
  },
  "partitions": [
-  "2026-12-15T02"
+  "2026-12-15T21"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-15T02:18:52Z",
+   "started_at": "2026-12-15T21:54:40Z",
    "duration_s": 120.02,
    "rows_in": null,
-   "rows_out": 3418,
+   "rows_out": 3975,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-15T02:20:52Z",
-   "duration_s": 10.31,
-   "rows_in": 3418,
-   "rows_out": 3418,
+   "started_at": "2026-12-15T21:56:40Z",
+   "duration_s": 10.82,
+   "rows_in": 3975,
+   "rows_out": 3975,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-15T02"
+     "2026-12-15T21"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-15T02:21:02Z",
-   "duration_s": 0.15,
-   "rows_in": 3418,
+   "started_at": "2026-12-15T21:56:50Z",
+   "duration_s": 0.14,
+   "rows_in": 3975,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-15T02:21:02Z",
-   "duration_s": 7.02,
-   "rows_in": 3418,
-   "rows_out": 3418,
+   "started_at": "2026-12-15T21:56:50Z",
+   "duration_s": 7.75,
+   "rows_in": 3975,
+   "rows_out": 3975,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-15T02:21:09Z",
-   "duration_s": 8.67,
-   "rows_in": 3418,
-   "rows_out": 73,
+   "started_at": "2026-12-15T21:56:58Z",
+   "duration_s": 8.56,
+   "rows_in": 3975,
+   "rows_out": 82,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 62,
+     "gold.edits_per_wiki_hour": 71,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-15T02:21:18Z",
-   "duration_s": 2.87,
+   "started_at": "2026-12-15T21:57:07Z",
+   "duration_s": 2.92,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-15T02:21:21Z",
-   "duration_s": 90.07,
+   "started_at": "2026-12-15T21:57:10Z",
+   "duration_s": 74.92,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8343,
+    "rows_deleted": 8043,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3418,
-  "bronze": 3418,
-  "silver": 3418,
+  "landed": 3975,
+  "bronze": 3975,
+  "silver": 3975,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "98f1c10b-7fae-48b1-a8f7-a65c18bad282",
-   "event_ts": "2026-12-15T02:19:16.356000Z",
-   "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Pages with deprecated parameters",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "c2d2f6b0-21b0-452e-8180-0e67f9da8b6f",
-   "event_ts": "2026-12-15T02:20:22.287000Z",
-   "wiki": "euwiki",
-   "change_type": "edit",
-   "namespace": 106,
-   "title": "Zerrenda:Hauteskundeak Saint-Martial-de-Valetten",
-   "is_bot": true,
-   "length_old": 2036,
-   "length_new": 3008
-  },
-  {
-   "event_id": "57363175-2af2-4156-8278-3531fc314aed",
-   "event_ts": "2026-12-15T02:20:30.498000Z",
+   "event_id": "4413740e-65e0-4e53-908a-49f2476fa284",
+   "event_ts": "2026-12-15T21:54:55.865000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q49480559",
+   "title": "Q109560796",
    "is_bot": false,
-   "length_old": 8360,
-   "length_new": 8465
+   "length_old": 10682,
+   "length_new": 10771
   },
   {
-   "event_id": "22ecb28e-e581-41cf-8dfd-5a5d241af196",
-   "event_ts": "2026-12-15T02:20:24.196000Z",
+   "event_id": "b6d1a8bb-a7a3-449b-af12-5db29470fc48",
+   "event_ts": "2026-12-15T21:56:27.691000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:La Fleur des histoires (de JEAN MANSEL), tomes II, III et IV. Fran\u00e7ais 304 - btv1b90095729 (171 of 375).jpg",
+   "title": "File:ISS062-E-58881 - View of Earth.jpg",
    "is_bot": true,
-   "length_old": 1372,
-   "length_new": 1368
+   "length_old": 7258,
+   "length_new": 9636
   },
   {
-   "event_id": "bbf3b06d-20c8-4bcb-811f-979e06beebaf",
-   "event_ts": "2026-12-15T02:20:24.829000Z",
+   "event_id": "735d087f-b2be-4530-b1ab-b412f81cf530",
+   "event_ts": "2026-12-15T21:56:01.579000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "768b6dd7-4dad-4f22-aa65-92f999ec0e1c",
+   "event_ts": "2026-12-15T21:55:06.783000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 4,
+   "title": "Wikidata:PULA/Developers/ha",
+   "is_bot": false,
+   "length_old": 16409,
+   "length_new": 16353
+  },
+  {
+   "event_id": "e58f2e6c-9cd9-4e2c-b03d-cf1e8b931014",
+   "event_ts": "2026-12-15T21:55:13.637000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q112656312",
+   "is_bot": false,
+   "length_old": 9780,
+   "length_new": 9789
+  },
+  {
+   "event_id": "7d089ee0-e614-4c4b-a518-adf496f4f18f",
+   "event_ts": "2026-12-15T21:55:58.740000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Deletion requests December 2026",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "91691fc1-f9e7-4838-80ad-0e3a8416d7be",
+   "event_ts": "2026-12-15T21:54:42.811000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Attribution Switzerland (Mapdata documents)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "34865b72-4b91-4b7d-a4b4-799e8f691897",
+   "event_ts": "2026-12-15T21:55:03.542000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:Brivio - Swisstopo black-and-white aerial photograph 182018.tif",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ad60a7fc-1ee5-47c5-9b76-99fe99bfb6cb",
+   "event_ts": "2026-12-15T21:55:59.910000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Media without a source as of unknown date",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "882a9101-76c0-42ec-89d1-df31e514cb5a",
+   "event_ts": "2026-12-15T21:55:11.685000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Puss junior and the man in the moon (IA pussjuniormaninm00cory).pdf",
+   "title": "File:Leclercera zhamensis (10.3897-zookeys.913.48650) Figure 33.jpg",
    "is_bot": true,
-   "length_old": 1743,
-   "length_new": 4152
+   "length_old": 5054,
+   "length_new": 7080
   },
   {
-   "event_id": "8c821462-0bed-4df3-8efb-3d7776a98763",
-   "event_ts": "2026-12-15T02:20:09.823000Z",
-   "wiki": "enwiki",
+   "event_id": "0c9fed7f-f985-423d-895a-f05041a88a7c",
+   "event_ts": "2026-12-15T21:54:56.437000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Pages with deprecated parameters",
+   "title": "Category:Files from Gallica",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "bb5c76cc-1ae8-4d94-b211-0c9f3ef60897",
-   "event_ts": "2026-12-15T02:19:14.746000Z",
-   "wiki": "dawiki",
+   "event_id": "0b448892-1289-4025-a8a7-2c157d347b7a",
+   "event_ts": "2026-12-15T21:54:58.312000Z",
+   "wiki": "ptwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Bjerknes (m\u00e5nekrater)",
+   "title": "Comiss\u00e3o Central de Inspe\u00e7\u00e3o Disciplinar",
    "is_bot": true,
-   "length_old": 8168,
-   "length_new": 8227
-  },
-  {
-   "event_id": "4136e6f8-ef95-45f6-b99c-63dae83f9a75",
-   "event_ts": "2026-12-15T02:19:20.994000Z",
-   "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:19th-century women poets",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "cd395d20-fd5e-486f-94ec-e125b40a12f6",
-   "event_ts": "2026-12-15T02:20:14.315000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q641977",
-   "is_bot": false,
-   "length_old": 53782,
-   "length_new": 53922
-  },
-  {
-   "event_id": "ae0370de-85b5-479c-a86a-0619d667adb5",
-   "event_ts": "2026-12-15T02:20:31.153000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q82076623",
-   "is_bot": false,
-   "length_old": 24034,
-   "length_new": 24108
-  },
-  {
-   "event_id": "f7cdea14-2702-469f-8f9a-703679a95e3e",
-   "event_ts": "2026-12-15T02:18:58.174000Z",
-   "wiki": "mgwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "ac585626-e975-4da8-871d-f4ca5301b702",
-   "event_ts": "2026-12-15T02:19:43.328000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Warkworth Castle",
-   "is_bot": true,
-   "length_old": 46367,
-   "length_new": 46418
+   "length_old": 15523,
+   "length_new": 15501
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3418,
+   "observed": 3975,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3418,
-    "silver": 3418,
+    "bronze": 3975,
+    "silver": 3975,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2275,
-    "gold_edits": 2275
+    "silver_edits": 2362,
+    "gold_edits": 2362
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2275,
-  "bot_share": 0.5341,
+  "edits": 2362,
+  "bot_share": 0.5106,
   "top_wikis": [
    {
-    "wiki": "wikidatawiki",
-    "edits": 733
+    "wiki": "commonswiki",
+    "edits": 833
    },
    {
-    "wiki": "commonswiki",
-    "edits": 713
+    "wiki": "wikidatawiki",
+    "edits": 420
    },
    {
     "wiki": "enwiki",
-    "edits": 281
+    "edits": 326
+   },
+   {
+    "wiki": "ptwiktionary",
+    "edits": 123
    },
    {
     "wiki": "euwiki",
-    "edits": 111
-   },
-   {
-    "wiki": "trwiktionary",
-    "edits": 56
+    "edits": 109
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q142585573",
+    "title": "Q142601447",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142609660",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142609629",
     "edits": 6
    },
    {
-    "wiki": "enwiki",
-    "title": "Aftermath Entertainment",
-    "edits": 4
-   },
-   {
-    "wiki": "enwiki",
-    "title": "Draft:Dead End (Snail Mail song)",
-    "edits": 4
+    "wiki": "wikidatawiki",
+    "title": "Q142609656",
+    "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q114273430",
-    "edits": 4
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142585498",
-    "edits": 4
+    "title": "Q6802850",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 18785,
-  "silver.recentchange": 18785,
+  "bronze.recentchange": 18788,
+  "silver.recentchange": 18788,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 364,
+  "gold.edits_per_wiki_hour": 347,
   "gold.bot_share_hour": 5,
   "gold.top_pages_hour": 50,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49445600076"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49656813674"
  },
  "schema_version": 1
 }
