@@ -1,52 +1,52 @@
 {
- "run_id": "20261215T215440Z",
+ "run_id": "20261216T095440Z",
  "trigger": "schedule",
- "started_at": "2026-12-15T21:54:40Z",
+ "started_at": "2026-12-16T09:54:40Z",
  "status": "passed",
- "finished_at": "2026-12-15T21:58:25Z",
- "duration_s": 225.12,
+ "finished_at": "2026-12-16T09:58:52Z",
+ "duration_s": 252.25,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 3975,
-  "bytes": 5069015,
-  "window_start": "2026-12-15T21:54:40Z",
-  "window_end": "2026-12-15T21:56:39Z"
+  "events": 4446,
+  "bytes": 5830907,
+  "window_start": "2026-12-16T09:54:40Z",
+  "window_end": "2026-12-16T09:56:40Z"
  },
  "partitions": [
-  "2026-12-15T21"
+  "2026-12-16T09"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-15T21:54:40Z",
+   "started_at": "2026-12-16T09:54:40Z",
    "duration_s": 120.02,
    "rows_in": null,
-   "rows_out": 3975,
+   "rows_out": 4446,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-15T21:56:40Z",
-   "duration_s": 10.82,
-   "rows_in": 3975,
-   "rows_out": 3975,
+   "started_at": "2026-12-16T09:56:40Z",
+   "duration_s": 13.25,
+   "rows_in": 4446,
+   "rows_out": 4446,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-15T21"
+     "2026-12-16T09"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-15T21:56:50Z",
-   "duration_s": 0.14,
-   "rows_in": 3975,
+   "started_at": "2026-12-16T09:56:53Z",
+   "duration_s": 0.24,
+   "rows_in": 4446,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-15T21:56:50Z",
-   "duration_s": 7.75,
-   "rows_in": 3975,
-   "rows_out": 3975,
+   "started_at": "2026-12-16T09:56:53Z",
+   "duration_s": 8.89,
+   "rows_in": 4446,
+   "rows_out": 4446,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-15T21:56:58Z",
-   "duration_s": 8.56,
-   "rows_in": 3975,
-   "rows_out": 82,
+   "started_at": "2026-12-16T09:57:02Z",
+   "duration_s": 10.09,
+   "rows_in": 4446,
+   "rows_out": 90,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 71,
+     "gold.edits_per_wiki_hour": 79,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-15T21:57:07Z",
-   "duration_s": 2.92,
+   "started_at": "2026-12-16T09:57:12Z",
+   "duration_s": 3.38,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-15T21:57:10Z",
-   "duration_s": 74.92,
+   "started_at": "2026-12-16T09:57:16Z",
+   "duration_s": 96.37,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8043,
+    "rows_deleted": 6646,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3975,
-  "bronze": 3975,
-  "silver": 3975,
+  "landed": 4446,
+  "bronze": 4446,
+  "silver": 4446,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,30 +120,74 @@
  },
  "samples": [
   {
-   "event_id": "4413740e-65e0-4e53-908a-49f2476fa284",
-   "event_ts": "2026-12-15T21:54:55.865000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q109560796",
-   "is_bot": false,
-   "length_old": 10682,
-   "length_new": 10771
-  },
-  {
-   "event_id": "b6d1a8bb-a7a3-449b-af12-5db29470fc48",
-   "event_ts": "2026-12-15T21:56:27.691000Z",
+   "event_id": "a600fff4-3a0d-4003-816b-d93772f4ed65",
+   "event_ts": "2026-12-16T09:55:58.550000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:ISS062-E-58881 - View of Earth.jpg",
+   "title": "File:ISS073-E-906852 - View of Earth.jpg",
    "is_bot": true,
-   "length_old": 7258,
-   "length_new": 9636
+   "length_old": 743,
+   "length_new": 8702
   },
   {
-   "event_id": "735d087f-b2be-4530-b1ab-b412f81cf530",
-   "event_ts": "2026-12-15T21:56:01.579000Z",
+   "event_id": "7fcbf543-617a-404c-a788-90be8dcf8fdf",
+   "event_ts": "2026-12-16T09:55:59.569000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Lelio della Volpe",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "bd9e78a4-18e4-4d3c-b401-db1025a4c2b9",
+   "event_ts": "2026-12-16T09:56:10.220000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f0ca78e0-63ba-4ed7-9b29-4bbd9d9c7be6",
+   "event_ts": "2026-12-16T09:54:57.844000Z",
+   "wiki": "nlwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Categorie:Retrograad van het Nederlands",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "48972242-e5b8-4988-a019-8d330f6b3d71",
+   "event_ts": "2026-12-16T09:54:56.584000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:ISS063-E-39869 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 10176,
+   "length_new": 12556
+  },
+  {
+   "event_id": "b7ccb654-ce91-4a8c-95c4-cf9139abdda3",
+   "event_ts": "2026-12-16T09:55:53.272000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q142619985",
+   "is_bot": false,
+   "length_old": 2758,
+   "length_new": 3099
+  },
+  {
+   "event_id": "fd5173a8-bc97-4516-aeee-669dc3840459",
+   "event_ts": "2026-12-16T09:54:55.042000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
@@ -153,103 +197,59 @@
    "length_new": null
   },
   {
-   "event_id": "768b6dd7-4dad-4f22-aa65-92f999ec0e1c",
-   "event_ts": "2026-12-15T21:55:06.783000Z",
-   "wiki": "wikidatawiki",
+   "event_id": "0fd659e1-f2da-4789-b427-cab1ee710056",
+   "event_ts": "2026-12-16T09:56:05.662000Z",
+   "wiki": "commonswiki",
    "change_type": "edit",
-   "namespace": 4,
-   "title": "Wikidata:PULA/Developers/ha",
-   "is_bot": false,
-   "length_old": 16409,
-   "length_new": 16353
+   "namespace": 6,
+   "title": "File:Zij- en achtergevel nr. F 36-25 - Saasveld - 20453240 - RCE.jpg",
+   "is_bot": true,
+   "length_old": 2580,
+   "length_new": 4601
   },
   {
-   "event_id": "e58f2e6c-9cd9-4e2c-b03d-cf1e8b931014",
-   "event_ts": "2026-12-15T21:55:13.637000Z",
+   "event_id": "eba83dd4-fe34-40b1-9a29-6fcde74b43d1",
+   "event_ts": "2026-12-16T09:56:22.544000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 14,
+   "title": "Category:Taxa named by Theodore Dru Alison Cockerell",
+   "is_bot": false,
+   "length_old": 363,
+   "length_new": 399
+  },
+  {
+   "event_id": "3a7829e0-49ba-4756-819d-ce1e1024c968",
+   "event_ts": "2026-12-16T09:54:55.479000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q112656312",
+   "title": "Q139559139",
    "is_bot": false,
-   "length_old": 9780,
-   "length_new": 9789
+   "length_old": 5680,
+   "length_new": 6027
   },
   {
-   "event_id": "7d089ee0-e614-4c4b-a518-adf496f4f18f",
-   "event_ts": "2026-12-15T21:55:58.740000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Deletion requests December 2026",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "91691fc1-f9e7-4838-80ad-0e3a8416d7be",
-   "event_ts": "2026-12-15T21:54:42.811000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Attribution Switzerland (Mapdata documents)",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "34865b72-4b91-4b7d-a4b4-799e8f691897",
-   "event_ts": "2026-12-15T21:55:03.542000Z",
-   "wiki": "commonswiki",
+   "event_id": "00ceee98-3a14-45f5-9336-90235e16c5dc",
+   "event_ts": "2026-12-16T09:56:01.961000Z",
+   "wiki": "enwiki",
    "change_type": "log",
-   "namespace": 6,
-   "title": "File:Brivio - Swisstopo black-and-white aerial photograph 182018.tif",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "ad60a7fc-1ee5-47c5-9b76-99fe99bfb6cb",
-   "event_ts": "2026-12-15T21:55:59.910000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Media without a source as of unknown date",
+   "namespace": 0,
+   "title": "South America",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "882a9101-76c0-42ec-89d1-df31e514cb5a",
-   "event_ts": "2026-12-15T21:55:11.685000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Leclercera zhamensis (10.3897-zookeys.913.48650) Figure 33.jpg",
-   "is_bot": true,
-   "length_old": 5054,
-   "length_new": 7080
-  },
-  {
-   "event_id": "0c9fed7f-f985-423d-895a-f05041a88a7c",
-   "event_ts": "2026-12-15T21:54:56.437000Z",
+   "event_id": "5e963010-a511-4bef-a67e-90fc2ca6b2fb",
+   "event_ts": "2026-12-16T09:56:24.223000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Files from Gallica",
-   "is_bot": true,
+   "title": "Category:Valleys",
+   "is_bot": false,
    "length_old": null,
    "length_new": null
-  },
-  {
-   "event_id": "0b448892-1289-4025-a8a7-2c157d347b7a",
-   "event_ts": "2026-12-15T21:54:58.312000Z",
-   "wiki": "ptwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Comiss\u00e3o Central de Inspe\u00e7\u00e3o Disciplinar",
-   "is_bot": true,
-   "length_old": 15523,
-   "length_new": 15501
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3975,
+   "observed": 4446,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3975,
-    "silver": 3975,
+    "bronze": 4446,
+    "silver": 4446,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2362,
-    "gold_edits": 2362
+    "silver_edits": 2462,
+    "gold_edits": 2462
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2362,
-  "bot_share": 0.5106,
+  "edits": 2462,
+  "bot_share": 0.5861,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 833
+    "edits": 869
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 420
+    "edits": 700
    },
    {
     "wiki": "enwiki",
-    "edits": 326
+    "edits": 241
    },
    {
     "wiki": "ptwiktionary",
-    "edits": 123
+    "edits": 120
    },
    {
-    "wiki": "euwiki",
-    "edits": 109
+    "wiki": "trwiktionary",
+    "edits": 59
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q142601447",
-    "edits": 7
+    "title": "Q108256637",
+    "edits": 12
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142609660",
-    "edits": 7
+    "title": "Q130251693",
+    "edits": 11
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142609629",
+    "title": "Q142620020",
+    "edits": 8
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Zanotti - De viribus centralibus, 1762 - 4776114 980252 00005.tif",
     "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142609656",
-    "edits": 6
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q6802850",
+    "title": "Q142619951",
     "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 18788,
-  "silver.recentchange": 18788,
+  "bronze.recentchange": 19945,
+  "silver.recentchange": 19945,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 347,
+  "gold.edits_per_wiki_hour": 369,
   "gold.bot_share_hour": 5,
   "gold.top_pages_hour": 50,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49656813674"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49768870612"
  },
  "schema_version": 1
 }
