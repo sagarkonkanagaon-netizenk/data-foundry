@@ -1,0 +1,412 @@
+{
+ "run_id": "20261216T195903Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-16T19:59:03Z",
+ "status": "passed",
+ "finished_at": "2026-12-16T20:03:26Z",
+ "duration_s": 263.61,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.1,
+  "events": 5456,
+  "bytes": 7254003,
+  "window_start": "2026-12-16T19:59:03Z",
+  "window_end": "2026-12-16T20:01:03Z"
+ },
+ "partitions": [
+  "2026-12-16T19",
+  "2026-12-16T20"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-16T19:59:03Z",
+   "duration_s": 120.07,
+   "rows_in": null,
+   "rows_out": 5456,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-16T20:01:03Z",
+   "duration_s": 13.34,
+   "rows_in": 5456,
+   "rows_out": 5456,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-16T19",
+     "2026-12-16T20"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-16T20:01:16Z",
+   "duration_s": 0.3,
+   "rows_in": 5456,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-16T20:01:17Z",
+   "duration_s": 9.81,
+   "rows_in": 5456,
+   "rows_out": 5456,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-16T20:01:26Z",
+   "duration_s": 11.34,
+   "rows_in": 5456,
+   "rows_out": 145,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 123,
+     "gold.bot_share_hour": 2,
+     "gold.top_pages_hour": 20
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-16T20:01:38Z",
+   "duration_s": 3.66,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-16T20:01:41Z",
+   "duration_s": 105.1,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 9443,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5456,
+  "bronze": 5456,
+  "silver": 5456,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "12fd46da-65c2-4985-9957-50338e34e246",
+   "event_ts": "2026-12-16T19:59:59.764000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with complex technique templates",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "8b94acdb-c558-493d-a586-49bad65931bc",
+   "event_ts": "2026-12-16T19:59:27.363000Z",
+   "wiki": "frwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Cat\u00e9gorie:Pluriels manquants en occitan",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "46d23d2e-5bcb-4e62-8979-1acbf991b596",
+   "event_ts": "2026-12-16T19:59:50.991000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Recruit Training Command July 3, 2025 Pass-In-Review (9171668).jpg",
+   "is_bot": false,
+   "length_old": 9452,
+   "length_new": 9458
+  },
+  {
+   "event_id": "a0a5e3f2-8218-4fa0-ba3d-274534e56ace",
+   "event_ts": "2026-12-16T20:00:52.479000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q5537084",
+   "is_bot": false,
+   "length_old": 27094,
+   "length_new": 27470
+  },
+  {
+   "event_id": "03b50daa-a9ba-40d0-9251-1b643cbed6c3",
+   "event_ts": "2026-12-16T20:00:22.886000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 3,
+   "title": "User talk:Bootheblue",
+   "is_bot": false,
+   "length_old": 9657,
+   "length_new": 11914
+  },
+  {
+   "event_id": "36bf09c1-315e-4f06-b980-3f1a3f7bc1ff",
+   "event_ts": "2026-12-16T20:00:20.802000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q114335853",
+   "is_bot": false,
+   "length_old": 20891,
+   "length_new": 20965
+  },
+  {
+   "event_id": "14fcb436-4cc4-4a6f-8b38-19c325be8bd9",
+   "event_ts": "2026-12-16T20:00:12.479000Z",
+   "wiki": "eswiki",
+   "change_type": "edit",
+   "namespace": 104,
+   "title": "Anexo:Dieciseisavos de final de la Copa del Rey de f\u00fatbol 2026-27",
+   "is_bot": false,
+   "length_old": 25739,
+   "length_new": 25739
+  },
+  {
+   "event_id": "b40bbe0c-0693-4603-915d-4dc948618954",
+   "event_ts": "2026-12-16T20:00:26.906000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-BY-4.0",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "0706a12b-cd8a-4451-a7ce-d960a601b9e9",
+   "event_ts": "2026-12-16T20:00:49.422000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Gregg-Shorthand-Dictionary-Anniversary-P179-quadrangle.webp",
+   "is_bot": false,
+   "length_old": 1169,
+   "length_new": 1148
+  },
+  {
+   "event_id": "9a93d381-3f60-4241-8e94-023a1f675671",
+   "event_ts": "2026-12-16T20:00:24.323000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Works of the Egyptian 19th dynasty",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5c8300c6-80c0-4a00-a71e-c92d62b79084",
+   "event_ts": "2026-12-16T19:59:13.246000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q142641490",
+   "is_bot": true,
+   "length_old": 1582,
+   "length_new": 2019
+  },
+  {
+   "event_id": "5c912c10-0111-44ba-a85c-bb51a30395f2",
+   "event_ts": "2026-12-16T19:59:51.392000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q16703402",
+   "is_bot": false,
+   "length_old": 11656,
+   "length_new": 11756
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5456,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5456,
+    "silver": 5456,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2924,
+    "gold_edits": 2924
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2924,
+  "bot_share": 0.4757,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 1020
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 908
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 245
+   },
+   {
+    "wiki": "kaawiki",
+    "edits": 91
+   },
+   {
+    "wiki": "trwiktionary",
+    "edits": 61
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q382320",
+    "edits": 20
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q16703402",
+    "edits": 15
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q132173662",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q24025688",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142459760",
+    "edits": 6
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 20730,
+  "silver.recentchange": 20730,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 402,
+  "gold.bot_share_hour": 6,
+  "gold.top_pages_hour": 60,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49891017807"
+ },
+ "schema_version": 1
+}
