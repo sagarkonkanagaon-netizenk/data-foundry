@@ -1,52 +1,52 @@
 {
- "run_id": "20261217T012923Z",
+ "run_id": "20261217T083909Z",
  "trigger": "schedule",
- "started_at": "2026-12-17T01:29:23Z",
+ "started_at": "2026-12-17T08:39:09Z",
  "status": "passed",
- "finished_at": "2026-12-17T01:32:04Z",
- "duration_s": 161.28,
+ "finished_at": "2026-12-17T08:42:51Z",
+ "duration_s": 221.62,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 4728,
-  "bytes": 6397909,
-  "window_start": "2026-12-17T01:29:23Z",
-  "window_end": "2026-12-17T01:31:23Z"
+  "events": 7607,
+  "bytes": 9976170,
+  "window_start": "2026-12-17T08:39:10Z",
+  "window_end": "2026-12-17T08:41:09Z"
  },
  "partitions": [
-  "2026-12-17T01"
+  "2026-12-17T08"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-17T01:29:23Z",
+   "started_at": "2026-12-17T08:39:09Z",
    "duration_s": 120.0,
    "rows_in": null,
-   "rows_out": 4728,
+   "rows_out": 7607,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-17T01:31:23Z",
-   "duration_s": 13.88,
-   "rows_in": 4728,
-   "rows_out": 4728,
+   "started_at": "2026-12-17T08:41:09Z",
+   "duration_s": 10.12,
+   "rows_in": 7607,
+   "rows_out": 7607,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-17T01"
+     "2026-12-17T08"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-17T01:31:37Z",
-   "duration_s": 0.21,
-   "rows_in": 4728,
+   "started_at": "2026-12-17T08:41:20Z",
+   "duration_s": 0.19,
+   "rows_in": 7607,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-17T01:31:37Z",
-   "duration_s": 10.1,
-   "rows_in": 4728,
-   "rows_out": 4728,
+   "started_at": "2026-12-17T08:41:20Z",
+   "duration_s": 7.52,
+   "rows_in": 7607,
+   "rows_out": 7607,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-17T01:31:47Z",
-   "duration_s": 10.72,
-   "rows_in": 4728,
-   "rows_out": 75,
+   "started_at": "2026-12-17T08:41:27Z",
+   "duration_s": 8.69,
+   "rows_in": 7607,
+   "rows_out": 105,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 64,
+     "gold.edits_per_wiki_hour": 94,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-17T01:31:58Z",
-   "duration_s": 3.69,
+   "started_at": "2026-12-17T08:41:36Z",
+   "duration_s": 3.09,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-17T01:32:02Z",
-   "duration_s": 2.68,
+   "started_at": "2026-12-17T08:41:39Z",
+   "duration_s": 72.0,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 0,
+    "rows_deleted": 6948,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4728,
-  "bronze": 4728,
-  "silver": 4728,
+  "landed": 7607,
+  "bronze": 7607,
+  "silver": 7607,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "bd917f14-a1b8-4b1b-be19-1bcae7110e30",
-   "event_ts": "2026-12-17T01:31:00.241000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Manuscrits du Mus\u00e9e Escoffier de l'Art Culinaire, Villeneuve Loubet. Menus du Langham Hotel. Daily Book of Menu - January 22nd 1939 - btv1b10912019k (061 of 248).jpg",
-   "is_bot": true,
-   "length_old": 1654,
-   "length_new": 1650
-  },
-  {
-   "event_id": "1d335d39-5d1b-4142-9174-fb1fe639f33e",
-   "event_ts": "2026-12-17T01:29:53.386000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Mapillary (osmplus org) 2025-11-08 14H11M10S875 (674347955546943 at CPUZ7Fb8Aa0MWqwpyNH2kJ).jpg",
-   "is_bot": true,
-   "length_old": 6869,
-   "length_new": 8045
-  },
-  {
-   "event_id": "5434b353-ff74-4b2c-92f2-11f93befafaf",
-   "event_ts": "2026-12-17T01:29:53.623000Z",
-   "wiki": "commonswiki",
-   "change_type": "log",
-   "namespace": 6,
-   "title": "File:Kandersteg - Swisstopo black-and-white aerial photograph 219477.tif",
+   "event_id": "020f6d4c-20f5-48d5-b615-2d51b57434f8",
+   "event_ts": "2026-12-17T08:40:30.324000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:1199\u5e74 (\u63d0\u53ca)",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "338d7ceb-1aa3-44e5-b6bb-663450d475a6",
-   "event_ts": "2026-12-17T01:31:03.211000Z",
-   "wiki": "commonswiki",
+   "event_id": "65f13fcd-642e-4bba-bc31-eb71a55b1be5",
+   "event_ts": "2026-12-17T08:40:48.739000Z",
+   "wiki": "zhwikisource",
    "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Manuscrits du Mus\u00e9e Escoffier de l'Art Culinaire, Villeneuve Loubet. Menus du Langham Hotel. Daily Book of Menu - January 22nd 1939 - btv1b10912019k (065 of 248).jpg",
+   "namespace": 0,
+   "title": "\u6d59\u6c5f\u901a\u5fd7 (\u56db\u5eab\u5168\u66f8\u672c)/\u5377174",
    "is_bot": true,
-   "length_old": 1654,
-   "length_new": 1650
+   "length_old": 63086,
+   "length_new": 493
   },
   {
-   "event_id": "8fab62f9-2f84-4772-a00c-5fe5590b5015",
-   "event_ts": "2026-12-17T01:29:26.647000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:1986 United States House election maps",
+   "event_id": "b5245e04-77f3-4d90-bb64-54ee72897b7f",
+   "event_ts": "2026-12-17T08:40:42.375000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q94569732",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 2660,
+   "length_new": 2735
   },
   {
-   "event_id": "8ff66a84-5eae-4435-9eab-2dd6cbbf1154",
-   "event_ts": "2026-12-17T01:30:50.793000Z",
+   "event_id": "26459fd8-b617-4f2f-ade6-537bd92b9fc1",
+   "event_ts": "2026-12-17T08:40:36.675000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Orthophotos uploaded by PantheraLeo1359531",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "942a293b-0f52-4053-83e4-4a9e0407af85",
-   "event_ts": "2026-12-17T01:29:47.471000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:ISS photographs taken on 2025-09-28",
+   "title": "Category:PD-USGov missing SDC copyright status",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "172b5dd5-820b-4c5a-9698-bfafef539498",
-   "event_ts": "2026-12-17T01:31:20.762000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Broken category redirects",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "56e92373-70bb-49f5-b5f9-cdff0677623d",
-   "event_ts": "2026-12-17T01:30:52.734000Z",
-   "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Globo Futebol Clube players",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "6adeeb0b-8978-4fea-a5c2-2a4ec4d0a2a6",
-   "event_ts": "2026-12-17T01:29:32.854000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Files from Gallica",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9f64e223-db8c-433f-a69d-ad39e8445b44",
-   "event_ts": "2026-12-17T01:30:39.365000Z",
-   "wiki": "enwiki",
+   "event_id": "55bb7b5a-473a-4c4a-9ba6-2285be78be6c",
+   "event_ts": "2026-12-17T08:39:53.141000Z",
+   "wiki": "tawikisource",
    "change_type": "edit",
-   "namespace": 2,
-   "title": "User:DreamRimmer bot/EW",
-   "is_bot": true,
-   "length_old": 81,
-   "length_new": 139
+   "namespace": 250,
+   "title": "\u0baa\u0b95\u0bcd\u0b95\u0bae\u0bcd:\u0bb5\u0bbe\u0bb4\u0bcd\u0bb5\u0bbf\u0baf\u0bb1\u0bcd \u0b95\u0bb3\u0b9e\u0bcd\u0b9a\u0bbf\u0baf\u0bae\u0bcd 7.pdf/227",
+   "is_bot": false,
+   "length_old": 9811,
+   "length_new": 9814
   },
   {
-   "event_id": "910ad009-ae6a-43a9-b412-0324fc9a7401",
-   "event_ts": "2026-12-17T01:30:38.381000Z",
+   "event_id": "a3e74e80-f635-47d9-b1ff-3307aae146c7",
+   "event_ts": "2026-12-17T08:40:24.990000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Manuscrits du Mus\u00e9e Escoffier de l'Art Culinaire, Villeneuve Loubet. Menus du Langham Hotel. Daily Book of Menu - January 22nd 1939 - btv1b10912019k (030 of 248).jpg",
+   "title": "File:City Palace Jaipur 2022 July -- mubarak mahal details.jpg",
+   "is_bot": false,
+   "length_old": 5683,
+   "length_new": 5730
+  },
+  {
+   "event_id": "10e324dd-38a4-4fd1-a302-8b87d24a8a6a",
+   "event_ts": "2026-12-17T08:41:02.624000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with coordinates missing SDC location of creation",
    "is_bot": true,
-   "length_old": 1654,
-   "length_new": 1650
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "88cf66fd-dc96-4ef0-bca5-24e365f06ef2",
+   "event_ts": "2026-12-17T08:40:26.623000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u9700\u8981\u6307\u5b9a\u516c\u5143\u7684\u7d00\u5e74",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d7281522-bb2a-4b80-ac61-f599092ace76",
+   "event_ts": "2026-12-17T08:39:12.729000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "James Fitzgerald (12e comte de Desmond de jure)",
+   "is_bot": true,
+   "length_old": 4149,
+   "length_new": 4147
+  },
+  {
+   "event_id": "088973dd-cdfc-4402-8663-f046ae1438cc",
+   "event_ts": "2026-12-17T08:41:04.600000Z",
+   "wiki": "hywiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0531\u0580\u0584\u0561\u0575\u0561\u0564\u0578\u0582\u057d\u057f\u0580 \u0534\u056b\u0561\u0576\u0561",
+   "is_bot": false,
+   "length_old": 74013,
+   "length_new": 74777
+  },
+  {
+   "event_id": "fcacbbb6-77c0-44e9-86e7-249f6e60572b",
+   "event_ts": "2026-12-17T08:40:00.272000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with coordinates missing SDC location of creation",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "4eea9f5b-8c65-4179-b2fd-95356f6830fa",
+   "event_ts": "2026-12-17T08:40:52.271000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:1261\u5e74 (\u63d0\u53ca)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4728,
+   "observed": 7607,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4728,
-    "silver": 4728,
+    "bronze": 7607,
+    "silver": 7607,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2501,
-    "gold_edits": 2501
+    "silver_edits": 2864,
+    "gold_edits": 2864
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2501,
-  "bot_share": 0.5834,
+  "edits": 2864,
+  "bot_share": 0.4881,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 1115
+    "edits": 1165
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 674
+    "edits": 767
    },
    {
     "wiki": "enwiki",
-    "edits": 365
+    "edits": 272
    },
    {
-    "wiki": "euwiki",
-    "edits": 44
+    "wiki": "zhwikisource",
+    "edits": 73
    },
    {
-    "wiki": "urwiki",
-    "edits": 42
+    "wiki": "frwiki",
+    "edits": 50
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q139484260",
-    "edits": 20
+    "title": "Q142655226",
+    "edits": 13
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142178500",
-    "edits": 19
+    "title": "Q120836076",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142447328",
-    "edits": 9
+    "title": "Q123219863",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q124005109",
+    "title": "Q32754699",
     "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142520325",
-    "edits": 7
+    "title": "Q139157100",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 25458,
-  "silver.recentchange": 25458,
+  "bronze.recentchange": 29630,
+  "silver.recentchange": 29630,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 466,
+  "gold.edits_per_wiki_hour": 493,
   "gold.bot_share_hour": 7,
   "gold.top_pages_hour": 70,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/49950944029"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50012123657"
  },
  "schema_version": 1
 }
