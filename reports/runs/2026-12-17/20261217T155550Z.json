@@ -1,0 +1,410 @@
+{
+ "run_id": "20261217T155550Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-17T15:55:50Z",
+ "status": "passed",
+ "finished_at": "2026-12-17T15:58:20Z",
+ "duration_s": 149.75,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 5959,
+  "bytes": 7457031,
+  "window_start": "2026-12-17T15:55:51Z",
+  "window_end": "2026-12-17T15:57:50Z"
+ },
+ "partitions": [
+  "2026-12-17T15"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-17T15:55:50Z",
+   "duration_s": 120.02,
+   "rows_in": null,
+   "rows_out": 5959,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-17T15:57:50Z",
+   "duration_s": 9.59,
+   "rows_in": 5959,
+   "rows_out": 5959,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-17T15"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-17T15:58:00Z",
+   "duration_s": 0.23,
+   "rows_in": 5959,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-17T15:58:00Z",
+   "duration_s": 6.38,
+   "rows_in": 5959,
+   "rows_out": 5959,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-17T15:58:06Z",
+   "duration_s": 7.92,
+   "rows_in": 5959,
+   "rows_out": 101,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 90,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-17T15:58:14Z",
+   "duration_s": 3.65,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-17T15:58:18Z",
+   "duration_s": 1.95,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5959,
+  "bronze": 5959,
+  "silver": 5959,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "0a46dd16-1782-48a5-9de6-21f043068529",
+   "event_ts": "2026-12-17T15:57:02.574000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:latina",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "4d31810d-9db0-4238-8761-c8450b58ea36",
+   "event_ts": "2026-12-17T15:56:44.248000Z",
+   "wiki": "cswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategorie:Fotbalist\u00e9 SFC Opava",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "392ff759-90da-4358-b5b2-83e49a28d3bb",
+   "event_ts": "2026-12-17T15:56:01.093000Z",
+   "wiki": "euwiki",
+   "change_type": "edit",
+   "namespace": 106,
+   "title": "Zerrenda:Hauteskundeak Pindrayn",
+   "is_bot": true,
+   "length_old": 3632,
+   "length_new": 4261
+  },
+  {
+   "event_id": "75016a02-ebc2-4f73-ab10-bc7ed25e7443",
+   "event_ts": "2026-12-17T15:57:43.535000Z",
+   "wiki": "euwiki",
+   "change_type": "edit",
+   "namespace": 106,
+   "title": "Zerrenda:Hauteskundeak Malbuissonen",
+   "is_bot": true,
+   "length_old": 4276,
+   "length_new": 4732
+  },
+  {
+   "event_id": "ab3fa63c-42ee-48d7-bc27-e6d80fa462f2",
+   "event_ts": "2026-12-17T15:56:50.579000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Ch\u00e2tillon - Montrouge (tramway d'\u00cele-de-France)",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d7cad24d-0fe4-410d-ac1d-79956ad1f58b",
+   "event_ts": "2026-12-17T15:57:21.878000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 4,
+   "title": "Wikidata:Requests for deletions",
+   "is_bot": false,
+   "length_old": 124472,
+   "length_new": 124730
+  },
+  {
+   "event_id": "f305113f-697d-490f-a194-379667b0152e",
+   "event_ts": "2026-12-17T15:57:00.024000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Babru ezeras.jpg",
+   "is_bot": false,
+   "length_old": 6647,
+   "length_new": 6645
+  },
+  {
+   "event_id": "03091963-65a3-4088-be97-4defc1486e41",
+   "event_ts": "2026-12-17T15:57:26.476000Z",
+   "wiki": "euwiki",
+   "change_type": "edit",
+   "namespace": 106,
+   "title": "Zerrenda:Hauteskundeak Saint-Pierre-d'Exideuilen",
+   "is_bot": true,
+   "length_old": 3664,
+   "length_new": 4292
+  },
+  {
+   "event_id": "d256f4ae-d662-4208-9571-447a93d1e28f",
+   "event_ts": "2026-12-17T15:56:40.477000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:2025 at Gatow aerodrome",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9babce27-3803-4332-af83-c82fe772f676",
+   "event_ts": "2026-12-17T15:57:21.411000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q142691235",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 6688
+  },
+  {
+   "event_id": "6016f0b3-4ae9-4ddd-991d-29f7485c3d62",
+   "event_ts": "2026-12-17T15:56:22.991000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:ISS073-E-924542 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "be48f799-d44f-4ca2-9faf-fa1384525ee5",
+   "event_ts": "2026-12-17T15:57:43.012000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Berlin Gatow Luftwaffenmuseum Westland Sea King Mk41 01.jpg",
+   "is_bot": false,
+   "length_old": 7920,
+   "length_new": 7920
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5959,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5959,
+    "silver": 5959,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 3721,
+    "gold_edits": 3721
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 3721,
+  "bot_share": 0.3083,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 2241
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 444
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 250
+   },
+   {
+    "wiki": "euwiki",
+    "edits": 150
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 61
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q100701101",
+    "edits": 15
+   },
+   {
+    "wiki": "metawiki",
+    "title": "WikiSourceVerifier/ar",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142691047",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142691244",
+    "edits": 7
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "Template:Wiki Loves Villages in Kazakhstan header/ru",
+    "edits": 6
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 35589,
+  "silver.recentchange": 35589,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 583,
+  "gold.bot_share_hour": 8,
+  "gold.top_pages_hour": 80,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50094436515"
+ },
+ "schema_version": 1
+}
