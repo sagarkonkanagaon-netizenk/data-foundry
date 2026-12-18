@@ -1,52 +1,52 @@
 {
- "run_id": "20261218T005007Z",
+ "run_id": "20261218T064948Z",
  "trigger": "schedule",
- "started_at": "2026-12-18T00:50:07Z",
+ "started_at": "2026-12-18T06:49:48Z",
  "status": "passed",
- "finished_at": "2026-12-18T00:52:36Z",
- "duration_s": 148.27,
+ "finished_at": "2026-12-18T06:53:34Z",
+ "duration_s": 225.27,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.6,
-  "events": 3268,
-  "bytes": 4189308,
-  "window_start": "2026-12-18T00:50:07Z",
-  "window_end": "2026-12-18T00:52:07Z"
+  "sample_seconds": 120.0,
+  "events": 3790,
+  "bytes": 5375781,
+  "window_start": "2026-12-18T06:49:49Z",
+  "window_end": "2026-12-18T06:51:48Z"
  },
  "partitions": [
-  "2026-12-18T00"
+  "2026-12-18T06"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-18T00:50:07Z",
-   "duration_s": 120.62,
+   "started_at": "2026-12-18T06:49:48Z",
+   "duration_s": 120.0,
    "rows_in": null,
-   "rows_out": 3268,
+   "rows_out": 3790,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-18T00:52:08Z",
-   "duration_s": 9.82,
-   "rows_in": 3268,
-   "rows_out": 3268,
+   "started_at": "2026-12-18T06:51:48Z",
+   "duration_s": 10.24,
+   "rows_in": 3790,
+   "rows_out": 3790,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-18T00"
+     "2026-12-18T06"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-18T00:52:18Z",
-   "duration_s": 0.11,
-   "rows_in": 3268,
+   "started_at": "2026-12-18T06:51:59Z",
+   "duration_s": 0.2,
+   "rows_in": 3790,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-18T00:52:18Z",
-   "duration_s": 5.72,
-   "rows_in": 3268,
-   "rows_out": 3268,
+   "started_at": "2026-12-18T06:51:59Z",
+   "duration_s": 7.27,
+   "rows_in": 3790,
+   "rows_out": 3790,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-18T00:52:24Z",
-   "duration_s": 8.18,
-   "rows_in": 3268,
-   "rows_out": 78,
+   "started_at": "2026-12-18T06:52:06Z",
+   "duration_s": 8.41,
+   "rows_in": 3790,
+   "rows_out": 84,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 67,
+     "gold.edits_per_wiki_hour": 73,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-18T00:52:32Z",
-   "duration_s": 2.17,
+   "started_at": "2026-12-18T06:52:15Z",
+   "duration_s": 2.75,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-18T00:52:34Z",
-   "duration_s": 1.64,
+   "started_at": "2026-12-18T06:52:17Z",
+   "duration_s": 76.38,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 0,
+    "rows_deleted": 6909,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3268,
-  "bronze": 3268,
-  "silver": 3268,
+  "landed": 3790,
+  "bronze": 3790,
+  "silver": 3790,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "4f22e4e0-6da1-4e06-8c0a-623f3621919a",
-   "event_ts": "2026-12-18T00:51:02.266000Z",
+   "event_id": "377e11ca-1441-4ed7-be42-53571ea63e00",
+   "event_ts": "2026-12-18T06:49:51.784000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Rhymes:Old English/o.te",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b4949d72-156e-43d3-98c2-0ac06d7b4d3d",
+   "event_ts": "2026-12-18T06:51:06.121000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:espaniola",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "6563c186-4b1b-4c51-bc20-57a70833e61e",
+   "event_ts": "2026-12-18T06:51:01.181000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ca9c888b-9b2a-441c-81fa-16ada11bdddb",
+   "event_ts": "2026-12-18T06:50:29.541000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Ateret 8993.jpg",
+   "is_bot": false,
+   "length_old": 271,
+   "length_new": 999
+  },
+  {
+   "event_id": "fb7ebde8-8ae0-4845-adbd-6b9ae81a0497",
+   "event_ts": "2026-12-18T06:50:13.899000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Endri-pamaritra anarana amin'ny teny anglisy taloha",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "54e90f9f-bb73-4a57-b038-6c77177a8428",
+   "event_ts": "2026-12-18T06:51:26.173000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Papiers d'Antoine de Silly, comte de La Rochepot, ambassadeur pour le roi de France en Espagne, concernant soit son ambassade, soit ses affaires particuli\u00e8res, orig. et copies ; en outre, pi\u00e8ces... - btv1b10721411x (062 of 378).jpg",
+   "is_bot": true,
+   "length_old": 4616,
+   "length_new": 4612
+  },
+  {
+   "event_id": "151cf3c5-a0b3-4075-bdd5-ad4405c95ac9",
+   "event_ts": "2026-12-18T06:50:13.391000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q109799957",
+   "is_bot": false,
+   "length_old": 79652,
+   "length_new": 79748
+  },
+  {
+   "event_id": "4e88c9d3-add7-4dfd-9d16-b49f7d5a431a",
+   "event_ts": "2026-12-18T06:49:53.949000Z",
+   "wiki": "idwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:Tanggal kelahiran 12 Agustus",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "389425e9-f9cf-4698-83e6-c08704c33eb4",
+   "event_ts": "2026-12-18T06:51:47.961000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Papiers d'Antoine de Silly, comte de La Rochepot, ambassadeur pour le roi de France en Espagne, concernant soit son ambassade, soit ses affaires particuli\u00e8res, orig. et copies ; en outre, pi\u00e8ces... - btv1b10721411x (088 of 378).jpg",
+   "is_bot": true,
+   "length_old": 4616,
+   "length_new": 4612
+  },
+  {
+   "event_id": "4b89a0e6-97a0-4c7d-a53b-81747b02d7f3",
+   "event_ts": "2026-12-18T06:50:53.529000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with coordinates missing SDC location of creation",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "41a22cf7-4d6c-4dee-be6e-6f059f2ee683",
+   "event_ts": "2026-12-18T06:50:44.487000Z",
    "wiki": "wikidatawiki",
    "change_type": "new",
    "namespace": 0,
-   "title": "Q142733480",
+   "title": "Q142760707",
    "is_bot": false,
    "length_old": null,
-   "length_new": 6106
+   "length_new": 6024
   },
   {
-   "event_id": "941330c1-ad02-441b-8c40-6828b3fcb336",
-   "event_ts": "2026-12-18T00:52:06.946000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Universit\u00e0 di Firenze Museo Zoologico \"La Specola\" (90898).jpg",
-   "is_bot": true,
-   "length_old": 6581,
-   "length_new": 8608
-  },
-  {
-   "event_id": "efb740e3-1ee0-4af5-a771-20bc4d16d293",
-   "event_ts": "2026-12-18T00:50:41.525000Z",
-   "wiki": "frwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Shi Ke",
-   "is_bot": true,
-   "length_old": 4914,
-   "length_new": 4922
-  },
-  {
-   "event_id": "ff5c394a-0675-49d0-bc57-ad729a1173a7",
-   "event_ts": "2026-12-18T00:51:07.018000Z",
-   "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Redirects connected to a Wikidata item",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "5190d946-b706-4792-9f1a-2404b7aed6ad",
-   "event_ts": "2026-12-18T00:51:31.048000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Montreal en 2009.jpg",
-   "is_bot": true,
-   "length_old": 6018,
-   "length_new": 8038
-  },
-  {
-   "event_id": "36afbebd-4e76-4f4c-a3f3-211393950c6d",
-   "event_ts": "2026-12-18T00:50:22.563000Z",
-   "wiki": "arwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "NGC 5757",
-   "is_bot": true,
-   "length_old": 560,
-   "length_new": 624
-  },
-  {
-   "event_id": "a95c5b85-dbae-44da-86fc-4c73474d0272",
-   "event_ts": "2026-12-18T00:50:36.594000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:CC-PD-Mark",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "d97db00f-0f94-47bf-b5cf-fb1110a121c2",
-   "event_ts": "2026-12-18T00:50:59.582000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:PD US expired",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "d59d70b3-2ed2-4d6b-8d69-0a34957950bd",
-   "event_ts": "2026-12-18T00:52:03.482000Z",
+   "event_id": "3af407b9-c096-446a-9763-e46141a12524",
+   "event_ts": "2026-12-18T06:50:33.018000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q130807840",
+   "title": "Q64267160",
    "is_bot": false,
-   "length_old": 1582,
-   "length_new": 1656
-  },
-  {
-   "event_id": "dd066e02-9a56-4a24-bfc2-6075bbbef2d4",
-   "event_ts": "2026-12-18T00:51:07.201000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Images from Innsbruck Project",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "10d1d815-50a0-4891-ab72-f2b87b9e7ffc",
-   "event_ts": "2026-12-18T00:50:54.315000Z",
-   "wiki": "astwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "El\u00edas Jaua",
-   "is_bot": true,
-   "length_old": 13098,
-   "length_new": 13098
-  },
-  {
-   "event_id": "d823764e-ec43-4783-a7c8-e1bb3d0a4879",
-   "event_ts": "2026-12-18T00:51:24.953000Z",
-   "wiki": "jawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u6708\u8db3\u5929\u97f3",
-   "is_bot": false,
-   "length_old": 22533,
-   "length_new": 21145
+   "length_old": 4531,
+   "length_new": 4953
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3268,
+   "observed": 3790,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3268,
-    "silver": 3268,
+    "bronze": 3790,
+    "silver": 3790,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2036,
-    "gold_edits": 2036
+    "silver_edits": 2628,
+    "gold_edits": 2628
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2036,
-  "bot_share": 0.6164,
+  "edits": 2628,
+  "bot_share": 0.4555,
   "top_wikis": [
    {
-    "wiki": "commonswiki",
-    "edits": 842
-   },
-   {
     "wiki": "wikidatawiki",
-    "edits": 422
+    "edits": 953
    },
    {
-    "wiki": "enwiki",
-    "edits": 231
+    "wiki": "commonswiki",
+    "edits": 875
    },
    {
     "wiki": "euwiki",
-    "edits": 93
+    "edits": 104
    },
    {
-    "wiki": "trwiktionary",
-    "edits": 46
+    "wiki": "enwiki",
+    "edits": 103
+   },
+   {
+    "wiki": "fawiki",
+    "edits": 103
    }
   ],
   "top_pages": [
    {
-    "wiki": "wikidatawiki",
-    "title": "Q137143056",
-    "edits": 11
+    "wiki": "commonswiki",
+    "title": "Template:Wiki Loves Villages in Belarus header/ru",
+    "edits": 13
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q112662524",
-    "edits": 8
-   },
-   {
-    "wiki": "enwiki",
-    "title": "Jeff Bergman",
-    "edits": 7
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q936105",
-    "edits": 7
-   },
-   {
-    "wiki": "enwiki",
-    "title": "Assassination of Umar",
+    "title": "Q142760613",
     "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q140533427",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q425166",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q7344041",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 43443,
-  "silver.recentchange": 43443,
+  "bronze.recentchange": 43815,
+  "silver.recentchange": 43815,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 738,
+  "gold.edits_per_wiki_hour": 749,
   "gold.bot_share_hour": 10,
   "gold.top_pages_hour": 100,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50195844104"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50243028774"
  },
  "schema_version": 1
 }
