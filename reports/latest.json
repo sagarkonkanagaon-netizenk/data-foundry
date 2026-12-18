@@ -1,52 +1,52 @@
 {
- "run_id": "20261217T204001Z",
+ "run_id": "20261218T005007Z",
  "trigger": "schedule",
- "started_at": "2026-12-17T20:40:01Z",
+ "started_at": "2026-12-18T00:50:07Z",
  "status": "passed",
- "finished_at": "2026-12-17T20:42:32Z",
- "duration_s": 150.43,
+ "finished_at": "2026-12-18T00:52:36Z",
+ "duration_s": 148.27,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.7,
-  "events": 4586,
-  "bytes": 6070408,
-  "window_start": "2026-12-17T20:40:01Z",
-  "window_end": "2026-12-17T20:42:01Z"
+  "sample_seconds": 120.6,
+  "events": 3268,
+  "bytes": 4189308,
+  "window_start": "2026-12-18T00:50:07Z",
+  "window_end": "2026-12-18T00:52:07Z"
  },
  "partitions": [
-  "2026-12-17T20"
+  "2026-12-18T00"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-17T20:40:01Z",
-   "duration_s": 120.67,
+   "started_at": "2026-12-18T00:50:07Z",
+   "duration_s": 120.62,
    "rows_in": null,
-   "rows_out": 4586,
+   "rows_out": 3268,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-17T20:42:02Z",
-   "duration_s": 10.07,
-   "rows_in": 4586,
-   "rows_out": 4586,
+   "started_at": "2026-12-18T00:52:08Z",
+   "duration_s": 9.82,
+   "rows_in": 3268,
+   "rows_out": 3268,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-17T20"
+     "2026-12-18T00"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-17T20:42:12Z",
-   "duration_s": 0.16,
-   "rows_in": 4586,
+   "started_at": "2026-12-18T00:52:18Z",
+   "duration_s": 0.11,
+   "rows_in": 3268,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-17T20:42:12Z",
-   "duration_s": 6.53,
-   "rows_in": 4586,
-   "rows_out": 4586,
+   "started_at": "2026-12-18T00:52:18Z",
+   "duration_s": 5.72,
+   "rows_in": 3268,
+   "rows_out": 3268,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-17T20:42:19Z",
-   "duration_s": 8.1,
-   "rows_in": 4586,
-   "rows_out": 99,
+   "started_at": "2026-12-18T00:52:24Z",
+   "duration_s": 8.18,
+   "rows_in": 3268,
+   "rows_out": 78,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 88,
+     "gold.edits_per_wiki_hour": 67,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-17T20:42:27Z",
-   "duration_s": 2.82,
+   "started_at": "2026-12-18T00:52:32Z",
+   "duration_s": 2.17,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,8 +95,8 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-17T20:42:29Z",
-   "duration_s": 2.07,
+   "started_at": "2026-12-18T00:52:34Z",
+   "duration_s": 1.64,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -106,9 +106,9 @@
   }
  ],
  "rows": {
-  "landed": 4586,
-  "bronze": 4586,
-  "silver": 4586,
+  "landed": 3268,
+  "bronze": 3268,
+  "silver": 3268,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "faffb872-8967-4574-9c0d-32baf1c85921",
-   "event_ts": "2026-12-17T20:40:08.289000Z",
-   "wiki": "eswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categor\u00eda:Pol\u00edtica de visados por pa\u00eds",
+   "event_id": "4f22e4e0-6da1-4e06-8c0a-623f3621919a",
+   "event_ts": "2026-12-18T00:51:02.266000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q142733480",
    "is_bot": false,
    "length_old": null,
-   "length_new": null
+   "length_new": 6106
   },
   {
-   "event_id": "e08264c7-a517-4541-b7cb-0c1bd43499f0",
-   "event_ts": "2026-12-17T20:40:10.293000Z",
-   "wiki": "wikidatawiki",
+   "event_id": "941330c1-ad02-441b-8c40-6828b3fcb336",
+   "event_ts": "2026-12-18T00:52:06.946000Z",
+   "wiki": "commonswiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "Q1934984",
-   "is_bot": false,
-   "length_old": 14089,
-   "length_new": 14518
+   "namespace": 6,
+   "title": "File:Universit\u00e0 di Firenze Museo Zoologico \"La Specola\" (90898).jpg",
+   "is_bot": true,
+   "length_old": 6581,
+   "length_new": 8608
   },
   {
-   "event_id": "6f4b8ba3-ab66-4342-a6e2-2329d0b316a7",
-   "event_ts": "2026-12-17T20:41:48.346000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q125298431",
-   "is_bot": false,
-   "length_old": 2171,
-   "length_new": 2245
-  },
-  {
-   "event_id": "afb17c75-a50e-4237-b4df-a06e872a5d20",
-   "event_ts": "2026-12-17T20:41:02.246000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q125298158",
-   "is_bot": false,
-   "length_old": 1741,
-   "length_new": 1815
-  },
-  {
-   "event_id": "43cf8e4b-eb75-4a5f-b692-b8b50518b6c0",
-   "event_ts": "2026-12-17T20:41:31.639000Z",
-   "wiki": "plwiki",
-   "change_type": "edit",
-   "namespace": 10,
-   "title": "Szablon:Powiat bia\u0142ostocki (dawny)",
-   "is_bot": false,
-   "length_old": 7999,
-   "length_new": 8043
-  },
-  {
-   "event_id": "1bda6960-bece-4b9d-8e39-5b044f81c4cb",
-   "event_ts": "2026-12-17T20:40:42.566000Z",
+   "event_id": "efb740e3-1ee0-4af5-a771-20bc4d16d293",
+   "event_ts": "2026-12-18T00:50:41.525000Z",
    "wiki": "frwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Liste de danses",
-   "is_bot": false,
-   "length_old": 39464,
-   "length_new": 39490
-  },
-  {
-   "event_id": "fceb1e9e-d353-46a8-9fba-5c12db7354ff",
-   "event_ts": "2026-12-17T20:41:12.755000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Notes d'un m\u00e9decin du XVIIe s., peut-\u00eatre Vallant. Latin 14059 - btv1b52515064n (528 of 704).jpg",
+   "title": "Shi Ke",
    "is_bot": true,
-   "length_old": 1290,
-   "length_new": 1286
+   "length_old": 4914,
+   "length_new": 4922
   },
   {
-   "event_id": "b387bead-d526-439e-a479-dabec9fba663",
-   "event_ts": "2026-12-17T20:40:38.618000Z",
-   "wiki": "commonswiki",
+   "event_id": "ff5c394a-0675-49d0-bc57-ad729a1173a7",
+   "event_ts": "2026-12-18T00:51:07.018000Z",
+   "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Taken with Nikon Z 9",
+   "title": "Category:Redirects connected to a Wikidata item",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "264e3c4b-3b90-454d-95ea-ed858da8da4b",
-   "event_ts": "2026-12-17T20:40:06.910000Z",
+   "event_id": "5190d946-b706-4792-9f1a-2404b7aed6ad",
+   "event_ts": "2026-12-18T00:51:31.048000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:ISS065-E-1534 - View of Earth.jpg",
+   "title": "File:Montreal en 2009.jpg",
    "is_bot": true,
-   "length_old": 10184,
-   "length_new": 12209
+   "length_old": 6018,
+   "length_new": 8038
   },
   {
-   "event_id": "70268f73-b299-4487-bae1-f48918fb299a",
-   "event_ts": "2026-12-17T20:40:12.229000Z",
-   "wiki": "commonswiki",
+   "event_id": "36afbebd-4e76-4f4c-a3f3-211393950c6d",
+   "event_ts": "2026-12-18T00:50:22.563000Z",
+   "wiki": "arwiki",
    "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Post boxes at Foundation for the Welfare and Education of the Asian People (13229).jpg",
+   "namespace": 0,
+   "title": "NGC 5757",
    "is_bot": true,
-   "length_old": 7021,
-   "length_new": 9048
+   "length_old": 560,
+   "length_new": 624
   },
   {
-   "event_id": "9106da8c-6bbc-46bc-b31b-d695e4f2a07c",
-   "event_ts": "2026-12-17T20:41:28.514000Z",
+   "event_id": "a95c5b85-dbae-44da-86fc-4c73474d0272",
+   "event_ts": "2026-12-18T00:50:36.594000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-PD-Mark",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d97db00f-0f94-47bf-b5cf-fb1110a121c2",
+   "event_ts": "2026-12-18T00:50:59.582000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD US expired",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d59d70b3-2ed2-4d6b-8d69-0a34957950bd",
+   "event_ts": "2026-12-18T00:52:03.482000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q4767844",
+   "title": "Q130807840",
    "is_bot": false,
-   "length_old": 39501,
-   "length_new": 38663
+   "length_old": 1582,
+   "length_new": 1656
   },
   {
-   "event_id": "4acfc2a2-13c5-4ac0-ac71-417072460c37",
-   "event_ts": "2026-12-17T20:41:43.750000Z",
-   "wiki": "euwiki",
+   "event_id": "dd066e02-9a56-4a24-bfc2-6075bbbef2d4",
+   "event_ts": "2026-12-18T00:51:07.201000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Images from Innsbruck Project",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "10d1d815-50a0-4891-ab72-f2b87b9e7ffc",
+   "event_ts": "2026-12-18T00:50:54.315000Z",
+   "wiki": "astwiki",
    "change_type": "edit",
-   "namespace": 106,
-   "title": "Zerrenda:Hauteskundeak Saint-Laurent-de-Gossen",
+   "namespace": 0,
+   "title": "El\u00edas Jaua",
    "is_bot": true,
-   "length_old": 4253,
-   "length_new": 4709
+   "length_old": 13098,
+   "length_new": 13098
+  },
+  {
+   "event_id": "d823764e-ec43-4783-a7c8-e1bb3d0a4879",
+   "event_ts": "2026-12-18T00:51:24.953000Z",
+   "wiki": "jawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u6708\u8db3\u5929\u97f3",
+   "is_bot": false,
+   "length_old": 22533,
+   "length_new": 21145
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4586,
+   "observed": 3268,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4586,
-    "silver": 4586,
+    "bronze": 3268,
+    "silver": 3268,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 3101,
-    "gold_edits": 3101
+    "silver_edits": 2036,
+    "gold_edits": 2036
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 3101,
-  "bot_share": 0.476,
+  "edits": 2036,
+  "bot_share": 0.6164,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 1155
+    "edits": 842
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 886
+    "edits": 422
    },
    {
     "wiki": "enwiki",
-    "edits": 244
+    "edits": 231
    },
    {
     "wiki": "euwiki",
-    "edits": 103
+    "edits": 93
    },
    {
-    "wiki": "ruwiki",
-    "edits": 68
+    "wiki": "trwiktionary",
+    "edits": 46
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q3018977",
-    "edits": 13
+    "title": "Q137143056",
+    "edits": 11
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q112650052",
-    "edits": 12
+    "title": "Q112662524",
+    "edits": 8
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q26053",
-    "edits": 10
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q152555",
+    "wiki": "enwiki",
+    "title": "Jeff Bergman",
     "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q35264487",
+    "title": "Q936105",
     "edits": 7
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Assassination of Umar",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 40175,
-  "silver.recentchange": 40175,
+  "bronze.recentchange": 43443,
+  "silver.recentchange": 43443,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 671,
-  "gold.bot_share_hour": 9,
-  "gold.top_pages_hour": 90,
+  "gold.edits_per_wiki_hour": 738,
+  "gold.bot_share_hour": 10,
+  "gold.top_pages_hour": 100,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50152497939"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50195844104"
  },
  "schema_version": 1
 }
