@@ -1,52 +1,52 @@
 {
- "run_id": "20261218T140802Z",
+ "run_id": "20261218T190503Z",
  "trigger": "schedule",
- "started_at": "2026-12-18T14:08:02Z",
+ "started_at": "2026-12-18T19:05:03Z",
  "status": "passed",
- "finished_at": "2026-12-18T14:10:39Z",
- "duration_s": 157.26,
+ "finished_at": "2026-12-18T19:07:38Z",
+ "duration_s": 155.28,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.1,
-  "events": 3435,
-  "bytes": 4361604,
-  "window_start": "2026-12-18T14:08:03Z",
-  "window_end": "2026-12-18T14:10:02Z"
+  "sample_seconds": 120.0,
+  "events": 3820,
+  "bytes": 4730535,
+  "window_start": "2026-12-18T19:05:03Z",
+  "window_end": "2026-12-18T19:07:02Z"
  },
  "partitions": [
-  "2026-12-18T14"
+  "2026-12-18T19"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-18T14:08:02Z",
-   "duration_s": 120.12,
+   "started_at": "2026-12-18T19:05:03Z",
+   "duration_s": 120.01,
    "rows_in": null,
-   "rows_out": 3435,
+   "rows_out": 3820,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-18T14:10:02Z",
-   "duration_s": 12.71,
-   "rows_in": 3435,
-   "rows_out": 3435,
+   "started_at": "2026-12-18T19:07:03Z",
+   "duration_s": 11.9,
+   "rows_in": 3820,
+   "rows_out": 3820,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-18T14"
+     "2026-12-18T19"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-18T14:10:15Z",
-   "duration_s": 0.23,
-   "rows_in": 3435,
+   "started_at": "2026-12-18T19:07:15Z",
+   "duration_s": 0.13,
+   "rows_in": 3820,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-18T14:10:15Z",
-   "duration_s": 8.07,
-   "rows_in": 3435,
-   "rows_out": 3435,
+   "started_at": "2026-12-18T19:07:15Z",
+   "duration_s": 7.52,
+   "rows_in": 3820,
+   "rows_out": 3820,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-18T14:10:23Z",
-   "duration_s": 10.49,
-   "rows_in": 3435,
-   "rows_out": 105,
+   "started_at": "2026-12-18T19:07:22Z",
+   "duration_s": 10.07,
+   "rows_in": 3820,
+   "rows_out": 100,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 94,
+     "gold.edits_per_wiki_hour": 89,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-18T14:10:34Z",
-   "duration_s": 3.22,
+   "started_at": "2026-12-18T19:07:32Z",
+   "duration_s": 3.35,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,8 +95,8 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-18T14:10:37Z",
-   "duration_s": 2.41,
+   "started_at": "2026-12-18T19:07:36Z",
+   "duration_s": 2.32,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -106,9 +106,9 @@
   }
  ],
  "rows": {
-  "landed": 3435,
-  "bronze": 3435,
-  "silver": 3435,
+  "landed": 3820,
+  "bronze": 3820,
+  "silver": 3820,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "c0a4a25f-1836-402c-baa6-e0b3e260cb56",
-   "event_ts": "2026-12-18T14:09:32.031000Z",
-   "wiki": "commonswiki",
+   "event_id": "31373c71-f41f-41be-accf-833761eb09e5",
+   "event_ts": "2026-12-18T19:06:31.752000Z",
+   "wiki": "frwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Taken on missing SDC inception",
+   "title": "Cat\u00e9gorie:Article avec mod\u00e8le Blason-ville-fr",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "a8c29dc5-d569-4602-a1bf-8685b559ad02",
-   "event_ts": "2026-12-18T14:09:42.910000Z",
-   "wiki": "arwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0633\u0631 \u0627\u0644\u0623\u062c\u0646\u062d\u0629 (\u0641\u0644\u0645)",
-   "is_bot": true,
-   "length_old": 5011,
-   "length_new": 5088
-  },
-  {
-   "event_id": "e655b215-b928-4653-8d68-443e9217c815",
-   "event_ts": "2026-12-18T14:09:31.179000Z",
-   "wiki": "itwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Paris Football Club",
-   "is_bot": false,
-   "length_old": 85463,
-   "length_new": 85496
-  },
-  {
-   "event_id": "2e2b807d-9947-423d-b846-4798c9cc9557",
-   "event_ts": "2026-12-18T14:08:46.248000Z",
-   "wiki": "enwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Categories calling Template:auto cat",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "6a631aea-8fed-4b5f-84b0-f79e6568e056",
-   "event_ts": "2026-12-18T14:09:37.290000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q3369219",
-   "is_bot": false,
-   "length_old": 54992,
-   "length_new": 54992
-  },
-  {
-   "event_id": "34bea69a-366c-492c-910d-579a8da3a7e3",
-   "event_ts": "2026-12-18T14:08:03.381000Z",
+   "event_id": "f3b2325c-a67f-4cff-a5cf-3740fdab8974",
+   "event_ts": "2026-12-18T19:06:05.480000Z",
    "wiki": "enwiki",
    "change_type": "edit",
-   "namespace": 3,
-   "title": "User talk:Ankondasgourab",
-   "is_bot": true,
-   "length_old": 1551,
-   "length_new": 2327
+   "namespace": 1,
+   "title": "Talk:Love in an Elevator",
+   "is_bot": false,
+   "length_old": 5095,
+   "length_new": 5311
   },
   {
-   "event_id": "7493d33f-1501-450e-9686-075a16d0977a",
-   "event_ts": "2026-12-18T14:09:40.218000Z",
+   "event_id": "f0012fe2-b5a1-42d1-9dae-d6f42931b8ae",
+   "event_ts": "2026-12-18T19:06:41.312000Z",
+   "wiki": "hewiki",
+   "change_type": "log",
+   "namespace": -1,
+   "title": "\u05de\u05d9\u05d5\u05d7\u05d3:\u05db\u05e0\u05d9\u05e1\u05d4 \u05dc\u05d7\u05e9\u05d1\u05d5\u05df",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "68f4006b-1515-41bb-841f-af27445a59d2",
+   "event_ts": "2026-12-18T19:06:38.644000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Diane 2026-12-17 1230Z.jpg",
-   "is_bot": false,
-   "length_old": 1132,
-   "length_new": 1206
+   "title": "File:Servet van linnendamast met sterren, BK-1979-71-A.jpg",
+   "is_bot": true,
+   "length_old": 2688,
+   "length_new": 4715
   },
   {
-   "event_id": "0518bca2-6398-44c2-96de-78124f7953cc",
-   "event_ts": "2026-12-18T14:08:35.639000Z",
+   "event_id": "1de77c12-a1de-4b19-b3cf-976885df7cfc",
+   "event_ts": "2026-12-18T19:06:19.487000Z",
+   "wiki": "dewiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "Benutzer:CamelBot/maintenance list/categories of the dead",
+   "is_bot": true,
+   "length_old": 28512,
+   "length_new": 28573
+  },
+  {
+   "event_id": "e090e95f-5c21-4553-818f-921bc064c1bb",
+   "event_ts": "2026-12-18T19:06:31.529000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:E3373 TCM 7 05-02-2023.jpg",
+   "is_bot": false,
+   "length_old": 10939,
+   "length_new": 10952
+  },
+  {
+   "event_id": "93820fef-7ea7-4ca0-bd27-acf010c96223",
+   "event_ts": "2026-12-18T19:05:08.440000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Files from Gallica",
+   "title": "Category:Taken with Nikon Z 9",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "da16eec5-f9e2-4d5e-a435-7ebf6532dd2b",
-   "event_ts": "2026-12-18T14:08:55.928000Z",
-   "wiki": "itwiki",
+   "event_id": "43e9d81c-33e8-4e1c-ba93-3d8d357cd642",
+   "event_ts": "2026-12-18T19:05:45.294000Z",
+   "wiki": "kkwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0421\u0430\u043d\u0430\u0442:\u04ae\u0437\u0434\u0456\u043a \u0444\u0438\u043b\u044c\u043c \u04af\u0448\u0456\u043d \u041e\u0441\u043a\u0430\u0440 \u0441\u044b\u0439\u043b\u044b\u0493\u044b",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "21137e3c-480f-4cda-a4f6-5cbc8b28dfa2",
+   "event_ts": "2026-12-18T19:06:15.339000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "L'anno che verr\u00e0 (programma televisivo)",
+   "title": "Q6934807",
    "is_bot": false,
-   "length_old": 30642,
-   "length_new": 30810
+   "length_old": 48801,
+   "length_new": 48353
   },
   {
-   "event_id": "ff3c222e-4fd0-46f0-a9ed-53281488fdfe",
-   "event_ts": "2026-12-18T14:08:43.093000Z",
-   "wiki": "mgwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Sokajy:Italian terms with IPA pronunciation",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "65ffe94c-21a5-4e7f-ac00-16852012ffb0",
-   "event_ts": "2026-12-18T14:08:04.745000Z",
+   "event_id": "fd1f4540-54b8-4b81-bfda-132e36d8643d",
+   "event_ts": "2026-12-18T19:05:30.465000Z",
    "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Railway stations in Mumbai",
-   "is_bot": false,
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Platon, Hermeias, Tim\u00e9e de Locres, Proclus-Pachym\u00e8re - btv1b10507219n (230 of 624).jpg",
+   "is_bot": true,
+   "length_old": 9416,
+   "length_new": 9412
+  },
+  {
+   "event_id": "30153448-39ed-405e-bc98-477f15540c4f",
+   "event_ts": "2026-12-18T19:05:26.987000Z",
+   "wiki": "fawiki",
+   "change_type": "log",
+   "namespace": 2,
+   "title": "\u06a9\u0627\u0631\u0628\u0631:194.124.36.162",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "02c7c897-eee2-49e0-b3d2-9ce79bc9804d",
-   "event_ts": "2026-12-18T14:08:42.815000Z",
-   "wiki": "ptwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categoria:!Artigos com liga\u00e7\u00f5es inativas",
+   "event_id": "e92ba8fb-3315-40ff-ae4d-3264e86a4846",
+   "event_ts": "2026-12-18T19:06:28.936000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Platon (A) - btv1b8419248n (514 of 706).jpg",
    "is_bot": true,
-   "length_old": null,
-   "length_new": null
+   "length_old": 9079,
+   "length_new": 9075
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3435,
+   "observed": 3820,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3435,
-    "silver": 3435,
+    "bronze": 3820,
+    "silver": 3820,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2003,
-    "gold_edits": 2003
+    "silver_edits": 2179,
+    "gold_edits": 2179
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2003,
-  "bot_share": 0.4673,
+  "edits": 2179,
+  "bot_share": 0.3644,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 843
+    "edits": 836
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 371
+    "edits": 623
    },
    {
     "wiki": "enwiki",
-    "edits": 194
+    "edits": 202
    },
    {
-    "wiki": "dewiki",
-    "edits": 63
+    "wiki": "trwiktionary",
+    "edits": 61
    },
    {
     "wiki": "frwiki",
-    "edits": 42
+    "edits": 44
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q3369219",
-    "edits": 16
-   },
-   {
-    "wiki": "fawiki",
-    "title": "\u0648\u06cc\u06a9\u06cc\u200c\u067e\u062f\u06cc\u0627:\u0627\u0634\u062a\u0628\u0627\u0647\u200c\u06cc\u0627\u0628/\u0645\u0648\u0627\u0631\u062f \u062f\u0631\u0633\u062a/\u0633\u0627\u0644\u0648\u0647 \u0631\u062c\u06cc\u0646\u0627",
-    "edits": 5
+    "title": "Q122491",
+    "edits": 90
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142791747",
-    "edits": 5
+    "title": "Q142811749",
+    "edits": 9
    },
    {
-    "wiki": "bswiki",
-    "title": "FK Banga",
-    "edits": 4
+    "wiki": "wikidatawiki",
+    "title": "Q111182028",
+    "edits": 8
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Gaschurn Gundalatschaberg 2.JPG",
-    "edits": 4
+    "wiki": "wikidatawiki",
+    "title": "Q108052107",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142672288",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 47250,
-  "silver.recentchange": 47250,
+  "bronze.recentchange": 51070,
+  "silver.recentchange": 51070,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 843,
-  "gold.bot_share_hour": 11,
-  "gold.top_pages_hour": 110,
+  "gold.edits_per_wiki_hour": 932,
+  "gold.bot_share_hour": 12,
+  "gold.top_pages_hour": 120,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50311767189"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50367325163"
  },
  "schema_version": 1
 }
