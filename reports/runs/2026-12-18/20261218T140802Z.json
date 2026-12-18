@@ -1,0 +1,410 @@
+{
+ "run_id": "20261218T140802Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-18T14:08:02Z",
+ "status": "passed",
+ "finished_at": "2026-12-18T14:10:39Z",
+ "duration_s": 157.26,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.1,
+  "events": 3435,
+  "bytes": 4361604,
+  "window_start": "2026-12-18T14:08:03Z",
+  "window_end": "2026-12-18T14:10:02Z"
+ },
+ "partitions": [
+  "2026-12-18T14"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-18T14:08:02Z",
+   "duration_s": 120.12,
+   "rows_in": null,
+   "rows_out": 3435,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-18T14:10:02Z",
+   "duration_s": 12.71,
+   "rows_in": 3435,
+   "rows_out": 3435,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-18T14"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-18T14:10:15Z",
+   "duration_s": 0.23,
+   "rows_in": 3435,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-18T14:10:15Z",
+   "duration_s": 8.07,
+   "rows_in": 3435,
+   "rows_out": 3435,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-18T14:10:23Z",
+   "duration_s": 10.49,
+   "rows_in": 3435,
+   "rows_out": 105,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 94,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-18T14:10:34Z",
+   "duration_s": 3.22,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-18T14:10:37Z",
+   "duration_s": 2.41,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3435,
+  "bronze": 3435,
+  "silver": 3435,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "c0a4a25f-1836-402c-baa6-e0b3e260cb56",
+   "event_ts": "2026-12-18T14:09:32.031000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Taken on missing SDC inception",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a8c29dc5-d569-4602-a1bf-8685b559ad02",
+   "event_ts": "2026-12-18T14:09:42.910000Z",
+   "wiki": "arwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0633\u0631 \u0627\u0644\u0623\u062c\u0646\u062d\u0629 (\u0641\u0644\u0645)",
+   "is_bot": true,
+   "length_old": 5011,
+   "length_new": 5088
+  },
+  {
+   "event_id": "e655b215-b928-4653-8d68-443e9217c815",
+   "event_ts": "2026-12-18T14:09:31.179000Z",
+   "wiki": "itwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Paris Football Club",
+   "is_bot": false,
+   "length_old": 85463,
+   "length_new": 85496
+  },
+  {
+   "event_id": "2e2b807d-9947-423d-b846-4798c9cc9557",
+   "event_ts": "2026-12-18T14:08:46.248000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Categories calling Template:auto cat",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "6a631aea-8fed-4b5f-84b0-f79e6568e056",
+   "event_ts": "2026-12-18T14:09:37.290000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q3369219",
+   "is_bot": false,
+   "length_old": 54992,
+   "length_new": 54992
+  },
+  {
+   "event_id": "34bea69a-366c-492c-910d-579a8da3a7e3",
+   "event_ts": "2026-12-18T14:08:03.381000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 3,
+   "title": "User talk:Ankondasgourab",
+   "is_bot": true,
+   "length_old": 1551,
+   "length_new": 2327
+  },
+  {
+   "event_id": "7493d33f-1501-450e-9686-075a16d0977a",
+   "event_ts": "2026-12-18T14:09:40.218000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Diane 2026-12-17 1230Z.jpg",
+   "is_bot": false,
+   "length_old": 1132,
+   "length_new": 1206
+  },
+  {
+   "event_id": "0518bca2-6398-44c2-96de-78124f7953cc",
+   "event_ts": "2026-12-18T14:08:35.639000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "da16eec5-f9e2-4d5e-a435-7ebf6532dd2b",
+   "event_ts": "2026-12-18T14:08:55.928000Z",
+   "wiki": "itwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "L'anno che verr\u00e0 (programma televisivo)",
+   "is_bot": false,
+   "length_old": 30642,
+   "length_new": 30810
+  },
+  {
+   "event_id": "ff3c222e-4fd0-46f0-a9ed-53281488fdfe",
+   "event_ts": "2026-12-18T14:08:43.093000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Italian terms with IPA pronunciation",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "65ffe94c-21a5-4e7f-ac00-16852012ffb0",
+   "event_ts": "2026-12-18T14:08:04.745000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Railway stations in Mumbai",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "02c7c897-eee2-49e0-b3d2-9ce79bc9804d",
+   "event_ts": "2026-12-18T14:08:42.815000Z",
+   "wiki": "ptwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Categoria:!Artigos com liga\u00e7\u00f5es inativas",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3435,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3435,
+    "silver": 3435,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2003,
+    "gold_edits": 2003
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2003,
+  "bot_share": 0.4673,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 843
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 371
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 194
+   },
+   {
+    "wiki": "dewiki",
+    "edits": 63
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 42
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q3369219",
+    "edits": 16
+   },
+   {
+    "wiki": "fawiki",
+    "title": "\u0648\u06cc\u06a9\u06cc\u200c\u067e\u062f\u06cc\u0627:\u0627\u0634\u062a\u0628\u0627\u0647\u200c\u06cc\u0627\u0628/\u0645\u0648\u0627\u0631\u062f \u062f\u0631\u0633\u062a/\u0633\u0627\u0644\u0648\u0647 \u0631\u062c\u06cc\u0646\u0627",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142791747",
+    "edits": 5
+   },
+   {
+    "wiki": "bswiki",
+    "title": "FK Banga",
+    "edits": 4
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Gaschurn Gundalatschaberg 2.JPG",
+    "edits": 4
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 47250,
+  "silver.recentchange": 47250,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 843,
+  "gold.bot_share_hour": 11,
+  "gold.top_pages_hour": 110,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50311767189"
+ },
+ "schema_version": 1
+}
