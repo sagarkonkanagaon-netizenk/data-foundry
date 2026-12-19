@@ -1,52 +1,52 @@
 {
- "run_id": "20261219T142623Z",
+ "run_id": "20261219T191201Z",
  "trigger": "schedule",
- "started_at": "2026-12-19T14:26:23Z",
+ "started_at": "2026-12-19T19:12:01Z",
  "status": "passed",
- "finished_at": "2026-12-19T14:29:50Z",
- "duration_s": 206.99,
+ "finished_at": "2026-12-19T19:14:31Z",
+ "duration_s": 150.16,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 3035,
-  "bytes": 3930427,
-  "window_start": "2026-12-19T14:26:24Z",
-  "window_end": "2026-12-19T14:28:23Z"
+  "events": 3393,
+  "bytes": 4446925,
+  "window_start": "2026-12-19T19:12:01Z",
+  "window_end": "2026-12-19T19:14:01Z"
  },
  "partitions": [
-  "2026-12-19T14"
+  "2026-12-19T19"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-19T14:26:23Z",
-   "duration_s": 120.03,
+   "started_at": "2026-12-19T19:12:01Z",
+   "duration_s": 120.0,
    "rows_in": null,
-   "rows_out": 3035,
+   "rows_out": 3393,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-19T14:28:23Z",
-   "duration_s": 8.73,
-   "rows_in": 3035,
-   "rows_out": 3035,
+   "started_at": "2026-12-19T19:14:01Z",
+   "duration_s": 9.44,
+   "rows_in": 3393,
+   "rows_out": 3393,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-19T14"
+     "2026-12-19T19"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-19T14:28:32Z",
+   "started_at": "2026-12-19T19:14:10Z",
    "duration_s": 0.11,
-   "rows_in": 3035,
+   "rows_in": 3393,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-19T14:28:32Z",
-   "duration_s": 5.81,
-   "rows_in": 3035,
-   "rows_out": 3035,
+   "started_at": "2026-12-19T19:14:10Z",
+   "duration_s": 6.6,
+   "rows_in": 3393,
+   "rows_out": 3393,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-19T14:28:38Z",
-   "duration_s": 7.6,
-   "rows_in": 3035,
-   "rows_out": 112,
+   "started_at": "2026-12-19T19:14:17Z",
+   "duration_s": 8.25,
+   "rows_in": 3393,
+   "rows_out": 102,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 101,
+     "gold.edits_per_wiki_hour": 91,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-19T14:28:46Z",
-   "duration_s": 2.58,
+   "started_at": "2026-12-19T19:14:25Z",
+   "duration_s": 3.81,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-19T14:28:48Z",
-   "duration_s": 62.12,
+   "started_at": "2026-12-19T19:14:29Z",
+   "duration_s": 1.96,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8982,
+    "rows_deleted": 0,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3035,
-  "bronze": 3035,
-  "silver": 3035,
+  "landed": 3393,
+  "bronze": 3393,
+  "silver": 3393,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,107 +120,96 @@
  },
  "samples": [
   {
-   "event_id": "35b83940-0ce6-43cd-b705-64f3cbcc3a31",
-   "event_ts": "2026-12-19T14:27:13.955000Z",
-   "wiki": "mgwiktionary",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "astrophysica",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 369
-  },
-  {
-   "event_id": "13244203-0a4e-4728-abf2-3ab02daf5b44",
-   "event_ts": "2026-12-19T14:26:36.866000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:20250605 \u00d6sterreich Villach Slovenske \u017eeleznice RIC Reisezugwagen ABeelmt 51793990003-2.jpg",
-   "is_bot": true,
-   "length_old": 7111,
-   "length_new": 9138
-  },
-  {
-   "event_id": "910e21c6-6878-41c0-9633-c7f38a8ebb53",
-   "event_ts": "2026-12-19T14:26:39.792000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:\u5353\u6eaa\u570b\u6c11\u5c0f\u5b78 (10).jpg",
-   "is_bot": true,
-   "length_old": 6342,
-   "length_new": 8365
-  },
-  {
-   "event_id": "15429cfd-3faa-4428-a0f0-f87832bb23cb",
-   "event_ts": "2026-12-19T14:28:05.822000Z",
-   "wiki": "commonswiki",
+   "event_id": "8252690c-70fa-4b06-b8e5-c063356a96b2",
+   "event_ts": "2026-12-19T19:13:08.261000Z",
+   "wiki": "frwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:PD-US missing SDC copyright status",
+   "title": "Cat\u00e9gorie:Projet:Arts du spectacle/Cat\u00e9gories li\u00e9es",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "bbc653a7-79b0-48c6-8ba0-f03473f85ca8",
-   "event_ts": "2026-12-19T14:26:44.438000Z",
-   "wiki": "ukwiki",
+   "event_id": "0bb17de8-3bbd-4138-9642-e1a6d26e1fa3",
+   "event_ts": "2026-12-19T19:13:44.635000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "\u0421\u0443\u043f\u0435\u0440\u043a\u0443\u0431\u043e\u043a \u0421\u0430\u0443\u0434\u0456\u0432\u0441\u044c\u043a\u043e\u0457 \u0410\u0440\u0430\u0432\u0456\u0457 \u0437 \u0444\u0443\u0442\u0431\u043e\u043b\u0443 2026",
+   "title": "Q6988963",
    "is_bot": false,
-   "length_old": 4710,
-   "length_new": 4708
+   "length_old": 18049,
+   "length_new": 21272
   },
   {
-   "event_id": "01a8356e-f3df-47bb-a1cd-fd7ce2431829",
-   "event_ts": "2026-12-19T14:28:00.575000Z",
-   "wiki": "enwiki",
+   "event_id": "14fd75c1-8ff7-4e43-988c-79eb06a28dcb",
+   "event_ts": "2026-12-19T19:13:56.635000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
-   "namespace": 4,
-   "title": "Wikipedia:AI noticeboard/\ud0dc\ud604 \uc815",
+   "namespace": 0,
+   "title": "Q11979458",
    "is_bot": false,
-   "length_old": 49927,
-   "length_new": 49927
+   "length_old": 19288,
+   "length_new": 19287
   },
   {
-   "event_id": "34212dd9-5240-4456-b2ad-db8197cfabec",
-   "event_ts": "2026-12-19T14:28:02.185000Z",
-   "wiki": "thwiki",
+   "event_id": "b19a6953-6625-406f-996e-6912036ea29c",
+   "event_ts": "2026-12-19T19:12:39.937000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q102048753",
+   "is_bot": false,
+   "length_old": 6289,
+   "length_new": 6721
+  },
+  {
+   "event_id": "0db479ea-f3d8-4de4-b10a-4413fb7ce8d7",
+   "event_ts": "2026-12-19T19:13:58.184000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u0e2b\u0e21\u0e27\u0e14\u0e2b\u0e21\u0e39\u0e48:\u0e1a\u0e17\u0e04\u0e27\u0e32\u0e21\u0e17\u0e35\u0e48\u0e21\u0e35\u0e04\u0e33\u0e2d\u0e18\u0e34\u0e1a\u0e32\u0e22\u0e22\u0e48\u0e2d",
+   "title": "Category:Creative Commons Attribution-Share Alike missing SDC copyright status",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "4eaa15e0-0fdb-4e0a-abcb-e1f7de461b21",
-   "event_ts": "2026-12-19T14:27:56.104000Z",
+   "event_id": "5ac4e208-23fb-4c40-b6ca-f537d2a80467",
+   "event_ts": "2026-12-19T19:13:28.462000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Sesi\u00f3n de la Comisi\u00f3n de Gobiernos Aut\u00f3nomos, Descentralizaci\u00f3n, Competencias y Organizaci\u00f3n Territorial para tratar veto a -LeyGal\u00e1pagos (18280205788).jpg",
-   "is_bot": true,
-   "length_old": 9529,
-   "length_new": 11552
+   "title": "File:ApplebyFairTime.jpg",
+   "is_bot": false,
+   "length_old": 5684,
+   "length_new": 5685
   },
   {
-   "event_id": "6dce1dc9-626f-401b-a668-6ceaceb00cb3",
-   "event_ts": "2026-12-19T14:26:35.798000Z",
-   "wiki": "commonswiki",
+   "event_id": "272eea62-cb63-4b58-beaf-6b8dc404af95",
+   "event_ts": "2026-12-19T19:13:55.874000Z",
+   "wiki": "trwiktionary",
    "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Recueil de documents administratifs pour servir \u00e0 l'histoire du premier Empire. XIV Maison de l'Empereur. Caisse des bienfaits, II. - btv1b10023387w (149 of 586).jpg",
-   "is_bot": true,
-   "length_old": 1651,
-   "length_new": 1647
+   "namespace": 0,
+   "title": "Kirk",
+   "is_bot": false,
+   "length_old": 298,
+   "length_new": 318
   },
   {
-   "event_id": "c2856a31-60cc-4e02-9242-6c20f19af0c3",
-   "event_ts": "2026-12-19T14:26:26.226000Z",
+   "event_id": "d387dff6-762a-490b-89c6-d11451c3ca03",
+   "event_ts": "2026-12-19T19:13:30.341000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Taken on missing SDC inception",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b85157d0-e2d3-4463-855f-345f3bcd9b3f",
+   "event_ts": "2026-12-19T19:12:03.097000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
@@ -230,26 +219,37 @@
    "length_new": null
   },
   {
-   "event_id": "d1648489-d861-4e12-b03a-433b29e2b932",
-   "event_ts": "2026-12-19T14:26:37.877000Z",
-   "wiki": "cebwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Siy\u0101h Now (bukid sa Nasod nga Afghano, Wil\u0101yat-e Baghl\u0101n)",
-   "is_bot": true,
-   "length_old": 6008,
-   "length_new": 6024
+   "event_id": "21f3e87c-d4d1-46d2-9f2c-5438215d7352",
+   "event_ts": "2026-12-19T19:12:04.892000Z",
+   "wiki": "ruwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u0412\u0438\u043a\u0438\u043f\u0435\u0434\u0438\u044f:\u0421\u0442\u0440\u0430\u043d\u0438\u0446\u044b \u0441 \u0435\u0436\u0435\u0434\u043d\u0435\u0432\u043d\u043e \u043e\u0447\u0438\u0449\u0430\u0435\u043c\u044b\u043c \u043a\u044d\u0448\u0435\u043c",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "4300c80b-8778-4202-a47e-0ac3e6510054",
-   "event_ts": "2026-12-19T14:27:59.525000Z",
-   "wiki": "commonswiki",
+   "event_id": "6ccf422d-d887-48a7-b523-6e41aa759ed8",
+   "event_ts": "2026-12-19T19:13:46.278000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
+   "namespace": 0,
+   "title": "Q60048425",
+   "is_bot": false,
+   "length_old": 8381,
+   "length_new": 8735
+  },
+  {
+   "event_id": "2c9ce7b0-4fe0-4b92-8066-6edc1be3ffbc",
+   "event_ts": "2026-12-19T19:13:42.036000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
    "namespace": 6,
-   "title": "File:Post medieval, Complete trade weight (FindID 854122).jpg",
+   "title": "File:ISS073-E-829664 - View of Indonesia.jpg",
    "is_bot": true,
-   "length_old": 3801,
-   "length_new": 5824
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3035,
+   "observed": 3393,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3035,
-    "silver": 3035,
+    "bronze": 3393,
+    "silver": 3393,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1735,
-    "gold_edits": 1735
+    "silver_edits": 2010,
+    "gold_edits": 2010
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1735,
-  "bot_share": 0.4617,
+  "edits": 2010,
+  "bot_share": 0.4328,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 768
+    "edits": 741
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 185
+    "edits": 430
    },
    {
     "wiki": "enwiki",
-    "edits": 169
+    "edits": 215
    },
    {
     "wiki": "frwiki",
-    "edits": 56
+    "edits": 142
    },
    {
-    "wiki": "dewiki",
-    "edits": 35
+    "wiki": "trwiktionary",
+    "edits": 44
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q5132736",
-    "edits": 9
+    "title": "Q142834933",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q12608151",
-    "edits": 7
+    "title": "Q142834922",
+    "edits": 8
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q126183123",
-    "edits": 7
+    "title": "Q56248608",
+    "edits": 6
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Fostering a more collaborative approach to tool development Dia3.jpg",
+    "wiki": "enwiki",
+    "title": "2023\u201324 Anadolu Efes S.K. season",
     "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142832823",
+    "title": "Q142834802",
     "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 56446,
-  "silver.recentchange": 56446,
+  "bronze.recentchange": 59839,
+  "silver.recentchange": 59839,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1116,
-  "gold.bot_share_hour": 14,
-  "gold.top_pages_hour": 140,
+  "gold.edits_per_wiki_hour": 1207,
+  "gold.bot_share_hour": 15,
+  "gold.top_pages_hour": 150,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50498721292"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50528093335"
  },
  "schema_version": 1
 }
