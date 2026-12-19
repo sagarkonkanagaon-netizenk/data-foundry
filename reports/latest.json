@@ -1,52 +1,52 @@
 {
- "run_id": "20261218T225549Z",
+ "run_id": "20261219T022327Z",
  "trigger": "schedule",
- "started_at": "2026-12-18T22:55:49Z",
+ "started_at": "2026-12-19T02:23:27Z",
  "status": "passed",
- "finished_at": "2026-12-18T23:00:05Z",
- "duration_s": 256.28,
+ "finished_at": "2026-12-19T02:26:07Z",
+ "duration_s": 160.22,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.2,
-  "events": 4061,
-  "bytes": 5095799,
-  "window_start": "2026-12-18T22:55:50Z",
-  "window_end": "2026-12-18T22:57:49Z"
+  "sample_seconds": 120.4,
+  "events": 3216,
+  "bytes": 4035065,
+  "window_start": "2026-12-19T02:23:27Z",
+  "window_end": "2026-12-19T02:25:27Z"
  },
  "partitions": [
-  "2026-12-18T22"
+  "2026-12-19T02"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-18T22:55:49Z",
-   "duration_s": 120.19,
+   "started_at": "2026-12-19T02:23:27Z",
+   "duration_s": 120.44,
    "rows_in": null,
-   "rows_out": 4061,
+   "rows_out": 3216,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-18T22:57:49Z",
-   "duration_s": 12.47,
-   "rows_in": 4061,
-   "rows_out": 4061,
+   "started_at": "2026-12-19T02:25:27Z",
+   "duration_s": 12.8,
+   "rows_in": 3216,
+   "rows_out": 3216,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-18T22"
+     "2026-12-19T02"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-18T22:58:02Z",
-   "duration_s": 0.17,
-   "rows_in": 4061,
+   "started_at": "2026-12-19T02:25:40Z",
+   "duration_s": 0.2,
+   "rows_in": 3216,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-18T22:58:02Z",
-   "duration_s": 8.19,
-   "rows_in": 4061,
-   "rows_out": 4061,
+   "started_at": "2026-12-19T02:25:40Z",
+   "duration_s": 9.22,
+   "rows_in": 3216,
+   "rows_out": 3216,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-18T22:58:10Z",
-   "duration_s": 9.84,
-   "rows_in": 4061,
-   "rows_out": 89,
+   "started_at": "2026-12-19T02:25:50Z",
+   "duration_s": 11.34,
+   "rows_in": 3216,
+   "rows_out": 73,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 78,
+     "gold.edits_per_wiki_hour": 62,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-18T22:58:20Z",
-   "duration_s": 3.29,
+   "started_at": "2026-12-19T02:26:01Z",
+   "duration_s": 3.55,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-18T22:58:23Z",
-   "duration_s": 102.13,
+   "started_at": "2026-12-19T02:26:04Z",
+   "duration_s": 2.67,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8032,
+    "rows_deleted": 0,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4061,
-  "bronze": 4061,
-  "silver": 4061,
+  "landed": 3216,
+  "bronze": 3216,
+  "silver": 3216,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,133 +120,133 @@
  },
  "samples": [
   {
-   "event_id": "8fe9e122-40bf-48cd-b624-8cad02e6b0ed",
-   "event_ts": "2026-12-18T22:56:19.693000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q109959219",
-   "is_bot": false,
-   "length_old": 77916,
-   "length_new": 78012
-  },
-  {
-   "event_id": "6e90fb8a-558a-4f84-bb2d-354a7972b418",
-   "event_ts": "2026-12-18T22:57:29.215000Z",
-   "wiki": "frwikisource",
-   "change_type": "new",
-   "namespace": 104,
-   "title": "Page:Laveleye - Sigurd et les Eddas, 1900.djvu/32",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": 14
-  },
-  {
-   "event_id": "d4cd66a0-0de7-497c-8647-7ca53bf4473d",
-   "event_ts": "2026-12-18T22:55:54Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Kaolack1.JPG",
-   "is_bot": true,
-   "length_old": 6187,
-   "length_new": 8206
-  },
-  {
-   "event_id": "5092f91c-aeca-40bc-a1c9-4a7ace54c484",
-   "event_ts": "2026-12-18T22:57:27.537000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Pri\u00e8res juives (rite romain) (h\u00e9breu). \u05e1\u05d3\u05d5\u05e8 \u05de\u05e0\u05d4\u05d2 \u05e8\u05d5\u05de\u05e0\u05d9\u05d0 \u05dc\u05db\u05dc \u05d4\u05e9\u05e0\u05d4 - btv1b105406675 (064 of 389).jpg",
-   "is_bot": true,
-   "length_old": 2379,
-   "length_new": 2375
-  },
-  {
-   "event_id": "02c9e813-9abb-4b3c-bc94-bc3dc7355911",
-   "event_ts": "2026-12-18T22:57:04.803000Z",
-   "wiki": "eswiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Hunkpapa",
-   "is_bot": true,
-   "length_old": 3526,
-   "length_new": 3740
-  },
-  {
-   "event_id": "704391d6-e845-4c91-b34b-3a2eb0c89072",
-   "event_ts": "2026-12-18T22:56:53.853000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Pri\u00e8res juives (rite romain) (h\u00e9breu). \u05e1\u05d3\u05d5\u05e8 \u05de\u05e0\u05d4\u05d2 \u05e8\u05d5\u05de\u05e0\u05d9\u05d0 \u05dc\u05db\u05dc \u05d4\u05e9\u05e0\u05d4 - btv1b105406675 (016 of 389).jpg",
-   "is_bot": true,
-   "length_old": 2379,
-   "length_new": 2375
-  },
-  {
-   "event_id": "f08b252b-4e04-485e-8675-1eae2782b403",
-   "event_ts": "2026-12-18T22:56:57.202000Z",
-   "wiki": "enwiktionary",
+   "event_id": "c3f68f5b-d716-457e-af28-c537e231d63a",
+   "event_ts": "2026-12-19T02:23:43.445000Z",
+   "wiki": "zhwikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Maltese terms with quotations",
+   "title": "Category:1127\u5e74 (\u63d0\u53ca)",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "fd4f76aa-d31a-4dba-a4ac-ef9041403470",
+   "event_ts": "2026-12-19T02:23:33.365000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:TW \u53f0\u7063 Taiwan \u53f0\u5317 Taipei \u9952\u6cb3\u8857\u591c\u5e02\u5834 Raohe Street Night Market big plastic white bags March 2024 R12S.jpg",
+   "is_bot": true,
+   "length_old": 6479,
+   "length_new": 8506
+  },
+  {
+   "event_id": "fa14a24a-d3f4-426b-9271-d13367167f3d",
+   "event_ts": "2026-12-19T02:24:05.491000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 3,
+   "title": "User talk:Dr.efe.tunc",
+   "is_bot": true,
+   "length_old": 1985,
+   "length_new": 2773
+  },
+  {
+   "event_id": "389137a1-a137-4c4c-8a65-57d90aa69864",
+   "event_ts": "2026-12-19T02:23:30.849000Z",
+   "wiki": "zhwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u610f\u5927\u5229\u8a9e\u975e\u8a5e\u5143\u5f62\u5f0f",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "3f1d39f0-c52f-46b6-a5dc-6857f19121dd",
-   "event_ts": "2026-12-18T22:55:59Z",
+   "event_id": "2c93cd2a-1a49-4ec4-9ed1-60b574235b50",
+   "event_ts": "2026-12-19T02:24:53.102000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Zoo Wroc\u0142aw, hipopotam nilowy (1).jpg",
+   "is_bot": true,
+   "length_old": 8077,
+   "length_new": 10104
+  },
+  {
+   "event_id": "c0f73488-d2d7-4bf4-9699-9d5727c53772",
+   "event_ts": "2026-12-19T02:25:24.627000Z",
+   "wiki": "zhwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u6709\u8a5e\u689d\u7684\u9801\u9762",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "96d60d9c-2f54-4bc8-a7c8-925e5e6d0fb9",
+   "event_ts": "2026-12-19T02:23:47.946000Z",
+   "wiki": "eswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Categor\u00eda:Plantas descritas por S.Watson",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "af73f40c-c9af-4e4a-9b90-25baf0ec76c2",
+   "event_ts": "2026-12-19T02:23:39.984000Z",
+   "wiki": "kawiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u10d9\u10d0\u10e2\u10d4\u10d2\u10dd\u10e0\u10d8\u10d0:XXI \u10e1\u10d0\u10e3\u10d9\u10e3\u10dc\u10d8\u10e1 \u10db\u10dd\u10db\u10e6\u10d4\u10e0\u10da\u10d4\u10d1\u10d8",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "97ff5d79-b380-4601-80d3-1c3c95dded3e",
+   "event_ts": "2026-12-19T02:23:35.449000Z",
    "wiki": "commonswiki",
    "change_type": "log",
-   "namespace": 2,
-   "title": "User:Soinka",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "2f8afa30-11d3-4620-8e25-9b1d8376af9d",
-   "event_ts": "2026-12-18T22:56:26.822000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q109959225",
-   "is_bot": false,
-   "length_old": 76331,
-   "length_new": 76427
-  },
-  {
-   "event_id": "553f717e-c36f-40a2-b505-18a23b9721df",
-   "event_ts": "2026-12-18T22:56:51.132000Z",
-   "wiki": "huwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "9848 Yugra",
+   "namespace": 6,
+   "title": "File:ISS073-E-984127 - View of the United States.jpg",
    "is_bot": true,
-   "length_old": 1933,
-   "length_new": 1987
-  },
-  {
-   "event_id": "a3ef8c2e-097f-4880-9d0c-55a01dc63251",
-   "event_ts": "2026-12-18T22:56:36.439000Z",
-   "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Redirect-Class plant pages",
-   "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "ff762c64-d89f-42f0-8136-1ab17ab912a3",
-   "event_ts": "2026-12-18T22:57:12.583000Z",
-   "wiki": "mkwiki",
+   "event_id": "03c244dc-5d3d-44a7-b736-b349983b8f6c",
+   "event_ts": "2026-12-19T02:24:43.926000Z",
+   "wiki": "enwiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Chris Matau",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 3010
+  },
+  {
+   "event_id": "57d652da-ebaa-47e7-9461-3b63df722fbb",
+   "event_ts": "2026-12-19T02:25:19.978000Z",
+   "wiki": "zhwiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0458\u0430:\u0425\u0440\u0432\u0430\u0442\u0441\u043a\u0438 \u0434\u0435\u043b\u0430 \u043e\u0434 1961 \u0433\u043e\u0434\u0438\u043d\u0430",
+   "title": "Category:\u6709\u8a5e\u689d\u7684\u9801\u9762",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "dda9bedb-f24c-44db-a027-f997c8e0b495",
+   "event_ts": "2026-12-19T02:25:23.478000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:Mount Hiei and Honmaru district of Nijo Castle seen from the keep base 20260922.jpg",
    "is_bot": false,
    "length_old": null,
    "length_new": null
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4061,
+   "observed": 3216,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4061,
-    "silver": 4061,
+    "bronze": 3216,
+    "silver": 3216,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2304,
-    "gold_edits": 2304
+    "silver_edits": 1587,
+    "gold_edits": 1587
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2304,
-  "bot_share": 0.4154,
+  "edits": 1587,
+  "bot_share": 0.5658,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 1054
-   },
-   {
-    "wiki": "wikidatawiki",
-    "edits": 439
+    "edits": 691
    },
    {
     "wiki": "enwiki",
-    "edits": 234
+    "edits": 199
    },
    {
-    "wiki": "enwiktionary",
-    "edits": 100
+    "wiki": "wikidatawiki",
+    "edits": 161
    },
    {
-    "wiki": "frwiki",
-    "edits": 64
+    "wiki": "eswiki",
+    "edits": 90
+   },
+   {
+    "wiki": "zhwiktionary",
+    "edits": 88
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q141527821",
-    "edits": 18
+    "title": "Q20994298",
+    "edits": 30
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q12292603",
-    "edits": 7
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q11787754",
+    "title": "Q19182231",
     "edits": 6
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q142824324",
-    "edits": 6
+    "wiki": "urwiki",
+    "title": "\u0642\u0627\u0631\u06c1 \u0642\u0635\u0631 \u0633\u0644\u06cc\u0645",
+    "edits": 5
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q142824538",
-    "edits": 6
+    "wiki": "enwiki",
+    "title": "User:NewestPiano",
+    "edits": 4
+   },
+   {
+    "wiki": "ptwiki",
+    "title": "Usu\u00e1rio(a):Vini New Wave/Testes/1",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 51156,
-  "silver.recentchange": 51156,
+  "bronze.recentchange": 54372,
+  "silver.recentchange": 54372,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 939,
-  "gold.bot_share_hour": 12,
-  "gold.top_pages_hour": 120,
+  "gold.edits_per_wiki_hour": 1001,
+  "gold.bot_share_hour": 13,
+  "gold.top_pages_hour": 130,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50405744968"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50431238042"
  },
  "schema_version": 1
 }
