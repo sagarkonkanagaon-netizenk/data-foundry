@@ -1,0 +1,410 @@
+{
+ "run_id": "20261219T222349Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-19T22:23:49Z",
+ "status": "passed",
+ "finished_at": "2026-12-19T22:27:44Z",
+ "duration_s": 234.84,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 4289,
+  "bytes": 5276204,
+  "window_start": "2026-12-19T22:23:49Z",
+  "window_end": "2026-12-19T22:25:48Z"
+ },
+ "partitions": [
+  "2026-12-19T22"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-19T22:23:49Z",
+   "duration_s": 120.04,
+   "rows_in": null,
+   "rows_out": 4289,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-19T22:25:49Z",
+   "duration_s": 10.21,
+   "rows_in": 4289,
+   "rows_out": 4289,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-19T22"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-19T22:25:59Z",
+   "duration_s": 0.16,
+   "rows_in": 4289,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-19T22:26:00Z",
+   "duration_s": 6.91,
+   "rows_in": 4289,
+   "rows_out": 4289,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-19T22:26:06Z",
+   "duration_s": 8.53,
+   "rows_in": 4289,
+   "rows_out": 91,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 80,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-19T22:26:15Z",
+   "duration_s": 2.73,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-19T22:26:18Z",
+   "duration_s": 86.25,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 11057,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4289,
+  "bronze": 4289,
+  "silver": 4289,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "d55b356c-f038-428a-bde6-484f3bfef41d",
+   "event_ts": "2026-12-19T22:24:08.685000Z",
+   "wiki": "kaawiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategoriya:Asteroidlar",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "481a019b-c187-4409-b95f-d70440c44593",
+   "event_ts": "2026-12-19T22:23:53.956000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Candidates for speedy deletion as abandoned drafts or AfC submissions",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "61109474-205c-416f-8d47-75cc28d4ac03",
+   "event_ts": "2026-12-19T22:24:11.376000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 828,
+   "title": "Module:Donn\u00e9es/Saint-Michel-Chef-Chef/\u00e9volution population",
+   "is_bot": true,
+   "length_old": 3953,
+   "length_new": 4539
+  },
+  {
+   "event_id": "fcfe6973-1077-4c02-ba59-5ec03bd8c06a",
+   "event_ts": "2026-12-19T22:25:25.132000Z",
+   "wiki": "trwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:\u0130talyanca \u00e7ekimli \u00f6n adlar",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5f7bd617-40f2-4191-b7d1-396bda0645df",
+   "event_ts": "2026-12-19T22:25:24.475000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 828,
+   "title": "Module:Donn\u00e9es/Augerville-la-Rivi\u00e8re/\u00e9volution population",
+   "is_bot": true,
+   "length_old": 3977,
+   "length_new": 4553
+  },
+  {
+   "event_id": "caa19870-479b-4769-886e-2c2298e927bd",
+   "event_ts": "2026-12-19T22:25:39.263000Z",
+   "wiki": "trwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5fcc6344-329f-4550-a4e5-f697d9b3950c",
+   "event_ts": "2026-12-19T22:24:53.299000Z",
+   "wiki": "eswiki",
+   "change_type": "edit",
+   "namespace": 3,
+   "title": "Usuario discusi\u00f3n:XxSEBotisxX",
+   "is_bot": false,
+   "length_old": 1958,
+   "length_new": 4304
+  },
+  {
+   "event_id": "71470907-07c7-4dd8-afcd-c9d72e7bb7f7",
+   "event_ts": "2026-12-19T22:24:27.531000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Taillant02.jpg",
+   "is_bot": true,
+   "length_old": 6739,
+   "length_new": 8762
+  },
+  {
+   "event_id": "be39e121-e139-4d52-924a-d09db019ef94",
+   "event_ts": "2026-12-19T22:24:00.797000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Gregg shorthand",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "257ee0fc-ed8d-447e-9777-fa3f0526dc62",
+   "event_ts": "2026-12-19T22:23:57.314000Z",
+   "wiki": "kaawiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategoriya:Asteroidlar belbewi asteroidlar\u0131",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9eba91e5-b553-41e5-9e9c-ba1b979792ea",
+   "event_ts": "2026-12-19T22:25:15.828000Z",
+   "wiki": "kaawiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategoriya:Asteroidlar belbewi asteroidlar\u0131",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9df2b3b7-0918-4e65-97b5-9333697447a3",
+   "event_ts": "2026-12-19T22:24:08.422000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Gregg-Shorthand-Dictionary-Anniversary-P019-baronet.webp",
+   "is_bot": false,
+   "length_old": 358,
+   "length_new": 1142
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4289,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4289,
+    "silver": 4289,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2438,
+    "gold_edits": 2438
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2438,
+  "bot_share": 0.5123,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 718
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 372
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 288
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 157
+   },
+   {
+    "wiki": "trwiktionary",
+    "edits": 148
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q76823",
+    "edits": 11
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q20664160",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142838839",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q3159607",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q112990145",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 58672,
+  "silver.recentchange": 58672,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 1164,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50547435479"
+ },
+ "schema_version": 1
+}
