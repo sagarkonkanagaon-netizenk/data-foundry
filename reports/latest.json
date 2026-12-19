@@ -1,52 +1,52 @@
 {
- "run_id": "20261219T022327Z",
+ "run_id": "20261219T082048Z",
  "trigger": "schedule",
- "started_at": "2026-12-19T02:23:27Z",
+ "started_at": "2026-12-19T08:20:48Z",
  "status": "passed",
- "finished_at": "2026-12-19T02:26:07Z",
- "duration_s": 160.22,
+ "finished_at": "2026-12-19T08:23:18Z",
+ "duration_s": 149.88,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.4,
-  "events": 3216,
-  "bytes": 4035065,
-  "window_start": "2026-12-19T02:23:27Z",
-  "window_end": "2026-12-19T02:25:27Z"
+  "sample_seconds": 120.2,
+  "events": 3485,
+  "bytes": 4581956,
+  "window_start": "2026-12-19T08:20:49Z",
+  "window_end": "2026-12-19T08:22:48Z"
  },
  "partitions": [
-  "2026-12-19T02"
+  "2026-12-19T08"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-19T02:23:27Z",
-   "duration_s": 120.44,
+   "started_at": "2026-12-19T08:20:48Z",
+   "duration_s": 120.17,
    "rows_in": null,
-   "rows_out": 3216,
+   "rows_out": 3485,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-19T02:25:27Z",
-   "duration_s": 12.8,
-   "rows_in": 3216,
-   "rows_out": 3216,
+   "started_at": "2026-12-19T08:22:48Z",
+   "duration_s": 9.89,
+   "rows_in": 3485,
+   "rows_out": 3485,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-19T02"
+     "2026-12-19T08"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-19T02:25:40Z",
-   "duration_s": 0.2,
-   "rows_in": 3216,
+   "started_at": "2026-12-19T08:22:58Z",
+   "duration_s": 0.16,
+   "rows_in": 3485,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-19T02:25:40Z",
-   "duration_s": 9.22,
-   "rows_in": 3216,
-   "rows_out": 3216,
+   "started_at": "2026-12-19T08:22:59Z",
+   "duration_s": 6.55,
+   "rows_in": 3485,
+   "rows_out": 3485,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-19T02:25:50Z",
-   "duration_s": 11.34,
-   "rows_in": 3216,
-   "rows_out": 73,
+   "started_at": "2026-12-19T08:23:05Z",
+   "duration_s": 8.2,
+   "rows_in": 3485,
+   "rows_out": 104,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 62,
+     "gold.edits_per_wiki_hour": 93,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-19T02:26:01Z",
-   "duration_s": 3.55,
+   "started_at": "2026-12-19T08:23:13Z",
+   "duration_s": 2.82,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,8 +95,8 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-19T02:26:04Z",
-   "duration_s": 2.67,
+   "started_at": "2026-12-19T08:23:16Z",
+   "duration_s": 2.09,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -106,9 +106,9 @@
   }
  ],
  "rows": {
-  "landed": 3216,
-  "bronze": 3216,
-  "silver": 3216,
+  "landed": 3485,
+  "bronze": 3485,
+  "silver": 3485,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,134 +120,134 @@
  },
  "samples": [
   {
-   "event_id": "c3f68f5b-d716-457e-af28-c537e231d63a",
-   "event_ts": "2026-12-19T02:23:43.445000Z",
-   "wiki": "zhwikisource",
+   "event_id": "bd7583cf-d195-4fc0-95b4-eb14a42b211b",
+   "event_ts": "2026-12-19T08:21:20.889000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q142491619",
+   "is_bot": true,
+   "length_old": 350,
+   "length_new": 3315
+  },
+  {
+   "event_id": "46ff75d6-6b7b-48a3-b18d-3630c6c9a296",
+   "event_ts": "2026-12-19T08:20:56.294000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Palazzo Landi (Caselle Landi) - lato sud-est 1 2026-09-12.jpg",
+   "is_bot": false,
+   "length_old": 6152,
+   "length_new": 6203
+  },
+  {
+   "event_id": "ef579b0a-2ca6-4ff0-8125-c612eb74325b",
+   "event_ts": "2026-12-19T08:22:36.983000Z",
+   "wiki": "bnwiki",
+   "change_type": "new",
+   "namespace": 14,
+   "title": "\u09ac\u09bf\u09b7\u09af\u09bc\u09b6\u09cd\u09b0\u09c7\u09a3\u09c0:\u0995\u09be\u09b2\u09cd\u09aa\u09a8\u09bf\u0995 \u09a8\u09be\u09b0\u09c0 \u099a\u09b0\u09bf\u09a4\u09cd\u09b0 \u09ac\u09bf\u09b7\u09af\u09bc\u0995 \u0997\u09be\u09a8",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 138
+  },
+  {
+   "event_id": "6408b9f3-893a-42c4-a875-14a88db0b6e0",
+   "event_ts": "2026-12-19T08:22:02.941000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q138818304",
+   "is_bot": false,
+   "length_old": 28280,
+   "length_new": 33050
+  },
+  {
+   "event_id": "e094d3f3-9349-4b2b-aa02-0600cde5c17d",
+   "event_ts": "2026-12-19T08:21:44.620000Z",
+   "wiki": "urwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0628\u062f\u0631 \u0627\u0644\u062d\u0633\u0646 \u0642\u0627\u0633\u0645\u06cc",
+   "is_bot": true,
+   "length_old": 29099,
+   "length_new": 29096
+  },
+  {
+   "event_id": "9c6f9613-3429-478f-a432-4cb41da8895e",
+   "event_ts": "2026-12-19T08:22:20.325000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:The Royston Club at Co-op Live in November 2026.jpg",
+   "is_bot": true,
+   "length_old": 1744,
+   "length_new": 2617
+  },
+  {
+   "event_id": "ac8cbe78-7f5a-4629-9f95-fe4970a68ffd",
+   "event_ts": "2026-12-19T08:21:40.888000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:1127\u5e74 (\u63d0\u53ca)",
-   "is_bot": false,
+   "title": "Category:PD NASA",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "fd4f76aa-d31a-4dba-a4ac-ef9041403470",
-   "event_ts": "2026-12-19T02:23:33.365000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:TW \u53f0\u7063 Taiwan \u53f0\u5317 Taipei \u9952\u6cb3\u8857\u591c\u5e02\u5834 Raohe Street Night Market big plastic white bags March 2024 R12S.jpg",
-   "is_bot": true,
-   "length_old": 6479,
-   "length_new": 8506
-  },
-  {
-   "event_id": "fa14a24a-d3f4-426b-9271-d13367167f3d",
-   "event_ts": "2026-12-19T02:24:05.491000Z",
+   "event_id": "e1b3e246-ca41-4b36-bb41-0a4121b9123b",
+   "event_ts": "2026-12-19T08:21:56.065000Z",
    "wiki": "enwiki",
    "change_type": "edit",
    "namespace": 3,
-   "title": "User talk:Dr.efe.tunc",
-   "is_bot": true,
-   "length_old": 1985,
-   "length_new": 2773
-  },
-  {
-   "event_id": "389137a1-a137-4c4c-8a65-57d90aa69864",
-   "event_ts": "2026-12-19T02:23:30.849000Z",
-   "wiki": "zhwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:\u610f\u5927\u5229\u8a9e\u975e\u8a5e\u5143\u5f62\u5f0f",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "2c93cd2a-1a49-4ec4-9ed1-60b574235b50",
-   "event_ts": "2026-12-19T02:24:53.102000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Zoo Wroc\u0142aw, hipopotam nilowy (1).jpg",
-   "is_bot": true,
-   "length_old": 8077,
-   "length_new": 10104
-  },
-  {
-   "event_id": "c0f73488-d2d7-4bf4-9699-9d5727c53772",
-   "event_ts": "2026-12-19T02:25:24.627000Z",
-   "wiki": "zhwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:\u6709\u8a5e\u689d\u7684\u9801\u9762",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "96d60d9c-2f54-4bc8-a7c8-925e5e6d0fb9",
-   "event_ts": "2026-12-19T02:23:47.946000Z",
-   "wiki": "eswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categor\u00eda:Plantas descritas por S.Watson",
+   "title": "User talk:Loungers",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 867,
+   "length_new": 1042
   },
   {
-   "event_id": "af73f40c-c9af-4e4a-9b90-25baf0ec76c2",
-   "event_ts": "2026-12-19T02:23:39.984000Z",
-   "wiki": "kawiki",
+   "event_id": "785d9ad7-0842-4576-b5c0-1b85f2ca25e4",
+   "event_ts": "2026-12-19T08:22:35.739000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u10d9\u10d0\u10e2\u10d4\u10d2\u10dd\u10e0\u10d8\u10d0:XXI \u10e1\u10d0\u10e3\u10d9\u10e3\u10dc\u10d8\u10e1 \u10db\u10dd\u10db\u10e6\u10d4\u10e0\u10da\u10d4\u10d1\u10d8",
-   "is_bot": false,
+   "title": "Category:NASA GAPE files uploaded by OptimusPrimeBot",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "97ff5d79-b380-4601-80d3-1c3c95dded3e",
-   "event_ts": "2026-12-19T02:23:35.449000Z",
-   "wiki": "commonswiki",
+   "event_id": "9f6959c5-6b0e-4407-b7de-4bafe3557693",
+   "event_ts": "2026-12-19T08:22:44.801000Z",
+   "wiki": "wikidatawiki",
    "change_type": "log",
-   "namespace": 6,
-   "title": "File:ISS073-E-984127 - View of the United States.jpg",
-   "is_bot": true,
+   "namespace": 0,
+   "title": "Q142826893",
+   "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "03c244dc-5d3d-44a7-b736-b349983b8f6c",
-   "event_ts": "2026-12-19T02:24:43.926000Z",
+   "event_id": "f16a85ec-febd-4d67-8b29-74c7a87932b7",
+   "event_ts": "2026-12-19T08:21:56.132000Z",
    "wiki": "enwiki",
    "change_type": "new",
-   "namespace": 0,
-   "title": "Chris Matau",
+   "namespace": 2,
+   "title": "User:List of James Bond novels and short stories",
    "is_bot": false,
    "length_old": null,
-   "length_new": 3010
+   "length_new": 48
   },
   {
-   "event_id": "57d652da-ebaa-47e7-9461-3b63df722fbb",
-   "event_ts": "2026-12-19T02:25:19.978000Z",
-   "wiki": "zhwiktionary",
+   "event_id": "5dda11c9-57d6-4555-ace4-84f0e5d2ea83",
+   "event_ts": "2026-12-19T08:21:47.387000Z",
+   "wiki": "mgwiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:\u6709\u8a5e\u689d\u7684\u9801\u9762",
+   "title": "Sokajy:Russian 5-syllable words",
    "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "dda9bedb-f24c-44db-a027-f997c8e0b495",
-   "event_ts": "2026-12-19T02:25:23.478000Z",
-   "wiki": "commonswiki",
-   "change_type": "log",
-   "namespace": 6,
-   "title": "File:Mount Hiei and Honmaru district of Nijo Castle seen from the keep base 20260922.jpg",
-   "is_bot": false,
    "length_old": null,
    "length_new": null
   }
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3216,
+   "observed": 3485,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3216,
-    "silver": 3216,
+    "bronze": 3485,
+    "silver": 3485,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1587,
-    "gold_edits": 1587
+    "silver_edits": 2144,
+    "gold_edits": 2144
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1587,
-  "bot_share": 0.5658,
+  "edits": 2144,
+  "bot_share": 0.479,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 691
-   },
-   {
-    "wiki": "enwiki",
-    "edits": 199
+    "edits": 722
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 161
+    "edits": 418
    },
    {
-    "wiki": "eswiki",
-    "edits": 90
+    "wiki": "enwiki",
+    "edits": 234
    },
    {
-    "wiki": "zhwiktionary",
-    "edits": 88
+    "wiki": "elwiktionary",
+    "edits": 139
+   },
+   {
+    "wiki": "zhwiki",
+    "edits": 66
    }
   ],
   "top_pages": [
    {
-    "wiki": "wikidatawiki",
-    "title": "Q20994298",
-    "edits": 30
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q19182231",
+    "wiki": "enwiki",
+    "title": "Draft:RIOS",
     "edits": 6
    },
    {
-    "wiki": "urwiki",
-    "title": "\u0642\u0627\u0631\u06c1 \u0642\u0635\u0631 \u0633\u0644\u06cc\u0645",
+    "wiki": "ruwiki",
+    "title": "\u041e\u043b\u0438\u0432\u0435\u0440\u0430, \u0418\u0430\u043d",
     "edits": 5
    },
    {
-    "wiki": "enwiki",
-    "title": "User:NewestPiano",
-    "edits": 4
+    "wiki": "wikidatawiki",
+    "title": "Q131929192",
+    "edits": 5
    },
    {
-    "wiki": "ptwiki",
-    "title": "Usu\u00e1rio(a):Vini New Wave/Testes/1",
-    "edits": 4
+    "wiki": "wikidatawiki",
+    "title": "Q142828740",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q18945663",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 54372,
-  "silver.recentchange": 54372,
+  "bronze.recentchange": 57857,
+  "silver.recentchange": 57857,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1001,
-  "gold.bot_share_hour": 13,
-  "gold.top_pages_hour": 130,
+  "gold.edits_per_wiki_hour": 1094,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50431238042"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50464626775"
  },
  "schema_version": 1
 }
