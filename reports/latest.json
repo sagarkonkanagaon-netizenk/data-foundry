@@ -1,52 +1,52 @@
 {
- "run_id": "20261219T222349Z",
+ "run_id": "20261220T020151Z",
  "trigger": "schedule",
- "started_at": "2026-12-19T22:23:49Z",
+ "started_at": "2026-12-20T02:01:51Z",
  "status": "passed",
- "finished_at": "2026-12-19T22:27:44Z",
- "duration_s": 234.84,
+ "finished_at": "2026-12-20T02:06:09Z",
+ "duration_s": 258.36,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 4289,
-  "bytes": 5276204,
-  "window_start": "2026-12-19T22:23:49Z",
-  "window_end": "2026-12-19T22:25:48Z"
+  "events": 2834,
+  "bytes": 3610441,
+  "window_start": "2026-12-20T02:01:51Z",
+  "window_end": "2026-12-20T02:03:51Z"
  },
  "partitions": [
-  "2026-12-19T22"
+  "2026-12-20T02"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-19T22:23:49Z",
-   "duration_s": 120.04,
+   "started_at": "2026-12-20T02:01:51Z",
+   "duration_s": 120.02,
    "rows_in": null,
-   "rows_out": 4289,
+   "rows_out": 2834,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-19T22:25:49Z",
-   "duration_s": 10.21,
-   "rows_in": 4289,
-   "rows_out": 4289,
+   "started_at": "2026-12-20T02:03:51Z",
+   "duration_s": 13.4,
+   "rows_in": 2834,
+   "rows_out": 2834,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-19T22"
+     "2026-12-20T02"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-19T22:25:59Z",
-   "duration_s": 0.16,
-   "rows_in": 4289,
+   "started_at": "2026-12-20T02:04:04Z",
+   "duration_s": 0.19,
+   "rows_in": 2834,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-19T22:26:00Z",
-   "duration_s": 6.91,
-   "rows_in": 4289,
-   "rows_out": 4289,
+   "started_at": "2026-12-20T02:04:04Z",
+   "duration_s": 8.56,
+   "rows_in": 2834,
+   "rows_out": 2834,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-19T22:26:06Z",
-   "duration_s": 8.53,
-   "rows_in": 4289,
-   "rows_out": 91,
+   "started_at": "2026-12-20T02:04:13Z",
+   "duration_s": 11.17,
+   "rows_in": 2834,
+   "rows_out": 77,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 80,
+     "gold.edits_per_wiki_hour": 66,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-19T22:26:15Z",
-   "duration_s": 2.73,
+   "started_at": "2026-12-20T02:04:24Z",
+   "duration_s": 3.72,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-19T22:26:18Z",
-   "duration_s": 86.25,
+   "started_at": "2026-12-20T02:04:28Z",
+   "duration_s": 101.31,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 11057,
+    "rows_deleted": 9531,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4289,
-  "bronze": 4289,
-  "silver": 4289,
+  "landed": 2834,
+  "bronze": 2834,
+  "silver": 2834,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "d55b356c-f038-428a-bde6-484f3bfef41d",
-   "event_ts": "2026-12-19T22:24:08.685000Z",
-   "wiki": "kaawiki",
+   "event_id": "3717b5af-f545-48c6-844c-ea9fc270e032",
+   "event_ts": "2026-12-20T02:01:56.396000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:SR-143 shield in Panguitch, Utah, Oct 17.jpg",
+   "is_bot": true,
+   "length_old": 5675,
+   "length_new": 7702
+  },
+  {
+   "event_id": "45b56281-0cd9-4299-a79e-5ff40d1f249d",
+   "event_ts": "2026-12-20T02:02:19.508000Z",
+   "wiki": "trwiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Kategoriya:Asteroidlar",
+   "title": "Kategori:Japonca s\u00f6zc\u00fckler",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "481a019b-c187-4409-b95f-d70440c44593",
-   "event_ts": "2026-12-19T22:23:53.956000Z",
+   "event_id": "9e3f81dc-49f4-4f32-abf9-29d922150815",
+   "event_ts": "2026-12-20T02:02:21.925000Z",
    "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Candidates for speedy deletion as abandoned drafts or AfC submissions",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "61109474-205c-416f-8d47-75cc28d4ac03",
-   "event_ts": "2026-12-19T22:24:11.376000Z",
-   "wiki": "frwiki",
-   "change_type": "edit",
-   "namespace": 828,
-   "title": "Module:Donn\u00e9es/Saint-Michel-Chef-Chef/\u00e9volution population",
-   "is_bot": true,
-   "length_old": 3953,
-   "length_new": 4539
-  },
-  {
-   "event_id": "fcfe6973-1077-4c02-ba59-5ec03bd8c06a",
-   "event_ts": "2026-12-19T22:25:25.132000Z",
-   "wiki": "trwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:\u0130talyanca \u00e7ekimli \u00f6n adlar",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "5f7bd617-40f2-4191-b7d1-396bda0645df",
-   "event_ts": "2026-12-19T22:25:24.475000Z",
-   "wiki": "frwiki",
-   "change_type": "edit",
-   "namespace": 828,
-   "title": "Module:Donn\u00e9es/Augerville-la-Rivi\u00e8re/\u00e9volution population",
-   "is_bot": true,
-   "length_old": 3977,
-   "length_new": 4553
-  },
-  {
-   "event_id": "caa19870-479b-4769-886e-2c2298e927bd",
-   "event_ts": "2026-12-19T22:25:39.263000Z",
-   "wiki": "trwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
+   "title": "Category:Pages with reference errors",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "5fcc6344-329f-4550-a4e5-f697d9b3950c",
-   "event_ts": "2026-12-19T22:24:53.299000Z",
-   "wiki": "eswiki",
-   "change_type": "edit",
-   "namespace": 3,
-   "title": "Usuario discusi\u00f3n:XxSEBotisxX",
+   "event_id": "2a51a09d-1dad-4cc4-b858-01d0f055ccfb",
+   "event_ts": "2026-12-20T02:02:31.920000Z",
+   "wiki": "ukwikiquote",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u044f:\u0416\u0456\u043d\u043a\u0438",
    "is_bot": false,
-   "length_old": 1958,
-   "length_new": 4304
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "71470907-07c7-4dd8-afcd-c9d72e7bb7f7",
-   "event_ts": "2026-12-19T22:24:27.531000Z",
+   "event_id": "9f37a0d6-f98a-4c95-8b2f-7ab4d39a0c3f",
+   "event_ts": "2026-12-20T02:02:29.812000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Taillant02.jpg",
+   "title": "File:Madrid builing (33971077320).jpg",
    "is_bot": true,
-   "length_old": 6739,
-   "length_new": 8762
+   "length_old": 9456,
+   "length_new": 11479
   },
   {
-   "event_id": "be39e121-e139-4d52-924a-d09db019ef94",
-   "event_ts": "2026-12-19T22:24:00.797000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Gregg shorthand",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "event_id": "1e31aadf-9025-4b84-b3c2-1ebf98c63a3e",
+   "event_ts": "2026-12-20T02:02:07.681000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Fontenay-sur-Loing",
+   "is_bot": true,
+   "length_old": 73015,
+   "length_new": 72942
   },
   {
-   "event_id": "257ee0fc-ed8d-447e-9777-fa3f0526dc62",
-   "event_ts": "2026-12-19T22:23:57.314000Z",
-   "wiki": "kaawiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategoriya:Asteroidlar belbewi asteroidlar\u0131",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9eba91e5-b553-41e5-9e9c-ba1b979792ea",
-   "event_ts": "2026-12-19T22:25:15.828000Z",
-   "wiki": "kaawiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategoriya:Asteroidlar belbewi asteroidlar\u0131",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9df2b3b7-0918-4e65-97b5-9333697447a3",
-   "event_ts": "2026-12-19T22:24:08.422000Z",
+   "event_id": "40abdf72-6000-4732-9e9a-914be90be3c3",
+   "event_ts": "2026-12-20T02:02:55.814000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Gregg-Shorthand-Dictionary-Anniversary-P019-baronet.webp",
+   "title": "File:2026 California's 49th congressional district election results map by county.svg",
    "is_bot": false,
-   "length_old": 358,
-   "length_new": 1142
+   "length_old": 603,
+   "length_new": 1385
+  },
+  {
+   "event_id": "20c2a8a4-c6c3-47aa-a30a-1da8f7a3c155",
+   "event_ts": "2026-12-20T02:02:11.088000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q2682435",
+   "is_bot": false,
+   "length_old": 15660,
+   "length_new": 16013
+  },
+  {
+   "event_id": "5f8e6f1f-8c1c-4763-ac5f-e9f5082c24c1",
+   "event_ts": "2026-12-20T02:02:21.097000Z",
+   "wiki": "frwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Cat\u00e9gorie:Article du projet Afrique d'avancement BD",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e8c54c90-ff9b-45f0-8886-a33a391ba5e1",
+   "event_ts": "2026-12-20T02:02:28.804000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Recueil ex\u00e9g\u00e9tique F\u00e8s (Maroc) - btv1b10539226b (226 of 407).jpg",
+   "is_bot": true,
+   "length_old": 2235,
+   "length_new": 2231
+  },
+  {
+   "event_id": "c3910b6b-701b-4694-b64f-45be8fdb6bfd",
+   "event_ts": "2026-12-20T02:02:21.940000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with duplicate reference names",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c94c61b9-59a0-441b-86c4-19ba6869e388",
+   "event_ts": "2026-12-20T02:03:09.283000Z",
+   "wiki": "kuwiktionary",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "wek\u00eel b\u00fbn",
+   "is_bot": true,
+   "length_old": 361,
+   "length_new": 354
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4289,
+   "observed": 2834,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4289,
-    "silver": 4289,
+    "bronze": 2834,
+    "silver": 2834,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2438,
-    "gold_edits": 2438
+    "silver_edits": 1874,
+    "gold_edits": 1874
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2438,
-  "bot_share": 0.5123,
+  "edits": 1874,
+  "bot_share": 0.5518,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 718
+    "edits": 670
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 372
+    "edits": 303
    },
    {
     "wiki": "enwiki",
-    "edits": 288
+    "edits": 301
    },
    {
     "wiki": "frwiki",
-    "edits": 157
+    "edits": 124
    },
    {
     "wiki": "trwiktionary",
-    "edits": 148
+    "edits": 101
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q76823",
-    "edits": 11
+    "title": "Q15614304",
+    "edits": 21
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q20664160",
-    "edits": 10
+    "title": "Q142839193",
+    "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142838839",
-    "edits": 8
+    "title": "Lexeme:L1829520",
+    "edits": 4
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q3159607",
-    "edits": 6
+    "title": "Q142839305",
+    "edits": 4
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q112990145",
-    "edits": 5
+    "title": "Q51601103",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 58672,
-  "silver.recentchange": 58672,
+  "bronze.recentchange": 56778,
+  "silver.recentchange": 56778,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1164,
+  "gold.edits_per_wiki_hour": 1166,
   "gold.bot_share_hour": 14,
   "gold.top_pages_hour": 140,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50547435479"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50567997104"
  },
  "schema_version": 1
 }
