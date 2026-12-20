@@ -1,0 +1,410 @@
+{
+ "run_id": "20261220T192653Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-20T19:26:53Z",
+ "status": "passed",
+ "finished_at": "2026-12-20T19:30:22Z",
+ "duration_s": 209.01,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 5977,
+  "bytes": 7349657,
+  "window_start": "2026-12-20T19:26:54Z",
+  "window_end": "2026-12-20T19:28:53Z"
+ },
+ "partitions": [
+  "2026-12-20T19"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-20T19:26:53Z",
+   "duration_s": 120.0,
+   "rows_in": null,
+   "rows_out": 5977,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-20T19:28:53Z",
+   "duration_s": 8.73,
+   "rows_in": 5977,
+   "rows_out": 5977,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-20T19"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-20T19:29:02Z",
+   "duration_s": 0.22,
+   "rows_in": 5977,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-20T19:29:02Z",
+   "duration_s": 6.74,
+   "rows_in": 5977,
+   "rows_out": 5977,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-20T19:29:09Z",
+   "duration_s": 7.59,
+   "rows_in": 5977,
+   "rows_out": 96,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 85,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-20T19:29:17Z",
+   "duration_s": 2.54,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-20T19:29:19Z",
+   "duration_s": 63.19,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 12019,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5977,
+  "bronze": 5977,
+  "silver": 5977,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "72e105ed-d16e-4fc0-9413-567e39840917",
+   "event_ts": "2026-12-20T19:27:29.008000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:1092\u5e74 (\u63d0\u53ca)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5cb71e2b-e960-4e0c-b3a1-6c37b303e4da",
+   "event_ts": "2026-12-20T19:27:29.144000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:657\u5e74 (\u63d0\u53ca)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "502983fd-2faa-44b5-9268-e372378ef103",
+   "event_ts": "2026-12-20T19:27:14.673000Z",
+   "wiki": "tumwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u0174apulezidenti \u0175a Honduras",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e0a80cf7-10d9-41c0-8d1c-8ea7a00e6dcc",
+   "event_ts": "2026-12-20T19:28:26.939000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ca934a47-c041-49c5-ab63-4b866a9fbf41",
+   "event_ts": "2026-12-20T19:27:50.966000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q142847028",
+   "is_bot": false,
+   "length_old": 2190,
+   "length_new": 2621
+  },
+  {
+   "event_id": "feeb78a4-42da-4693-868c-6242471dedf3",
+   "event_ts": "2026-12-20T19:27:43.203000Z",
+   "wiki": "cswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategorie:Mni\u0161i hory Athos",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5dccf148-1576-48cb-9ccf-02dc85d023c0",
+   "event_ts": "2026-12-20T19:26:59.482000Z",
+   "wiki": "zhwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u6c83\u571f (\u7535\u5f71)",
+   "is_bot": true,
+   "length_old": 5164,
+   "length_new": 5313
+  },
+  {
+   "event_id": "b37a0284-55a8-452b-bd30-517f06728ea5",
+   "event_ts": "2026-12-20T19:27:34.029000Z",
+   "wiki": "ttwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0422\u04e9\u0440\u043a\u0435\u043c:\u0412\u0438\u043a\u0438\u043f\u0435\u0434\u0438\u044f:\u041c\u04d9\u043a\u0430\u043b\u04d9\u043b\u04d9\u0440:\u0421\u044b\u043b\u0442\u0430\u043c\u0430\u043b\u0430\u0440\u044b \u044d\u0448\u043b\u04d9\u043c\u04d9\u0433\u04d9\u043d \u043c\u04d9\u043a\u0430\u043b\u04d9\u043b\u04d9\u0440",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "238dd793-9785-4eba-99ff-17deef5842b3",
+   "event_ts": "2026-12-20T19:28:02.651000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:2011-07-25 APX ZvD 2011 201.jpg",
+   "is_bot": false,
+   "length_old": 1361,
+   "length_new": 1389
+  },
+  {
+   "event_id": "2a0554a6-9478-40ea-a239-85e48b27a3cd",
+   "event_ts": "2026-12-20T19:27:59.481000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Tigre - 14386425820.jpg",
+   "is_bot": true,
+   "length_old": 7907,
+   "length_new": 9930
+  },
+  {
+   "event_id": "13424d3f-1134-41d1-9f4c-67357ddada8d",
+   "event_ts": "2026-12-20T19:28:21.065000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:1164\u5e74 (\u63d0\u53ca)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ef43e708-9618-404f-aa05-afc8d4c8ce83",
+   "event_ts": "2026-12-20T19:27:46.289000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:North Rhine-Westphalia photographs taken on 2011-07-25",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5977,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5977,
+    "silver": 5977,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2376,
+    "gold_edits": 2376
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2376,
+  "bot_share": 0.4508,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 1099
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 298
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 132
+   },
+   {
+    "wiki": "zhwikisource",
+    "edits": 99
+   },
+   {
+    "wiki": "trwiktionary",
+    "edits": 93
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q109416007",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142847028",
+    "edits": 7
+   },
+   {
+    "wiki": "enwiki",
+    "title": "User:MPGuy2824/sandbox",
+    "edits": 6
+   },
+   {
+    "wiki": "metawiki",
+    "title": "Template:Tech news text/pl",
+    "edits": 6
+   },
+   {
+    "wiki": "hawiki",
+    "title": "Henry Fajemirokun",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 56321,
+  "silver.recentchange": 56321,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 1242,
+  "gold.bot_share_hour": 15,
+  "gold.top_pages_hour": 150,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50669477094"
+ },
+ "schema_version": 1
+}
