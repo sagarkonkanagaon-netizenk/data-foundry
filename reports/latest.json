@@ -1,52 +1,52 @@
 {
- "run_id": "20261220T082854Z",
+ "run_id": "20261220T152156Z",
  "trigger": "schedule",
- "started_at": "2026-12-20T08:28:54Z",
+ "started_at": "2026-12-20T15:21:56Z",
  "status": "passed",
- "finished_at": "2026-12-20T08:31:31Z",
- "duration_s": 156.38,
+ "finished_at": "2026-12-20T15:26:15Z",
+ "duration_s": 258.71,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.0,
-  "events": 3205,
-  "bytes": 4144551,
-  "window_start": "2026-12-20T08:28:55Z",
-  "window_end": "2026-12-20T08:30:54Z"
+  "sample_seconds": 120.1,
+  "events": 3927,
+  "bytes": 5002379,
+  "window_start": "2026-12-20T15:21:56Z",
+  "window_end": "2026-12-20T15:23:56Z"
  },
  "partitions": [
-  "2026-12-20T08"
+  "2026-12-20T15"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-20T08:28:54Z",
-   "duration_s": 120.02,
+   "started_at": "2026-12-20T15:21:56Z",
+   "duration_s": 120.09,
    "rows_in": null,
-   "rows_out": 3205,
+   "rows_out": 3927,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-20T08:30:54Z",
-   "duration_s": 12.14,
-   "rows_in": 3205,
-   "rows_out": 3205,
+   "started_at": "2026-12-20T15:23:56Z",
+   "duration_s": 13.63,
+   "rows_in": 3927,
+   "rows_out": 3927,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-20T08"
+     "2026-12-20T15"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-20T08:31:07Z",
-   "duration_s": 0.2,
-   "rows_in": 3205,
+   "started_at": "2026-12-20T15:24:10Z",
+   "duration_s": 0.16,
+   "rows_in": 3927,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-20T08:31:07Z",
-   "duration_s": 8.14,
-   "rows_in": 3205,
-   "rows_out": 3205,
+   "started_at": "2026-12-20T15:24:10Z",
+   "duration_s": 8.62,
+   "rows_in": 3927,
+   "rows_out": 3927,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-20T08:31:15Z",
-   "duration_s": 10.32,
-   "rows_in": 3205,
-   "rows_out": 99,
+   "started_at": "2026-12-20T15:24:18Z",
+   "duration_s": 10.76,
+   "rows_in": 3927,
+   "rows_out": 98,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 88,
+     "gold.edits_per_wiki_hour": 87,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-20T08:31:25Z",
-   "duration_s": 3.19,
+   "started_at": "2026-12-20T15:24:29Z",
+   "duration_s": 3.64,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-20T08:31:28Z",
-   "duration_s": 2.37,
+   "started_at": "2026-12-20T15:24:33Z",
+   "duration_s": 101.81,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 0,
+    "rows_deleted": 15319,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 3205,
-  "bronze": 3205,
-  "silver": 3205,
+  "landed": 3927,
+  "bronze": 3927,
+  "silver": 3927,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "142a54da-972a-4975-ad7e-55f359d30697",
-   "event_ts": "2026-12-20T08:29:03.456000Z",
-   "wiki": "mgwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Sokajy:Endriky ny matoanteny amin'ny teny katalana",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "4bd2c05a-25a6-4f25-b307-3d0d8dff4503",
-   "event_ts": "2026-12-20T08:28:56.335000Z",
-   "wiki": "enwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Pages with 1 entry",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "577e262e-4d06-472b-a8e5-176fd7ec3867",
-   "event_ts": "2026-12-20T08:29:59.705000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Recueils de D. Estiennot. Dioc\u00e8se de Limoges et de Tulle. Latin 12746 - btv1b90770257 (132 of 392).jpg",
-   "is_bot": true,
-   "length_old": 1287,
-   "length_new": 1283
-  },
-  {
-   "event_id": "7400b569-486b-43de-8ca4-83668d907aa2",
-   "event_ts": "2026-12-20T08:30:51.382000Z",
-   "wiki": "ruwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u041c\u0443\u0437\u0435\u0438 \u041c\u043e\u043d\u0433\u043e\u043b\u0438\u0438",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "c0805f6c-09e5-4c7e-bd89-5336deebc56c",
-   "event_ts": "2026-12-20T08:30:24.053000Z",
-   "wiki": "huwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kateg\u00f3ria:Baring csal\u00e1d",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "1699b14e-9154-42e4-949a-b72e1c9b2bc6",
-   "event_ts": "2026-12-20T08:29:28.477000Z",
-   "wiki": "hewiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u05e8\u05de\u05d9 \u05d0\u05dc\u05d9\u05e7\u05d9\u05dd",
-   "is_bot": false,
-   "length_old": 5140,
-   "length_new": 5155
-  },
-  {
-   "event_id": "9d72e0e8-828f-4bd7-9761-894d66344506",
-   "event_ts": "2026-12-20T08:28:56.255000Z",
-   "wiki": "dewikisource",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategorie:RE:Korrigiert",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "c2a12bc1-c6de-4c81-83e5-d8a063023f87",
-   "event_ts": "2026-12-20T08:29:32.347000Z",
+   "event_id": "3bac6d33-8cea-40eb-ad7c-f57e0fd5dd33",
+   "event_ts": "2026-12-20T15:23:35.624000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Italy photographs taken on 2026-02-14",
+   "title": "Category:Horse racing colours of Japan",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "77845dc9-05ec-4c35-98e6-715679f77dc1",
-   "event_ts": "2026-12-20T08:30:47.573000Z",
-   "wiki": "jawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u5c71\u8eca",
+   "event_id": "65df884c-702c-49d5-820a-db50223a4805",
+   "event_ts": "2026-12-20T15:22:24.613000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Photographs of decorative arts by User:Sailko - Mosaic floors",
    "is_bot": false,
-   "length_old": 39182,
-   "length_new": 39182
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "7a75121e-df49-4dae-afc9-081c9d81ef51",
-   "event_ts": "2026-12-20T08:29:15.465000Z",
+   "event_id": "da996efc-d588-44db-9d93-b4b4bf47cfbc",
+   "event_ts": "2026-12-20T15:22:53.475000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Parque Estadual Dunas de Natal",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "649a3497-daa4-422d-aa5a-895456874b00",
+   "event_ts": "2026-12-20T15:22:39.412000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "Utilisateur:Aducea/Brouillon",
+   "is_bot": false,
+   "length_old": 13056,
+   "length_new": 13555
+  },
+  {
+   "event_id": "9951c8e0-161b-4886-a0f2-e0ce4dc4c865",
+   "event_ts": "2026-12-20T15:22:31.132000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Photographs of mosaics by User:Sailko",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "fc58686e-7b23-40d7-94a3-fe3fb49031a3",
+   "event_ts": "2026-12-20T15:22:51.408000Z",
+   "wiki": "tgwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u041c\u044d\u0442\u0442 \u041b\u0435\u0431\u043b\u0430\u043d",
+   "is_bot": false,
+   "length_old": 13045,
+   "length_new": 13032
+  },
+  {
+   "event_id": "ffafc627-1d31-4ebd-8938-231c9cf0f660",
+   "event_ts": "2026-12-20T15:22:45.385000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Black and white flags of Ukraine",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "1bbbcb0a-764b-440f-822a-00d72ab75869",
+   "event_ts": "2026-12-20T15:23:11.922000Z",
    "wiki": "enwiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "Angels We Have Heard on High",
+   "namespace": 4,
+   "title": "Wikipedia:Requests for undeletion",
    "is_bot": false,
-   "length_old": 13291,
-   "length_new": 13320
+   "length_old": 68162,
+   "length_new": 67944
   },
   {
-   "event_id": "e8e2cdd7-1e6f-4aef-9de6-93ae667dbcca",
-   "event_ts": "2026-12-20T08:29:01.758000Z",
+   "event_id": "6bfd2589-fe40-4f7b-a3bd-5cef51b19b0c",
+   "event_ts": "2026-12-20T15:23:07.972000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Taken with Nikon Z 9",
-   "is_bot": true,
+   "title": "Category:Creative Commons Attribution missing SDC copyright status",
+   "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "a308946f-dc62-43e5-9ad4-2a66b68b6afd",
-   "event_ts": "2026-12-20T08:29:34.512000Z",
+   "event_id": "3ce1f5d9-196e-4b0a-84fe-82d66763df84",
+   "event_ts": "2026-12-20T15:23:44.137000Z",
+   "wiki": "kywiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0410\u043b\u0442\u044b\u043d \u0440\u0438\u043d\u043e\u043f\u0438\u0442\u0435\u043a",
+   "is_bot": false,
+   "length_old": 5445,
+   "length_new": 7358
+  },
+  {
+   "event_id": "e625db21-0f24-4eba-b369-e3051a3f0d92",
+   "event_ts": "2026-12-20T15:23:45.823000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Hide Freesstyle.webp",
+   "title": "File:ISS073-E-607797 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 749,
+   "length_new": 8710
+  },
+  {
+   "event_id": "13d8329e-4e14-4a7d-9eff-be215dce2c4a",
+   "event_ts": "2026-12-20T15:23:31.700000Z",
+   "wiki": "frwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Cat\u00e9gorie:Ministre sous la pr\u00e9sidence d'Emmanuel Macron sans portefeuille",
    "is_bot": false,
-   "length_old": 5202,
-   "length_new": 5227
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 3205,
+   "observed": 3927,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 3205,
-    "silver": 3205,
+    "bronze": 3927,
+    "silver": 3927,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1822,
-    "gold_edits": 1822
+    "silver_edits": 1976,
+    "gold_edits": 1976
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1822,
-  "bot_share": 0.4808,
+  "edits": 1976,
+  "bot_share": 0.377,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 711
+    "edits": 914
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 365
+    "edits": 271
    },
    {
     "wiki": "enwiki",
-    "edits": 116
+    "edits": 167
    },
    {
     "wiki": "frwiki",
-    "edits": 71
+    "edits": 104
    },
    {
-    "wiki": "kuwiktionary",
-    "edits": 40
+    "wiki": "trwiktionary",
+    "edits": 77
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q142841541",
-    "edits": 10
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q11768775",
+    "title": "Q142844211",
     "edits": 6
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q142841520",
-    "edits": 6
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q108068617",
+    "wiki": "hewiki",
+    "title": "\u05e4\u05d9\u05d9\u05df \u05e1\u05d8\u05e8\u05d9\u05d8 70",
     "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142841546",
+    "title": "Q142844236",
     "edits": 5
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Stolpersteine Am K\u00f6nigshof (Gauk\u00f6nigshofen).jpg",
+    "edits": 4
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q135934323",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 59983,
-  "silver.recentchange": 59983,
+  "bronze.recentchange": 56303,
+  "silver.recentchange": 56303,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1254,
+  "gold.edits_per_wiki_hour": 1247,
   "gold.bot_share_hour": 15,
   "gold.top_pages_hour": 150,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50601931506"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50643138288"
  },
  "schema_version": 1
 }
