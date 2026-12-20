@@ -1,0 +1,410 @@
+{
+ "run_id": "20261220T082854Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-20T08:28:54Z",
+ "status": "passed",
+ "finished_at": "2026-12-20T08:31:31Z",
+ "duration_s": 156.38,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 3205,
+  "bytes": 4144551,
+  "window_start": "2026-12-20T08:28:55Z",
+  "window_end": "2026-12-20T08:30:54Z"
+ },
+ "partitions": [
+  "2026-12-20T08"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-20T08:28:54Z",
+   "duration_s": 120.02,
+   "rows_in": null,
+   "rows_out": 3205,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-20T08:30:54Z",
+   "duration_s": 12.14,
+   "rows_in": 3205,
+   "rows_out": 3205,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-20T08"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-20T08:31:07Z",
+   "duration_s": 0.2,
+   "rows_in": 3205,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-20T08:31:07Z",
+   "duration_s": 8.14,
+   "rows_in": 3205,
+   "rows_out": 3205,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-20T08:31:15Z",
+   "duration_s": 10.32,
+   "rows_in": 3205,
+   "rows_out": 99,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 88,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-20T08:31:25Z",
+   "duration_s": 3.19,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-20T08:31:28Z",
+   "duration_s": 2.37,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3205,
+  "bronze": 3205,
+  "silver": 3205,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "142a54da-972a-4975-ad7e-55f359d30697",
+   "event_ts": "2026-12-20T08:29:03.456000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Endriky ny matoanteny amin'ny teny katalana",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "4bd2c05a-25a6-4f25-b307-3d0d8dff4503",
+   "event_ts": "2026-12-20T08:28:56.335000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with 1 entry",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "577e262e-4d06-472b-a8e5-176fd7ec3867",
+   "event_ts": "2026-12-20T08:29:59.705000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Recueils de D. Estiennot. Dioc\u00e8se de Limoges et de Tulle. Latin 12746 - btv1b90770257 (132 of 392).jpg",
+   "is_bot": true,
+   "length_old": 1287,
+   "length_new": 1283
+  },
+  {
+   "event_id": "7400b569-486b-43de-8ca4-83668d907aa2",
+   "event_ts": "2026-12-20T08:30:51.382000Z",
+   "wiki": "ruwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u041c\u0443\u0437\u0435\u0438 \u041c\u043e\u043d\u0433\u043e\u043b\u0438\u0438",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c0805f6c-09e5-4c7e-bd89-5336deebc56c",
+   "event_ts": "2026-12-20T08:30:24.053000Z",
+   "wiki": "huwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kateg\u00f3ria:Baring csal\u00e1d",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "1699b14e-9154-42e4-949a-b72e1c9b2bc6",
+   "event_ts": "2026-12-20T08:29:28.477000Z",
+   "wiki": "hewiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u05e8\u05de\u05d9 \u05d0\u05dc\u05d9\u05e7\u05d9\u05dd",
+   "is_bot": false,
+   "length_old": 5140,
+   "length_new": 5155
+  },
+  {
+   "event_id": "9d72e0e8-828f-4bd7-9761-894d66344506",
+   "event_ts": "2026-12-20T08:28:56.255000Z",
+   "wiki": "dewikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategorie:RE:Korrigiert",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c2a12bc1-c6de-4c81-83e5-d8a063023f87",
+   "event_ts": "2026-12-20T08:29:32.347000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Italy photographs taken on 2026-02-14",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "77845dc9-05ec-4c35-98e6-715679f77dc1",
+   "event_ts": "2026-12-20T08:30:47.573000Z",
+   "wiki": "jawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u5c71\u8eca",
+   "is_bot": false,
+   "length_old": 39182,
+   "length_new": 39182
+  },
+  {
+   "event_id": "7a75121e-df49-4dae-afc9-081c9d81ef51",
+   "event_ts": "2026-12-20T08:29:15.465000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Angels We Have Heard on High",
+   "is_bot": false,
+   "length_old": 13291,
+   "length_new": 13320
+  },
+  {
+   "event_id": "e8e2cdd7-1e6f-4aef-9de6-93ae667dbcca",
+   "event_ts": "2026-12-20T08:29:01.758000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Taken with Nikon Z 9",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a308946f-dc62-43e5-9ad4-2a66b68b6afd",
+   "event_ts": "2026-12-20T08:29:34.512000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Hide Freesstyle.webp",
+   "is_bot": false,
+   "length_old": 5202,
+   "length_new": 5227
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3205,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3205,
+    "silver": 3205,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 1822,
+    "gold_edits": 1822
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 1822,
+  "bot_share": 0.4808,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 711
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 365
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 116
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 71
+   },
+   {
+    "wiki": "kuwiktionary",
+    "edits": 40
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142841541",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q11768775",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142841520",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q108068617",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142841546",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 59983,
+  "silver.recentchange": 59983,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 1254,
+  "gold.bot_share_hour": 15,
+  "gold.top_pages_hour": 150,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50601931506"
+ },
+ "schema_version": 1
+}

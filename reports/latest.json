@@ -1,52 +1,52 @@
 {
- "run_id": "20261220T020151Z",
+ "run_id": "20261220T082854Z",
  "trigger": "schedule",
- "started_at": "2026-12-20T02:01:51Z",
+ "started_at": "2026-12-20T08:28:54Z",
  "status": "passed",
- "finished_at": "2026-12-20T02:06:09Z",
- "duration_s": 258.36,
+ "finished_at": "2026-12-20T08:31:31Z",
+ "duration_s": 156.38,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 2834,
-  "bytes": 3610441,
-  "window_start": "2026-12-20T02:01:51Z",
-  "window_end": "2026-12-20T02:03:51Z"
+  "events": 3205,
+  "bytes": 4144551,
+  "window_start": "2026-12-20T08:28:55Z",
+  "window_end": "2026-12-20T08:30:54Z"
  },
  "partitions": [
-  "2026-12-20T02"
+  "2026-12-20T08"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-20T02:01:51Z",
+   "started_at": "2026-12-20T08:28:54Z",
    "duration_s": 120.02,
    "rows_in": null,
-   "rows_out": 2834,
+   "rows_out": 3205,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-20T02:03:51Z",
-   "duration_s": 13.4,
-   "rows_in": 2834,
-   "rows_out": 2834,
+   "started_at": "2026-12-20T08:30:54Z",
+   "duration_s": 12.14,
+   "rows_in": 3205,
+   "rows_out": 3205,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-20T02"
+     "2026-12-20T08"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-20T02:04:04Z",
-   "duration_s": 0.19,
-   "rows_in": 2834,
+   "started_at": "2026-12-20T08:31:07Z",
+   "duration_s": 0.2,
+   "rows_in": 3205,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-20T02:04:04Z",
-   "duration_s": 8.56,
-   "rows_in": 2834,
-   "rows_out": 2834,
+   "started_at": "2026-12-20T08:31:07Z",
+   "duration_s": 8.14,
+   "rows_in": 3205,
+   "rows_out": 3205,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-20T02:04:13Z",
-   "duration_s": 11.17,
-   "rows_in": 2834,
-   "rows_out": 77,
+   "started_at": "2026-12-20T08:31:15Z",
+   "duration_s": 10.32,
+   "rows_in": 3205,
+   "rows_out": 99,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 66,
+     "gold.edits_per_wiki_hour": 88,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-20T02:04:24Z",
-   "duration_s": 3.72,
+   "started_at": "2026-12-20T08:31:25Z",
+   "duration_s": 3.19,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-20T02:04:28Z",
-   "duration_s": 101.31,
+   "started_at": "2026-12-20T08:31:28Z",
+   "duration_s": 2.37,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 9531,
+    "rows_deleted": 0,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 2834,
-  "bronze": 2834,
-  "silver": 2834,
+  "landed": 3205,
+  "bronze": 3205,
+  "silver": 3205,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "3717b5af-f545-48c6-844c-ea9fc270e032",
-   "event_ts": "2026-12-20T02:01:56.396000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:SR-143 shield in Panguitch, Utah, Oct 17.jpg",
-   "is_bot": true,
-   "length_old": 5675,
-   "length_new": 7702
-  },
-  {
-   "event_id": "45b56281-0cd9-4299-a79e-5ff40d1f249d",
-   "event_ts": "2026-12-20T02:02:19.508000Z",
-   "wiki": "trwiktionary",
+   "event_id": "142a54da-972a-4975-ad7e-55f359d30697",
+   "event_ts": "2026-12-20T08:29:03.456000Z",
+   "wiki": "mgwiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Kategori:Japonca s\u00f6zc\u00fckler",
+   "title": "Sokajy:Endriky ny matoanteny amin'ny teny katalana",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "4bd2c05a-25a6-4f25-b307-3d0d8dff4503",
+   "event_ts": "2026-12-20T08:28:56.335000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with 1 entry",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "9e3f81dc-49f4-4f32-abf9-29d922150815",
-   "event_ts": "2026-12-20T02:02:21.925000Z",
+   "event_id": "577e262e-4d06-472b-a8e5-176fd7ec3867",
+   "event_ts": "2026-12-20T08:29:59.705000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Recueils de D. Estiennot. Dioc\u00e8se de Limoges et de Tulle. Latin 12746 - btv1b90770257 (132 of 392).jpg",
+   "is_bot": true,
+   "length_old": 1287,
+   "length_new": 1283
+  },
+  {
+   "event_id": "7400b569-486b-43de-8ca4-83668d907aa2",
+   "event_ts": "2026-12-20T08:30:51.382000Z",
+   "wiki": "ruwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u041c\u0443\u0437\u0435\u0438 \u041c\u043e\u043d\u0433\u043e\u043b\u0438\u0438",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c0805f6c-09e5-4c7e-bd89-5336deebc56c",
+   "event_ts": "2026-12-20T08:30:24.053000Z",
+   "wiki": "huwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kateg\u00f3ria:Baring csal\u00e1d",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "1699b14e-9154-42e4-949a-b72e1c9b2bc6",
+   "event_ts": "2026-12-20T08:29:28.477000Z",
+   "wiki": "hewiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u05e8\u05de\u05d9 \u05d0\u05dc\u05d9\u05e7\u05d9\u05dd",
+   "is_bot": false,
+   "length_old": 5140,
+   "length_new": 5155
+  },
+  {
+   "event_id": "9d72e0e8-828f-4bd7-9761-894d66344506",
+   "event_ts": "2026-12-20T08:28:56.255000Z",
+   "wiki": "dewikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategorie:RE:Korrigiert",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c2a12bc1-c6de-4c81-83e5-d8a063023f87",
+   "event_ts": "2026-12-20T08:29:32.347000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Italy photographs taken on 2026-02-14",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "77845dc9-05ec-4c35-98e6-715679f77dc1",
+   "event_ts": "2026-12-20T08:30:47.573000Z",
+   "wiki": "jawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u5c71\u8eca",
+   "is_bot": false,
+   "length_old": 39182,
+   "length_new": 39182
+  },
+  {
+   "event_id": "7a75121e-df49-4dae-afc9-081c9d81ef51",
+   "event_ts": "2026-12-20T08:29:15.465000Z",
    "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Angels We Have Heard on High",
+   "is_bot": false,
+   "length_old": 13291,
+   "length_new": 13320
+  },
+  {
+   "event_id": "e8e2cdd7-1e6f-4aef-9de6-93ae667dbcca",
+   "event_ts": "2026-12-20T08:29:01.758000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Pages with reference errors",
-   "is_bot": false,
+   "title": "Category:Taken with Nikon Z 9",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "2a51a09d-1dad-4cc4-b858-01d0f055ccfb",
-   "event_ts": "2026-12-20T02:02:31.920000Z",
-   "wiki": "ukwikiquote",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0456\u044f:\u0416\u0456\u043d\u043a\u0438",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9f37a0d6-f98a-4c95-8b2f-7ab4d39a0c3f",
-   "event_ts": "2026-12-20T02:02:29.812000Z",
+   "event_id": "a308946f-dc62-43e5-9ad4-2a66b68b6afd",
+   "event_ts": "2026-12-20T08:29:34.512000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Madrid builing (33971077320).jpg",
-   "is_bot": true,
-   "length_old": 9456,
-   "length_new": 11479
-  },
-  {
-   "event_id": "1e31aadf-9025-4b84-b3c2-1ebf98c63a3e",
-   "event_ts": "2026-12-20T02:02:07.681000Z",
-   "wiki": "frwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Fontenay-sur-Loing",
-   "is_bot": true,
-   "length_old": 73015,
-   "length_new": 72942
-  },
-  {
-   "event_id": "40abdf72-6000-4732-9e9a-914be90be3c3",
-   "event_ts": "2026-12-20T02:02:55.814000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:2026 California's 49th congressional district election results map by county.svg",
+   "title": "File:Hide Freesstyle.webp",
    "is_bot": false,
-   "length_old": 603,
-   "length_new": 1385
-  },
-  {
-   "event_id": "20c2a8a4-c6c3-47aa-a30a-1da8f7a3c155",
-   "event_ts": "2026-12-20T02:02:11.088000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q2682435",
-   "is_bot": false,
-   "length_old": 15660,
-   "length_new": 16013
-  },
-  {
-   "event_id": "5f8e6f1f-8c1c-4763-ac5f-e9f5082c24c1",
-   "event_ts": "2026-12-20T02:02:21.097000Z",
-   "wiki": "frwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Cat\u00e9gorie:Article du projet Afrique d'avancement BD",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "e8c54c90-ff9b-45f0-8886-a33a391ba5e1",
-   "event_ts": "2026-12-20T02:02:28.804000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Recueil ex\u00e9g\u00e9tique F\u00e8s (Maroc) - btv1b10539226b (226 of 407).jpg",
-   "is_bot": true,
-   "length_old": 2235,
-   "length_new": 2231
-  },
-  {
-   "event_id": "c3910b6b-701b-4694-b64f-45be8fdb6bfd",
-   "event_ts": "2026-12-20T02:02:21.940000Z",
-   "wiki": "enwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Pages with duplicate reference names",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "c94c61b9-59a0-441b-86c4-19ba6869e388",
-   "event_ts": "2026-12-20T02:03:09.283000Z",
-   "wiki": "kuwiktionary",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "wek\u00eel b\u00fbn",
-   "is_bot": true,
-   "length_old": 361,
-   "length_new": 354
+   "length_old": 5202,
+   "length_new": 5227
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 2834,
+   "observed": 3205,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 2834,
-    "silver": 2834,
+    "bronze": 3205,
+    "silver": 3205,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1874,
-    "gold_edits": 1874
+    "silver_edits": 1822,
+    "gold_edits": 1822
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1874,
-  "bot_share": 0.5518,
+  "edits": 1822,
+  "bot_share": 0.4808,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 670
+    "edits": 711
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 303
+    "edits": 365
    },
    {
     "wiki": "enwiki",
-    "edits": 301
+    "edits": 116
    },
    {
     "wiki": "frwiki",
-    "edits": 124
+    "edits": 71
    },
    {
-    "wiki": "trwiktionary",
-    "edits": 101
+    "wiki": "kuwiktionary",
+    "edits": 40
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q15614304",
-    "edits": 21
+    "title": "Q142841541",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142839193",
-    "edits": 7
+    "title": "Q11768775",
+    "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Lexeme:L1829520",
-    "edits": 4
+    "title": "Q142841520",
+    "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142839305",
-    "edits": 4
+    "title": "Q108068617",
+    "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q51601103",
-    "edits": 4
+    "title": "Q142841546",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 56778,
-  "silver.recentchange": 56778,
+  "bronze.recentchange": 59983,
+  "silver.recentchange": 59983,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1166,
-  "gold.bot_share_hour": 14,
-  "gold.top_pages_hour": 140,
+  "gold.edits_per_wiki_hour": 1254,
+  "gold.bot_share_hour": 15,
+  "gold.top_pages_hour": 150,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50567997104"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50601931506"
  },
  "schema_version": 1
 }
