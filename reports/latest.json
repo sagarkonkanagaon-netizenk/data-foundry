@@ -1,52 +1,52 @@
 {
- "run_id": "20261220T234347Z",
+ "run_id": "20261221T055714Z",
  "trigger": "schedule",
- "started_at": "2026-12-20T23:43:47Z",
+ "started_at": "2026-12-21T05:57:14Z",
  "status": "passed",
- "finished_at": "2026-12-20T23:47:36Z",
- "duration_s": 229.89,
+ "finished_at": "2026-12-21T06:01:33Z",
+ "duration_s": 259.35,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 2943,
-  "bytes": 3935314,
-  "window_start": "2026-12-20T23:43:47Z",
-  "window_end": "2026-12-20T23:45:46Z"
+  "events": 3401,
+  "bytes": 4482620,
+  "window_start": "2026-12-21T05:57:14Z",
+  "window_end": "2026-12-21T05:59:14Z"
  },
  "partitions": [
-  "2026-12-20T23"
+  "2026-12-21T05"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-20T23:43:47Z",
-   "duration_s": 120.05,
+   "started_at": "2026-12-21T05:57:14Z",
+   "duration_s": 120.02,
    "rows_in": null,
-   "rows_out": 2943,
+   "rows_out": 3401,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-20T23:45:47Z",
-   "duration_s": 10.61,
-   "rows_in": 2943,
-   "rows_out": 2943,
+   "started_at": "2026-12-21T05:59:14Z",
+   "duration_s": 13.06,
+   "rows_in": 3401,
+   "rows_out": 3401,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-20T23"
+     "2026-12-21T05"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-20T23:45:57Z",
+   "started_at": "2026-12-21T05:59:27Z",
    "duration_s": 0.18,
-   "rows_in": 2943,
+   "rows_in": 3401,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-20T23:45:57Z",
-   "duration_s": 7.01,
-   "rows_in": 2943,
-   "rows_out": 2943,
+   "started_at": "2026-12-21T05:59:27Z",
+   "duration_s": 9.0,
+   "rows_in": 3401,
+   "rows_out": 3401,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-20T23:46:04Z",
-   "duration_s": 10.74,
-   "rows_in": 2943,
-   "rows_out": 83,
+   "started_at": "2026-12-21T05:59:36Z",
+   "duration_s": 10.57,
+   "rows_in": 3401,
+   "rows_out": 86,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 72,
+     "gold.edits_per_wiki_hour": 75,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-20T23:46:15Z",
-   "duration_s": 3.07,
+   "started_at": "2026-12-21T05:59:47Z",
+   "duration_s": 3.45,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-20T23:46:18Z",
-   "duration_s": 78.24,
+   "started_at": "2026-12-21T05:59:50Z",
+   "duration_s": 103.06,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 9271,
+    "rows_deleted": 6614,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 2943,
-  "bronze": 2943,
-  "silver": 2943,
+  "landed": 3401,
+  "bronze": 3401,
+  "silver": 3401,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "20baaaa3-2108-432d-9215-0ecc56e1c7e9",
-   "event_ts": "2026-12-20T23:45:22.546000Z",
-   "wiki": "hywiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u053f\u0561\u057f\u0565\u0563\u0578\u0580\u056b\u0561:Articles which use infobox templates with no data rows",
-   "is_bot": false,
+   "event_id": "bcdc9549-909b-4b9a-9d44-c6dce1433e45",
+   "event_ts": "2026-12-21T05:58:03.556000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "slida\u00fe",
+   "is_bot": true,
    "length_old": null,
-   "length_new": null
+   "length_new": 193
   },
   {
-   "event_id": "b629526f-39e8-478f-a164-d2dd0810054c",
-   "event_ts": "2026-12-20T23:45:01.407000Z",
+   "event_id": "d1453bf9-3572-49ba-bc61-a2bab4284678",
+   "event_ts": "2026-12-21T05:58:22.708000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Quelle & Meyer Leipzig - Wissenschaft & Bildung - S. 15.jpg",
+   "title": "File:Scirpoides holoschoenus sl5.jpg",
    "is_bot": true,
-   "length_old": 2537,
-   "length_new": 4564
+   "length_old": 6874,
+   "length_new": 8897
   },
   {
-   "event_id": "a60ae327-bd92-43d1-9844-11e6bc7bc934",
-   "event_ts": "2026-12-20T23:45:36.302000Z",
+   "event_id": "248c0f06-7c2c-4d83-a7b6-2e29ee0513e9",
+   "event_ts": "2026-12-21T05:57:40.252000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Saint Michael Church, Ngawha",
-   "is_bot": false,
+   "title": "Category:ISS Expedition 73 Crew Earth Observations (dump)",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "67ad25d6-dfea-4b59-ae60-ae558c1a3ace",
-   "event_ts": "2026-12-20T23:43:51.959000Z",
+   "event_id": "c3a372f8-915c-4b6c-844b-0be064a4bdc5",
+   "event_ts": "2026-12-21T05:57:52.653000Z",
    "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "5faf49dd-97b9-4ad5-b477-c965d357c6a8",
+   "event_ts": "2026-12-21T05:58:51.739000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "81422ac3-648f-436e-b68b-bcdbeda71dfd",
+   "event_ts": "2026-12-21T05:58:58.296000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Norderney, Weststrand -- 2018 -- 1075.jpg",
+   "is_bot": true,
+   "length_old": 31909,
+   "length_new": 32322
+  },
+  {
+   "event_id": "d861830b-b6d9-40b5-ade3-b2f2d7fa76b8",
+   "event_ts": "2026-12-21T05:57:37.151000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Endrik'anarana amin'ny teny let\u00f4na",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d5921ca7-4d1d-4dab-b1ee-291e9a775506",
+   "event_ts": "2026-12-21T05:59:01.623000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q960113",
+   "is_bot": false,
+   "length_old": 19528,
+   "length_new": 19637
+  },
+  {
+   "event_id": "085ebb97-7e1b-4246-88b2-b654ce0d053b",
+   "event_ts": "2026-12-21T05:58:44.151000Z",
+   "wiki": "azwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Firdovsi Umudov",
+   "is_bot": false,
+   "length_old": 9051,
+   "length_new": 9121
+  },
+  {
+   "event_id": "7d944967-e48d-4418-9796-aa7c9b8e254c",
+   "event_ts": "2026-12-21T05:58:25.926000Z",
+   "wiki": "zhwikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:\u672a\u6821\u5bf9",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "547f5619-867f-4e43-9c78-343dfe46523c",
+   "event_ts": "2026-12-21T05:57:30.775000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "cae301c6-2112-416f-9d21-49590b9cbc03",
+   "event_ts": "2026-12-21T05:57:43.268000Z",
+   "wiki": "enwiki",
    "change_type": "log",
    "namespace": 2,
-   "title": "User:Thoughtfortheday",
+   "title": "User:Pterygoidss",
    "is_bot": false,
    "length_old": null,
    "length_new": null
-  },
-  {
-   "event_id": "ac5101fc-01f6-4f7a-9ae4-6a0e26ac1999",
-   "event_ts": "2026-12-20T23:44:43.393000Z",
-   "wiki": "huwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kateg\u00f3ria:Minden sz\u00f3cikk halott k\u00fcls\u0151 hivatkoz\u00e1sokkal",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "43396d4f-f2b6-468f-81c6-5393ca2b2ead",
-   "event_ts": "2026-12-20T23:43:59.115000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Duque de Caxias",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "77e087c4-8135-4bbc-8143-6b71ee65fc8f",
-   "event_ts": "2026-12-20T23:43:53.704000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Creative Commons CC0 1.0 Universal Public Domain Dedication missing SDC copyright license",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "ac35c278-155a-42d9-9b77-347ead80385f",
-   "event_ts": "2026-12-20T23:44:00.287000Z",
-   "wiki": "ruwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u0421\u043b\u043e\u0432\u0430 \u0438\u0437 5 \u0431\u0443\u043a\u0432/prs",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "66956e76-6e73-4c32-b201-90cc514b83eb",
-   "event_ts": "2026-12-20T23:44:48.515000Z",
-   "wiki": "itwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Cher Ndour",
-   "is_bot": false,
-   "length_old": 23326,
-   "length_new": 23327
-  },
-  {
-   "event_id": "c16e31ec-909a-4874-bf93-8bfbc7efe935",
-   "event_ts": "2026-12-20T23:44:30.753000Z",
-   "wiki": "nowiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:Spirer 2026-12",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "68c3424b-8cfe-43e8-8d81-7c5538de7777",
-   "event_ts": "2026-12-20T23:44:08.846000Z",
-   "wiki": "hewiki",
-   "change_type": "log",
-   "namespace": 0,
-   "title": "\u05e4\u05e8\u05d9\u05d3\u05e8\u05d9\u05da \u05e4\u05d5\u05df \u05d1\u05e7-\u05e8\u05d6'\u05d9\u05e7\u05d5\u05d1\u05e1\u05e7\u05d9",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9bef3f0d-5e9b-446a-954e-8fb382d669ab",
-   "event_ts": "2026-12-20T23:45:12.033000Z",
-   "wiki": "arwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0634\u0639\u0645",
-   "is_bot": false,
-   "length_old": 11202,
-   "length_new": 11204
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 2943,
+   "observed": 3401,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 2943,
-    "silver": 2943,
+    "bronze": 3401,
+    "silver": 3401,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 1731,
-    "gold_edits": 1731
+    "silver_edits": 1723,
+    "gold_edits": 1723
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 1731,
-  "bot_share": 0.5436,
+  "edits": 1723,
+  "bot_share": 0.5131,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 733
-   },
-   {
-    "wiki": "enwiki",
-    "edits": 260
+    "edits": 825
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 220
+    "edits": 214
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 153
    },
    {
     "wiki": "trwiktionary",
-    "edits": 92
+    "edits": 98
    },
    {
-    "wiki": "frwiki",
-    "edits": 45
+    "wiki": "trwiki",
+    "edits": 60
    }
   ],
   "top_pages": [
    {
-    "wiki": "enwiki",
-    "title": "User:ZackBot/DepReport/Review",
-    "edits": 28
+    "wiki": "kawiki",
+    "title": "1986 \u10ec\u10d4\u10da\u10d8 \u10e9\u10d8\u10da\u10d4\u10e8\u10d8",
+    "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q109007822",
-    "edits": 12
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142849534",
+    "title": "Q142851041",
     "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142849532",
+    "title": "Q56072502",
+    "edits": 6
+   },
+   {
+    "wiki": "enwiki",
+    "title": "Roman Mints",
     "edits": 5
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:25 Jahre KMA 20261217 Tortenanschnitt Brandner - Erlinger.jpg",
-    "edits": 4
+    "wiki": "ptwiki",
+    "title": "Haakon VIII da Noruega",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 54678,
-  "silver.recentchange": 54678,
+  "bronze.recentchange": 54811,
+  "silver.recentchange": 54811,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1226,
+  "gold.edits_per_wiki_hour": 1234,
   "gold.bot_share_hour": 15,
   "gold.top_pages_hour": 150,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50696302392"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50739035327"
  },
  "schema_version": 1
 }
