@@ -1,52 +1,52 @@
 {
- "run_id": "20261221T155228Z",
+ "run_id": "20261221T230903Z",
  "trigger": "schedule",
- "started_at": "2026-12-21T15:52:28Z",
+ "started_at": "2026-12-21T23:09:03Z",
  "status": "passed",
- "finished_at": "2026-12-21T15:56:50Z",
- "duration_s": 262.5,
+ "finished_at": "2026-12-21T23:13:25Z",
+ "duration_s": 261.57,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.1,
-  "events": 5171,
-  "bytes": 6654857,
-  "window_start": "2026-12-21T15:52:28Z",
-  "window_end": "2026-12-21T15:54:27Z"
+  "sample_seconds": 120.2,
+  "events": 4394,
+  "bytes": 5972003,
+  "window_start": "2026-12-21T23:09:03Z",
+  "window_end": "2026-12-21T23:11:03Z"
  },
  "partitions": [
-  "2026-12-21T15"
+  "2026-12-21T23"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-21T15:52:28Z",
-   "duration_s": 120.1,
+   "started_at": "2026-12-21T23:09:03Z",
+   "duration_s": 120.17,
    "rows_in": null,
-   "rows_out": 5171,
+   "rows_out": 4394,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-21T15:54:28Z",
-   "duration_s": 14.08,
-   "rows_in": 5171,
-   "rows_out": 5171,
+   "started_at": "2026-12-21T23:11:03Z",
+   "duration_s": 12.06,
+   "rows_in": 4394,
+   "rows_out": 4394,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-21T15"
+     "2026-12-21T23"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-21T15:54:42Z",
-   "duration_s": 0.36,
-   "rows_in": 5171,
+   "started_at": "2026-12-21T23:11:15Z",
+   "duration_s": 0.24,
+   "rows_in": 4394,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-21T15:54:42Z",
-   "duration_s": 9.9,
-   "rows_in": 5171,
-   "rows_out": 5171,
+   "started_at": "2026-12-21T23:11:15Z",
+   "duration_s": 8.75,
+   "rows_in": 4394,
+   "rows_out": 4394,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-21T15:54:52Z",
-   "duration_s": 11.8,
-   "rows_in": 5171,
-   "rows_out": 115,
+   "started_at": "2026-12-21T23:11:24Z",
+   "duration_s": 10.38,
+   "rows_in": 4394,
+   "rows_out": 102,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 104,
+     "gold.edits_per_wiki_hour": 91,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-21T15:55:04Z",
-   "duration_s": 3.48,
+   "started_at": "2026-12-21T23:11:35Z",
+   "duration_s": 3.28,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-21T15:55:08Z",
-   "duration_s": 102.77,
+   "started_at": "2026-12-21T23:11:38Z",
+   "duration_s": 106.67,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 14639,
+    "rows_deleted": 15951,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 5171,
-  "bronze": 5171,
-  "silver": 5171,
+  "landed": 4394,
+  "bronze": 4394,
+  "silver": 4394,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "a912b2b4-1883-4bdf-922f-7954052f8803",
-   "event_ts": "2026-12-21T15:54:10.255000Z",
+   "event_id": "01acef33-faae-47a1-8195-4ffc39383be1",
+   "event_ts": "2026-12-21T23:09:48.451000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Onbescheiden - Henriette Ronner-Knip - Koninklijk Museum voor Schone Kunsten Antwerpen - 1.jpg",
-   "is_bot": true,
-   "length_old": 5257,
-   "length_new": 7284
+   "title": "File:Participation of Teresa Ribera, and Dan J\u00f8rgensen, in the launch of the Pan-European Investment Platform on Affordable & Sustainable Housing (P-071135-00-18).jpg",
+   "is_bot": false,
+   "length_old": 8160,
+   "length_new": 8105
   },
   {
-   "event_id": "30b206a8-9cac-4cfb-b981-b1ba41f9fa46",
-   "event_ts": "2026-12-21T15:53:41.950000Z",
-   "wiki": "lvwiki",
+   "event_id": "3a7579a2-56ed-4cdd-b7a7-076dad88c706",
+   "event_ts": "2026-12-21T23:10:25.453000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Kategorija:Serbijas pils\u0113tas",
-   "is_bot": false,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "b09744ec-93d4-4def-b14f-ea4227e9c667",
-   "event_ts": "2026-12-21T15:53:18.607000Z",
-   "wiki": "tumwiki",
+   "event_id": "dc79878a-75ee-4d3b-8888-27f5ee923d77",
+   "event_ts": "2026-12-21T23:10:06.093000Z",
+   "wiki": "ruwiki",
+   "change_type": "new",
+   "namespace": 3,
+   "title": "\u041e\u0431\u0441\u0443\u0436\u0434\u0435\u043d\u0438\u0435 \u0443\u0447\u0430\u0441\u0442\u043d\u0438\u043a\u0430:Herson17",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 166
+  },
+  {
+   "event_id": "54b114c5-b870-490a-9c71-be22eee130f0",
+   "event_ts": "2026-12-21T23:09:52.042000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Chitawutawu, Phalombe",
+   "title": "Q27454253",
    "is_bot": false,
-   "length_old": 396,
-   "length_new": 393
+   "length_old": 35624,
+   "length_new": 35213
   },
   {
-   "event_id": "fdd5dd9c-c74d-44e7-826c-38c90efc6162",
-   "event_ts": "2026-12-21T15:52:32.882000Z",
-   "wiki": "swwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Jamii:Wanawake wa Marekani",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "fa9e9adc-3fa6-4377-8b1f-1654e29f9299",
-   "event_ts": "2026-12-21T15:53:28.632000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Ngondo",
+   "event_id": "3f3edf91-ceec-4b78-93ce-8d2d64c57005",
+   "event_ts": "2026-12-21T23:10:08.834000Z",
+   "wiki": "tgwiki",
+   "change_type": "new",
+   "namespace": 10,
+   "title": "\u0428\u0430\u0431\u043b\u043e\u043d:Country data \u041a\u0430\u043d\u0442\u043e\u043d\u0438 \u041b\u044e\u0441\u0435\u0440\u043d",
    "is_bot": false,
    "length_old": null,
-   "length_new": null
+   "length_new": 86
   },
   {
-   "event_id": "5ff23b25-08c3-4fa4-9d26-b3facf9c2441",
-   "event_ts": "2026-12-21T15:53:07.885000Z",
+   "event_id": "fcb9f694-1624-49b5-b67e-3e34ae90b5ab",
+   "event_ts": "2026-12-21T23:10:57.704000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Vajdahunyad utca 4., 2017 J\u00f3zsefv\u00e1ros (4).jpg",
+   "title": "File:Q78795676.jpg",
    "is_bot": true,
-   "length_old": 5862,
-   "length_new": 7885
+   "length_old": 6775,
+   "length_new": 8798
   },
   {
-   "event_id": "521d352c-8562-4a54-8709-218fba7e0ddb",
-   "event_ts": "2026-12-21T15:52:34.832000Z",
-   "wiki": "commonswiki",
+   "event_id": "0f939406-e11f-40be-b07a-4c69194be773",
+   "event_ts": "2026-12-21T23:10:26.782000Z",
+   "wiki": "ptwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Files from Gallica",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "58da6d77-7154-4d34-aeec-8a7fb20064cd",
-   "event_ts": "2026-12-21T15:53:53.856000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Files from Gallica",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "15e6a06c-cbf6-45b6-8c21-ae1ab82906f6",
-   "event_ts": "2026-12-21T15:53:29.038000Z",
-   "wiki": "metawiki",
-   "change_type": "log",
-   "namespace": 2,
-   "title": "User:103.217.109.202",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "0a928e94-9664-4a0f-8dec-7e38f6c10574",
-   "event_ts": "2026-12-21T15:54:08.026000Z",
-   "wiki": "nlwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categorie:Woorden met boekreferenties",
+   "title": "Categoria:!Esbo\u00e7os maiores que 1000 bytes",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "2c525b90-ec61-4c31-9f3d-529cc903b1cc",
-   "event_ts": "2026-12-21T15:53:24.454000Z",
-   "wiki": "enwiki",
+   "event_id": "e1894751-6690-43d0-9548-6705e1da1375",
+   "event_ts": "2026-12-21T23:10:54.505000Z",
+   "wiki": "hywiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:New York University alumni",
+   "title": "\u053f\u0561\u057f\u0565\u0563\u0578\u0580\u056b\u0561:CS1 \u056c\u0561\u057f\u057e\u056b\u0565\u0580\u0565\u0576 \u0561\u0572\u0562\u0575\u0578\u0582\u0580\u0576\u0565\u0580\u0578\u057e \u0567\u057b\u0565\u0580 (lv)",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "ceee54d2-b05e-4a73-a985-083a4eef18a1",
-   "event_ts": "2026-12-21T15:52:54.318000Z",
+   "event_id": "c12eb040-894c-4834-8b75-498689e8b436",
+   "event_ts": "2026-12-21T23:09:05.975000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:USMC-07742.jpg",
+   "title": "File:LGBT pride flag raising at Christopher Park 2026-02-12 143.jpg",
    "is_bot": true,
-   "length_old": 4229,
-   "length_new": 6253
+   "length_old": 7779,
+   "length_new": 9806
+  },
+  {
+   "event_id": "0dfc19ae-5200-4259-b501-8a61e0938a1a",
+   "event_ts": "2026-12-21T23:09:50.191000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q136095228",
+   "is_bot": false,
+   "length_old": 16063,
+   "length_new": 17555
+  },
+  {
+   "event_id": "d7c6b236-8b0f-40ec-a136-0ba7f11e9008",
+   "event_ts": "2026-12-21T23:09:10.728000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:arabo",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ab714c46-c287-4e91-8092-3e0d95a084f6",
+   "event_ts": "2026-12-21T23:10:01.013000Z",
+   "wiki": "tgwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0413\u0443\u0440\u04ef\u04b3:\u04b2\u0430\u043c\u0430\u0438 \u0448\u0430\u0431\u043b\u043e\u043d\u04b3\u043e\u0438 \u043c\u0430\u044a\u043b\u0443\u043c\u043e\u0442\u0438 \u0434\u0430\u0432\u043b\u0430\u0442",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 5171,
+   "observed": 4394,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 5171,
-    "silver": 5171,
+    "bronze": 4394,
+    "silver": 4394,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2606,
-    "gold_edits": 2606
+    "silver_edits": 2382,
+    "gold_edits": 2382
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2606,
-  "bot_share": 0.3891,
+  "edits": 2382,
+  "bot_share": 0.385,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 1242
-   },
-   {
-    "wiki": "enwiki",
-    "edits": 273
+    "edits": 950
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 266
+    "edits": 497
    },
    {
-    "wiki": "enwiktionary",
-    "edits": 98
+    "wiki": "enwiki",
+    "edits": 247
+   },
+   {
+    "wiki": "tgwiki",
+    "edits": 173
    },
    {
     "wiki": "trwiktionary",
-    "edits": 80
+    "edits": 54
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Wikidata:SPARQL tutorial/pl",
-    "edits": 21
+    "title": "Q142350929",
+    "edits": 12
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142856785",
-    "edits": 10
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:Michalovce15Slovakia31.JPG",
-    "edits": 7
+    "title": "Q142864221",
+    "edits": 8
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142856769",
+    "title": "Q142864220",
     "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142856790",
+    "title": "Q142864240",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q7517613",
     "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 52757,
-  "silver.recentchange": 52757,
+  "bronze.recentchange": 49270,
+  "silver.recentchange": 49270,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1171,
-  "gold.bot_share_hour": 14,
-  "gold.top_pages_hour": 140,
+  "gold.edits_per_wiki_hour": 1095,
+  "gold.bot_share_hour": 13,
+  "gold.top_pages_hour": 130,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50838928361"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/50921773237"
  },
  "schema_version": 1
 }
