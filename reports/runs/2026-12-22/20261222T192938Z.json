@@ -1,0 +1,410 @@
+{
+ "run_id": "20261222T192938Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-22T19:29:38Z",
+ "status": "passed",
+ "finished_at": "2026-12-22T19:34:00Z",
+ "duration_s": 262.48,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 5293,
+  "bytes": 7036017,
+  "window_start": "2026-12-22T19:29:38Z",
+  "window_end": "2026-12-22T19:31:38Z"
+ },
+ "partitions": [
+  "2026-12-22T19"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-22T19:29:38Z",
+   "duration_s": 120.02,
+   "rows_in": null,
+   "rows_out": 5293,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-22T19:31:38Z",
+   "duration_s": 13.41,
+   "rows_in": 5293,
+   "rows_out": 5293,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-22T19"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-22T19:31:51Z",
+   "duration_s": 0.34,
+   "rows_in": 5293,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-22T19:31:52Z",
+   "duration_s": 9.99,
+   "rows_in": 5293,
+   "rows_out": 5293,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-22T19:32:02Z",
+   "duration_s": 11.45,
+   "rows_in": 5293,
+   "rows_out": 101,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 90,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-22T19:32:13Z",
+   "duration_s": 3.81,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-22T19:32:17Z",
+   "duration_s": 103.44,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 6182,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5293,
+  "bronze": 5293,
+  "silver": 5293,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "f1628f93-aecf-4de4-9585-3008ce9baa8f",
+   "event_ts": "2026-12-22T19:31:07.499000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q3453051",
+   "is_bot": false,
+   "length_old": 7208,
+   "length_new": 8098
+  },
+  {
+   "event_id": "ea3ac4c9-e817-48cd-8c69-f09fbf442f0b",
+   "event_ts": "2026-12-22T19:30:36.196000Z",
+   "wiki": "kuwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategor\u00ee:Madey\u00ean bi dar\u00ean et\u00eemolojiy\u00ea",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "52c3ac8f-31ce-47b6-9606-dd9ef1e85e2f",
+   "event_ts": "2026-12-22T19:30:38.253000Z",
+   "wiki": "fawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0647\u0634\u062a\u200c\u0628\u0646\u062f\u06cc \u062f\u0648",
+   "is_bot": true,
+   "length_old": 1797,
+   "length_new": 1821
+  },
+  {
+   "event_id": "bf1ca021-e68e-459e-938e-a838c5c93cc3",
+   "event_ts": "2026-12-22T19:30:18.871000Z",
+   "wiki": "dewiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "Benutzer:Skranon/Adiabatische Quantenberechnung",
+   "is_bot": false,
+   "length_old": 11881,
+   "length_new": 11892
+  },
+  {
+   "event_id": "aac08f5a-0a03-4350-bd17-1de1b82c0f16",
+   "event_ts": "2026-12-22T19:31:08.444000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:ISS photographs taken on 2025-09-01",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "2d12a8f1-c08e-4578-bd7a-b5f2bc2b51a4",
+   "event_ts": "2026-12-22T19:30:50.607000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q49526930",
+   "is_bot": false,
+   "length_old": 8880,
+   "length_new": 9098
+  },
+  {
+   "event_id": "87e368e6-e5f2-46ba-ba8e-25e3d1ad60f7",
+   "event_ts": "2026-12-22T19:31:08.868000Z",
+   "wiki": "kuwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategor\u00ee:R\u00fbpel\u00ean bi et\u00eemon\u00ea",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d861be76-1de9-4986-99c5-85e30156eaf9",
+   "event_ts": "2026-12-22T19:29:40.035000Z",
+   "wiki": "trwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategori:T\u00fcrk\u00e7e IPA okunu\u015fu olan s\u00f6zc\u00fckler",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "0686ac24-5274-459b-a199-9605e6fad172",
+   "event_ts": "2026-12-22T19:30:41.334000Z",
+   "wiki": "kuwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategor\u00ee:Madey\u00ean bi referansa et\u00eemoneke nehey\u00ee bi kurmanc\u00ee",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "4359becd-a377-42ee-917f-6e7c1ce1fcae",
+   "event_ts": "2026-12-22T19:29:46.567000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Passe-tems par Victor Adam, Mus\u00e9e Carnavalet",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f338197e-a0ac-4591-9806-c91698337fea",
+   "event_ts": "2026-12-22T19:30:44.510000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Nymphalidae of Brazil",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b8234f59-a011-4b57-a7a8-2e2e7b2f6323",
+   "event_ts": "2026-12-22T19:30:01.129000Z",
+   "wiki": "hewiki",
+   "change_type": "edit",
+   "namespace": 4,
+   "title": "\u05d5\u05d9\u05e7\u05d9\u05e4\u05d3\u05d9\u05d4:\u05d1\u05d5\u05d8/\u05d1\u05d5\u05d8 \u05e9\u05e0\u05d9\u05dd/1133/\u05e0\u05d5\u05dc\u05d3\u05d5",
+   "is_bot": true,
+   "length_old": 532,
+   "length_new": 532
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5293,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5293,
+    "silver": 5293,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2673,
+    "gold_edits": 2673
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2673,
+  "bot_share": 0.4486,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 1128
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 444
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 273
+   },
+   {
+    "wiki": "hewiki",
+    "edits": 168
+   },
+   {
+    "wiki": "dewiki",
+    "edits": 86
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q114353515",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142879812",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142879641",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142879825",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q58402590",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 52427,
+  "silver.recentchange": 52427,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 1091,
+  "gold.bot_share_hour": 13,
+  "gold.top_pages_hour": 130,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51149315647"
+ },
+ "schema_version": 1
+}
