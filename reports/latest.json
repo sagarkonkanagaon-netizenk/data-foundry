@@ -1,52 +1,52 @@
 {
- "run_id": "20261223T072526Z",
+ "run_id": "20261223T155323Z",
  "trigger": "schedule",
- "started_at": "2026-12-23T07:25:26Z",
+ "started_at": "2026-12-23T15:53:23Z",
  "status": "passed",
- "finished_at": "2026-12-23T07:29:44Z",
- "duration_s": 257.48,
+ "finished_at": "2026-12-23T15:56:49Z",
+ "duration_s": 206.01,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.1,
-  "events": 4151,
-  "bytes": 5396454,
-  "window_start": "2026-12-23T07:25:26Z",
-  "window_end": "2026-12-23T07:27:26Z"
+  "sample_seconds": 120.0,
+  "events": 5027,
+  "bytes": 6947221,
+  "window_start": "2026-12-23T15:53:24Z",
+  "window_end": "2026-12-23T15:55:23Z"
  },
  "partitions": [
-  "2026-12-23T07"
+  "2026-12-23T15"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-23T07:25:26Z",
-   "duration_s": 120.15,
+   "started_at": "2026-12-23T15:53:23Z",
+   "duration_s": 120.01,
    "rows_in": null,
-   "rows_out": 4151,
+   "rows_out": 5027,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-23T07:27:26Z",
-   "duration_s": 13.03,
-   "rows_in": 4151,
-   "rows_out": 4151,
+   "started_at": "2026-12-23T15:55:23Z",
+   "duration_s": 8.36,
+   "rows_in": 5027,
+   "rows_out": 5027,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-23T07"
+     "2026-12-23T15"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-23T07:27:39Z",
-   "duration_s": 0.26,
-   "rows_in": 4151,
+   "started_at": "2026-12-23T15:55:32Z",
+   "duration_s": 0.12,
+   "rows_in": 5027,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-23T07:27:40Z",
-   "duration_s": 8.95,
-   "rows_in": 4151,
-   "rows_out": 4151,
+   "started_at": "2026-12-23T15:55:32Z",
+   "duration_s": 6.13,
+   "rows_in": 5027,
+   "rows_out": 5027,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-23T07:27:49Z",
-   "duration_s": 10.68,
-   "rows_in": 4151,
-   "rows_out": 103,
+   "started_at": "2026-12-23T15:55:38Z",
+   "duration_s": 7.39,
+   "rows_in": 5027,
+   "rows_out": 96,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 92,
+     "gold.edits_per_wiki_hour": 85,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-23T07:27:59Z",
-   "duration_s": 3.4,
+   "started_at": "2026-12-23T15:55:45Z",
+   "duration_s": 2.58,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-23T07:28:03Z",
-   "duration_s": 101.02,
+   "started_at": "2026-12-23T15:55:48Z",
+   "duration_s": 61.41,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 5745,
+    "rows_deleted": 6509,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4151,
-  "bronze": 4151,
-  "silver": 4151,
+  "landed": 5027,
+  "bronze": 5027,
+  "silver": 5027,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "c61c9ac4-aed6-4b95-bb8e-32f3650d051f",
-   "event_ts": "2026-12-23T07:25:53.326000Z",
+   "event_id": "065c57af-a465-49fd-a8f7-e55927d86a3d",
+   "event_ts": "2026-12-23T15:55:01.061000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q127883797",
-   "is_bot": false,
-   "length_old": 15713,
-   "length_new": 15793
+   "title": "Q20041122",
+   "is_bot": true,
+   "length_old": 13704,
+   "length_new": 13785
   },
   {
-   "event_id": "e4c4476f-3596-4b35-bb26-7b4de165e1a7",
-   "event_ts": "2026-12-23T07:25:40.701000Z",
-   "wiki": "fawiki",
+   "event_id": "23f9fa3f-b603-454a-9156-31e6b9377229",
+   "event_ts": "2026-12-23T15:54:59.014000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:\u0631\u0648\u0636\u0629 \u0627\u0644\u0627\u0628\u0631\u0627\u0631. Trait\u00e9 d'histoire g\u00e9n\u00e9rale du monde musulman, par Kara \u010celebizade \u02bfAbd el-\u02bfAziz Hosam ad-Din, qui fut successivement kadi de la Mecque et de Constantinople, et, apr\u00e8s... - btv1b100821614 (149 of 449).jpg",
+   "is_bot": true,
+   "length_old": 2786,
+   "length_new": 2782
+  },
+  {
+   "event_id": "da352d69-5a6f-41f2-9bf5-f646e4a093d8",
+   "event_ts": "2026-12-23T15:53:41.734000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Chidsley 1932 Sir Humphrey Gilbert, Elizabeth's Racketeer.djvu",
+   "is_bot": false,
+   "length_old": 1489,
+   "length_new": 1502
+  },
+  {
+   "event_id": "169c2417-5827-43bf-a700-1203a695ea22",
+   "event_ts": "2026-12-23T15:54:42.189000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u0631\u062f\u0647:\u0645\u0642\u0627\u0644\u0647\u200c\u0647\u0627\u06cc \u062e\u0631\u062f \u0631\u0648\u0633\u062a\u0627\u0647\u0627",
+   "title": "Category:Files from Gallica",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "99db67f6-2669-4e41-8a8e-1a0da3e4511f",
-   "event_ts": "2026-12-23T07:26:48.024000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Val Morteratsch",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "6730240f-9509-4859-be9e-4f100f34e22e",
-   "event_ts": "2026-12-23T07:26:40.102000Z",
+   "event_id": "6d34720a-d724-4170-8a01-2e2e0c0e3091",
+   "event_ts": "2026-12-23T15:53:53.541000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q142886072",
+   "title": "Q14872311",
    "is_bot": false,
-   "length_old": 5339,
-   "length_new": 5705
+   "length_old": 13230,
+   "length_new": 13577
   },
   {
-   "event_id": "704f5a72-e7c0-4ad7-b759-676835c108ac",
-   "event_ts": "2026-12-23T07:25:52.624000Z",
-   "wiki": "commonswiki",
+   "event_id": "663f4cc9-fe27-4527-86a5-cc65efebf70a",
+   "event_ts": "2026-12-23T15:54:11.048000Z",
+   "wiki": "nlwiki",
    "change_type": "edit",
-   "namespace": 6,
-   "title": "File:\uad6d\ud68c\ud68c\uc758\ub85d 5\ub300 38\ud68c \ubbfc\uc758\uc6d0 36\ucc28 \uad6d\ud68c\ubcf8\ud68c\uc758.pdf",
-   "is_bot": false,
-   "length_old": 529,
-   "length_new": 792
+   "namespace": 0,
+   "title": "William H. Forney",
+   "is_bot": true,
+   "length_old": 7809,
+   "length_new": 7811
   },
   {
-   "event_id": "06480ccd-3875-45b0-b99d-db6744e00668",
-   "event_ts": "2026-12-23T07:25:57.605000Z",
-   "wiki": "lvwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategorija:Nepabeigti raksti par It\u0101liju",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "7c468273-0c76-498b-9ea3-26314a9af0d1",
-   "event_ts": "2026-12-23T07:25:54.649000Z",
-   "wiki": "ruwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u041a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f:\u041d\u0443\u0436\u043d\u0430 \u0438\u043b\u043b\u044e\u0441\u0442\u0440\u0430\u0446\u0438\u044f",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "f7a310ed-0f89-42f0-96bf-3ff48b8f7c07",
-   "event_ts": "2026-12-23T07:26:53.274000Z",
-   "wiki": "trwiktionary",
+   "event_id": "81df60b3-e5d1-486a-8811-5d3c11f0d1b2",
+   "event_ts": "2026-12-23T15:54:08.274000Z",
+   "wiki": "plwikisource",
    "change_type": "new",
-   "namespace": 0,
-   "title": "tenzil ettik",
+   "namespace": 100,
+   "title": "Strona:Wac\u0142aw G\u0105siorowski - Ksi\u0119\u017cna \u0141owicka T. 1.pdf/79",
    "is_bot": false,
    "length_old": null,
-   "length_new": 104
+   "length_new": 1778
   },
   {
-   "event_id": "222d3292-e7fd-4e4f-9d15-21b699c58d6b",
-   "event_ts": "2026-12-23T07:26:45.515000Z",
+   "event_id": "d18105e9-5d30-48fd-9426-990759b79771",
+   "event_ts": "2026-12-23T15:54:02.030000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q646146",
+   "title": "Q200409",
    "is_bot": true,
-   "length_old": 143675,
-   "length_new": 148345
+   "length_old": 38230,
+   "length_new": 38309
   },
   {
-   "event_id": "82af6d25-a925-447b-a024-5bcc9e042806",
-   "event_ts": "2026-12-23T07:26:53.553000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:\u00c9n\u00e9ide de Virgile. - btv1b9068358p (01 of 83).jpg",
-   "is_bot": true,
-   "length_old": 1173,
-   "length_new": 1169
-  },
-  {
-   "event_id": "f43d60c8-6da2-4176-aa95-267cdc268eba",
-   "event_ts": "2026-12-23T07:25:52.877000Z",
-   "wiki": "lvwiki",
+   "event_id": "1692333c-11fc-4d85-8d24-411a5cf1bf7f",
+   "event_ts": "2026-12-23T15:54:49.388000Z",
+   "wiki": "kowikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Kategorija:Raksti ar tuk\u0161u \u0101r\u0113jo sai\u0161u veidni",
-   "is_bot": false,
+   "title": "\ubd84\ub958:\uad50\uc815 \uc548 \ub428",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "cc27e055-c3e3-4ed2-b866-3a7fd056a612",
-   "event_ts": "2026-12-23T07:25:53.045000Z",
+   "event_id": "cfe01954-585f-49a6-8dd5-26352b8af1d1",
+   "event_ts": "2026-12-23T15:53:29.516000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q29575114",
+   "is_bot": true,
+   "length_old": 34709,
+   "length_new": 36998
+  },
+  {
+   "event_id": "c957a4a6-2cc3-42e2-8ef7-1f2d08a734d5",
+   "event_ts": "2026-12-23T15:53:58.633000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:\u0158\u00ed\u010dany u Brna-kostel.JPG",
+   "title": "File:Nymphoides hydrophylla (13366).jpg",
    "is_bot": true,
-   "length_old": 6823,
-   "length_new": 8846
+   "length_old": 6459,
+   "length_new": 8486
+  },
+  {
+   "event_id": "1b87b2fa-71e8-4c59-a17c-6a637dcb53a0",
+   "event_ts": "2026-12-23T15:54:18.952000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q8254971",
+   "is_bot": false,
+   "length_old": 25251,
+   "length_new": 25372
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4151,
+   "observed": 5027,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4151,
-    "silver": 4151,
+    "bronze": 5027,
+    "silver": 5027,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2408,
-    "gold_edits": 2408
+    "silver_edits": 3088,
+    "gold_edits": 3088
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2408,
-  "bot_share": 0.5158,
+  "edits": 3088,
+  "bot_share": 0.4291,
   "top_wikis": [
    {
-    "wiki": "commonswiki",
-    "edits": 895
+    "wiki": "wikidatawiki",
+    "edits": 1369
    },
    {
-    "wiki": "wikidatawiki",
-    "edits": 823
+    "wiki": "commonswiki",
+    "edits": 899
    },
    {
     "wiki": "enwiki",
-    "edits": 112
+    "edits": 185
    },
    {
-    "wiki": "lvwiki",
-    "edits": 67
+    "wiki": "kowikisource",
+    "edits": 60
    },
    {
-    "wiki": "trwiktionary",
-    "edits": 45
+    "wiki": "frwiki",
+    "edits": 50
    }
   ],
   "top_pages": [
    {
-    "wiki": "tgwiki",
-    "title": "\u0421\u0435\u043d\u0442-\u04b6\u043e\u043d\u0441",
+    "wiki": "wikidatawiki",
+    "title": "Q142901912",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q56198745",
     "edits": 8
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142886375",
+    "title": "Lexeme:L1088395",
     "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142886366",
-    "edits": 5
+    "title": "Lexeme:L1088397",
+    "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q139485436",
-    "edits": 4
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142886260",
-    "edits": 4
+    "title": "Lexeme:L1088411",
+    "edits": 6
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 49707,
-  "silver.recentchange": 49707,
+  "bronze.recentchange": 51529,
+  "silver.recentchange": 51529,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1012,
+  "gold.edits_per_wiki_hour": 1009,
   "gold.bot_share_hour": 12,
   "gold.top_pages_hour": 120,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51275621198"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51374268080"
  },
  "schema_version": 1
 }
