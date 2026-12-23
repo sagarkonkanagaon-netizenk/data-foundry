@@ -1,52 +1,52 @@
 {
- "run_id": "20261222T192938Z",
+ "run_id": "20261223T003527Z",
  "trigger": "schedule",
- "started_at": "2026-12-22T19:29:38Z",
+ "started_at": "2026-12-23T00:35:27Z",
  "status": "passed",
- "finished_at": "2026-12-22T19:34:00Z",
- "duration_s": 262.48,
+ "finished_at": "2026-12-23T00:39:28Z",
+ "duration_s": 240.9,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 5293,
-  "bytes": 7036017,
-  "window_start": "2026-12-22T19:29:38Z",
-  "window_end": "2026-12-22T19:31:38Z"
+  "events": 3645,
+  "bytes": 4861410,
+  "window_start": "2026-12-23T00:35:27Z",
+  "window_end": "2026-12-23T00:37:27Z"
  },
  "partitions": [
-  "2026-12-22T19"
+  "2026-12-23T00"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-22T19:29:38Z",
-   "duration_s": 120.02,
+   "started_at": "2026-12-23T00:35:27Z",
+   "duration_s": 120.01,
    "rows_in": null,
-   "rows_out": 5293,
+   "rows_out": 3645,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-22T19:31:38Z",
-   "duration_s": 13.41,
-   "rows_in": 5293,
-   "rows_out": 5293,
+   "started_at": "2026-12-23T00:37:27Z",
+   "duration_s": 11.19,
+   "rows_in": 3645,
+   "rows_out": 3645,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-22T19"
+     "2026-12-23T00"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-22T19:31:51Z",
-   "duration_s": 0.34,
-   "rows_in": 5293,
+   "started_at": "2026-12-23T00:37:38Z",
+   "duration_s": 0.17,
+   "rows_in": 3645,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-22T19:31:52Z",
-   "duration_s": 9.99,
-   "rows_in": 5293,
-   "rows_out": 5293,
+   "started_at": "2026-12-23T00:37:38Z",
+   "duration_s": 6.92,
+   "rows_in": 3645,
+   "rows_out": 3645,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-22T19:32:02Z",
-   "duration_s": 11.45,
-   "rows_in": 5293,
-   "rows_out": 101,
+   "started_at": "2026-12-23T00:37:45Z",
+   "duration_s": 9.13,
+   "rows_in": 3645,
+   "rows_out": 77,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 90,
+     "gold.edits_per_wiki_hour": 66,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-22T19:32:13Z",
-   "duration_s": 3.81,
+   "started_at": "2026-12-23T00:37:54Z",
+   "duration_s": 3.14,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-22T19:32:17Z",
-   "duration_s": 103.44,
+   "started_at": "2026-12-23T00:37:57Z",
+   "duration_s": 90.34,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 6182,
+    "rows_deleted": 15557,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 5293,
-  "bronze": 5293,
-  "silver": 5293,
+  "landed": 3645,
+  "bronze": 3645,
+  "silver": 3645,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "f1628f93-aecf-4de4-9585-3008ce9baa8f",
-   "event_ts": "2026-12-22T19:31:07.499000Z",
+   "event_id": "b45bd847-aa6c-458a-b829-67c319035610",
+   "event_ts": "2026-12-23T00:36:18.325000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "2026 FIBA Intercontinental Cup",
+   "is_bot": false,
+   "length_old": 17779,
+   "length_new": 17792
+  },
+  {
+   "event_id": "c796eda0-669c-45f8-b627-998a8fa78720",
+   "event_ts": "2026-12-23T00:36:29.232000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "386ec64d-7a29-41d0-ac0d-400eb51ce37e",
+   "event_ts": "2026-12-23T00:37:25.484000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Circassian genocide",
+   "is_bot": false,
+   "length_old": 187054,
+   "length_new": 187062
+  },
+  {
+   "event_id": "29209465-d4b6-40c6-b1df-37dfcb8e4ab2",
+   "event_ts": "2026-12-23T00:36:18.689000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Mapillary (osmplus org) 2026-03-28 07H28M13S583 (1448692520138307 at Zawu8AGD0T1t26vEB95jeX).jpg",
+   "is_bot": true,
+   "length_old": 6891,
+   "length_new": 8068
+  },
+  {
+   "event_id": "cce22089-9d39-467b-a668-36aab43971f5",
+   "event_ts": "2026-12-23T00:37:10.202000Z",
+   "wiki": "rowiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Jornoklov\u00ee, Zolotono\u0219a",
+   "is_bot": true,
+   "length_old": 2733,
+   "length_new": 2769
+  },
+  {
+   "event_id": "a5444621-771e-41df-847b-a186ca3e9e29",
+   "event_ts": "2026-12-23T00:35:31.083000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Rozendaal RM Rosendaalselaan 2-8.jpg",
+   "is_bot": true,
+   "length_old": 6156,
+   "length_new": 8183
+  },
+  {
+   "event_id": "a6a5f526-dbe2-454e-bb87-16d97aafd224",
+   "event_ts": "2026-12-23T00:36:16.935000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q3453051",
-   "is_bot": false,
-   "length_old": 7208,
-   "length_new": 8098
-  },
-  {
-   "event_id": "ea3ac4c9-e817-48cd-8c69-f09fbf442f0b",
-   "event_ts": "2026-12-22T19:30:36.196000Z",
-   "wiki": "kuwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategor\u00ee:Madey\u00ean bi dar\u00ean et\u00eemolojiy\u00ea",
+   "title": "Q19875972",
    "is_bot": true,
-   "length_old": null,
-   "length_new": null
+   "length_old": 11575,
+   "length_new": 11651
   },
   {
-   "event_id": "52c3ac8f-31ce-47b6-9606-dd9ef1e85e2f",
-   "event_ts": "2026-12-22T19:30:38.253000Z",
-   "wiki": "fawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "\u0647\u0634\u062a\u200c\u0628\u0646\u062f\u06cc \u062f\u0648",
-   "is_bot": true,
-   "length_old": 1797,
-   "length_new": 1821
-  },
-  {
-   "event_id": "bf1ca021-e68e-459e-938e-a838c5c93cc3",
-   "event_ts": "2026-12-22T19:30:18.871000Z",
-   "wiki": "dewiki",
-   "change_type": "edit",
-   "namespace": 2,
-   "title": "Benutzer:Skranon/Adiabatische Quantenberechnung",
-   "is_bot": false,
-   "length_old": 11881,
-   "length_new": 11892
-  },
-  {
-   "event_id": "aac08f5a-0a03-4350-bd17-1de1b82c0f16",
-   "event_ts": "2026-12-22T19:31:08.444000Z",
+   "event_id": "959f0725-d142-41df-a4d0-5cf24183e387",
+   "event_ts": "2026-12-23T00:36:35.908000Z",
    "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:ISS photographs taken on 2025-09-01",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "2d12a8f1-c08e-4578-bd7a-b5f2bc2b51a4",
-   "event_ts": "2026-12-22T19:30:50.607000Z",
-   "wiki": "wikidatawiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "Q49526930",
-   "is_bot": false,
-   "length_old": 8880,
-   "length_new": 9098
-  },
-  {
-   "event_id": "87e368e6-e5f2-46ba-ba8e-25e3d1ad60f7",
-   "event_ts": "2026-12-22T19:31:08.868000Z",
-   "wiki": "kuwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategor\u00ee:R\u00fbpel\u00ean bi et\u00eemon\u00ea",
+   "namespace": 6,
+   "title": "File:Minister Shamsur Rahman Sherif distributes wheelchairs Pabna 2016-10-15.jpg",
    "is_bot": true,
-   "length_old": null,
-   "length_new": null
+   "length_old": 1583,
+   "length_new": 1685
   },
   {
-   "event_id": "d861be76-1de9-4986-99c5-85e30156eaf9",
-   "event_ts": "2026-12-22T19:29:40.035000Z",
-   "wiki": "trwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:T\u00fcrk\u00e7e IPA okunu\u015fu olan s\u00f6zc\u00fckler",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "0686ac24-5274-459b-a199-9605e6fad172",
-   "event_ts": "2026-12-22T19:30:41.334000Z",
-   "wiki": "kuwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategor\u00ee:Madey\u00ean bi referansa et\u00eemoneke nehey\u00ee bi kurmanc\u00ee",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "4359becd-a377-42ee-917f-6e7c1ce1fcae",
-   "event_ts": "2026-12-22T19:29:46.567000Z",
+   "event_id": "f64f3f83-fd65-4ada-878f-6cfab36ebff0",
+   "event_ts": "2026-12-23T00:36:44.698000Z",
    "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Passe-tems par Victor Adam, Mus\u00e9e Carnavalet",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "f338197e-a0ac-4591-9806-c91698337fea",
-   "event_ts": "2026-12-22T19:30:44.510000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Nymphalidae of Brazil",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "b8234f59-a011-4b57-a7a8-2e2e7b2f6323",
-   "event_ts": "2026-12-22T19:30:01.129000Z",
-   "wiki": "hewiki",
    "change_type": "edit",
-   "namespace": 4,
-   "title": "\u05d5\u05d9\u05e7\u05d9\u05e4\u05d3\u05d9\u05d4:\u05d1\u05d5\u05d8/\u05d1\u05d5\u05d8 \u05e9\u05e0\u05d9\u05dd/1133/\u05e0\u05d5\u05dc\u05d3\u05d5",
+   "namespace": 6,
+   "title": "File:Mapillary 2026-08-27 05H08M17S000 (1124673376559461 at 8QjA1JkeFTuR2tanciNz7U) (uwrapid).jpg",
    "is_bot": true,
-   "length_old": 532,
-   "length_new": 532
+   "length_old": 6979,
+   "length_new": 8156
+  },
+  {
+   "event_id": "6696a688-b412-4135-af77-9cb733556dde",
+   "event_ts": "2026-12-23T00:35:36.154000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Replica of Honda racing car 2.jpg",
+   "is_bot": true,
+   "length_old": 7736,
+   "length_new": 9763
+  },
+  {
+   "event_id": "f5623d9d-053f-4309-948f-39b9806c8aed",
+   "event_ts": "2026-12-23T00:36:57.821000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Lufthansa mock-up cargo bay.jpg",
+   "is_bot": true,
+   "length_old": 9262,
+   "length_new": 11285
+  },
+  {
+   "event_id": "52b0c560-fdb0-4298-9771-9c02d3901af4",
+   "event_ts": "2026-12-23T00:36:10.515000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:RM Indorasa Cikamurang - Roti 182341.jpg",
+   "is_bot": true,
+   "length_old": 6029,
+   "length_new": 8056
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 5293,
+   "observed": 3645,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 5293,
-    "silver": 5293,
+    "bronze": 3645,
+    "silver": 3645,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2673,
-    "gold_edits": 2673
+    "silver_edits": 2279,
+    "gold_edits": 2279
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2673,
-  "bot_share": 0.4486,
+  "edits": 2279,
+  "bot_share": 0.5094,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 1128
+    "edits": 923
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 444
+    "edits": 780
    },
    {
     "wiki": "enwiki",
-    "edits": 273
+    "edits": 149
    },
    {
-    "wiki": "hewiki",
-    "edits": 168
+    "wiki": "trwiktionary",
+    "edits": 47
    },
    {
-    "wiki": "dewiki",
-    "edits": 86
+    "wiki": "frwiki",
+    "edits": 33
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q114353515",
-    "edits": 6
+    "title": "Q54958752",
+    "edits": 55
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142879812",
-    "edits": 6
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q142879641",
+    "title": "Lexeme:L1831513",
     "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142879825",
+    "title": "Lexeme:L1831514",
     "edits": 5
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q58402590",
+    "title": "Lexeme:L1831515",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1831521",
     "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 52427,
-  "silver.recentchange": 52427,
+  "bronze.recentchange": 48390,
+  "silver.recentchange": 48390,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1091,
-  "gold.bot_share_hour": 13,
-  "gold.top_pages_hour": 130,
+  "gold.edits_per_wiki_hour": 986,
+  "gold.bot_share_hour": 12,
+  "gold.top_pages_hour": 120,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51149315647"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51209603627"
  },
  "schema_version": 1
 }
