@@ -1,0 +1,410 @@
+{
+ "run_id": "20261224T230729Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-24T23:07:29Z",
+ "status": "passed",
+ "finished_at": "2026-12-24T23:09:39Z",
+ "duration_s": 129.72,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 92.6,
+  "events": 2497,
+  "bytes": 3246232,
+  "window_start": "2026-12-24T23:07:29Z",
+  "window_end": "2026-12-24T23:09:02Z"
+ },
+ "partitions": [
+  "2026-12-24T23"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-24T23:07:29Z",
+   "duration_s": 92.6,
+   "rows_in": null,
+   "rows_out": 2497,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-24T23:09:02Z",
+   "duration_s": 11.88,
+   "rows_in": 2497,
+   "rows_out": 2497,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-24T23"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-24T23:09:14Z",
+   "duration_s": 0.16,
+   "rows_in": 2497,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-24T23:09:14Z",
+   "duration_s": 7.87,
+   "rows_in": 2497,
+   "rows_out": 2497,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-24T23:09:22Z",
+   "duration_s": 9.98,
+   "rows_in": 2497,
+   "rows_out": 80,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 69,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-24T23:09:32Z",
+   "duration_s": 4.63,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-24T23:09:36Z",
+   "duration_s": 2.6,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 2497,
+  "bronze": 2497,
+  "silver": 2497,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "6abf7e46-f16b-4d97-a2df-6a49c4288372",
+   "event_ts": "2026-12-24T23:08:21.312000Z",
+   "wiki": "arwiki",
+   "change_type": "edit",
+   "namespace": 10,
+   "title": "\u0642\u0627\u0644\u0628:\u0627\u0644\u0633\u0643\u0627\u0646 \u0627\u0644\u0623\u0635\u0644\u064a\u0648\u0646 \u0641\u064a \u0643\u064a\u0628\u064a\u0643",
+   "is_bot": true,
+   "length_old": 2114,
+   "length_new": 2094
+  },
+  {
+   "event_id": "b10e5b9f-8dbc-4c80-b6bb-3b100cb88c5f",
+   "event_ts": "2026-12-24T23:07:41.401000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:P678--Winged Hussar--awful sibilance of their onrush.jpg",
+   "is_bot": true,
+   "length_old": 1220,
+   "length_new": 3246
+  },
+  {
+   "event_id": "ead1e45d-5066-4977-86b8-dc8b713a4ed0",
+   "event_ts": "2026-12-24T23:07:59.061000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD-USGov missing SDC copyright status",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e8474ad0-09e6-46c7-9779-a1197d1d3b71",
+   "event_ts": "2026-12-24T23:08:49.025000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Articles containing Western Abnaki-language text",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "eab86258-8b86-4154-81af-72322013f87a",
+   "event_ts": "2026-12-24T23:07:49.804000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Bartonian genus first appearances",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a2b6df34-cedd-455c-a43f-c7c04ad48fe1",
+   "event_ts": "2026-12-24T23:07:42.599000Z",
+   "wiki": "arwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u0628\u0648\u0627\u0628\u0629 \u0625\u0639\u0644\u0627\u0645/\u0645\u0642\u0627\u0644\u0627\u062a \u0645\u062a\u0639\u0644\u0642\u0629",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "4fee9b2e-83bc-4ab4-a240-077a40e8741c",
+   "event_ts": "2026-12-24T23:07:32.263000Z",
+   "wiki": "cebwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategoriya:CS1 maint: unflagged free DOI",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f723fae6-0a0d-424a-b8e8-6fe87c0653ed",
+   "event_ts": "2026-12-24T23:09:00.212000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Anarana iombonana amin'ny teny anglisy",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "765f8b16-10a3-4059-be90-5a0c9466b323",
+   "event_ts": "2026-12-24T23:08:01.510000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Hedera helix",
+   "is_bot": false,
+   "length_old": 36764,
+   "length_new": 36779
+  },
+  {
+   "event_id": "895915ed-dc62-43d5-bb30-48eee1654b24",
+   "event_ts": "2026-12-24T23:08:54.681000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:U.S. Route 20 in Camas County, Idaho",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "bfe4cc48-7b6e-432b-b1f5-c6630f217597",
+   "event_ts": "2026-12-24T23:07:42.167000Z",
+   "wiki": "enwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Ukrainian nouns with \u0456-\u043e alternation",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f00736e7-4094-4a40-97a3-dac3217cd416",
+   "event_ts": "2026-12-24T23:07:33.114000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Saison 2 de Brooklyn Nine-Nine",
+   "is_bot": false,
+   "length_old": 51473,
+   "length_new": 55829
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 2497,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -1.5,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 2497,
+    "silver": 2497,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 1604,
+    "gold_edits": 1604
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 1604,
+  "bot_share": 0.4283,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 530
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 498
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 163
+   },
+   {
+    "wiki": "rowiki",
+    "edits": 61
+   },
+   {
+    "wiki": "arwiktionary",
+    "edits": 42
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142989536",
+    "edits": 7
+   },
+   {
+    "wiki": "enwiki",
+    "title": "User talk:~2026-66603-40",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142990241",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142990283",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142991053",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 50937,
+  "silver.recentchange": 50937,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 1031,
+  "gold.bot_share_hour": 12,
+  "gold.top_pages_hour": 120,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51683531797"
+ },
+ "schema_version": 1
+}
