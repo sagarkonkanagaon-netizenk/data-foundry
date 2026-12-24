@@ -1,52 +1,52 @@
 {
- "run_id": "20261223T212520Z",
+ "run_id": "20261224T024825Z",
  "trigger": "schedule",
- "started_at": "2026-12-23T21:25:20Z",
+ "started_at": "2026-12-24T02:48:25Z",
  "status": "passed",
- "finished_at": "2026-12-23T21:29:07Z",
- "duration_s": 226.36,
+ "finished_at": "2026-12-24T02:52:41Z",
+ "duration_s": 255.73,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.0,
-  "events": 4706,
-  "bytes": 6452470,
-  "window_start": "2026-12-23T21:25:21Z",
-  "window_end": "2026-12-23T21:27:20Z"
+  "sample_seconds": 120.4,
+  "events": 3401,
+  "bytes": 4391609,
+  "window_start": "2026-12-24T02:48:26Z",
+  "window_end": "2026-12-24T02:50:25Z"
  },
  "partitions": [
-  "2026-12-23T21"
+  "2026-12-24T02"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-23T21:25:20Z",
-   "duration_s": 120.02,
+   "started_at": "2026-12-24T02:48:25Z",
+   "duration_s": 120.4,
    "rows_in": null,
-   "rows_out": 4706,
+   "rows_out": 3401,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-23T21:27:20Z",
-   "duration_s": 10.42,
-   "rows_in": 4706,
-   "rows_out": 4706,
+   "started_at": "2026-12-24T02:50:26Z",
+   "duration_s": 11.69,
+   "rows_in": 3401,
+   "rows_out": 3401,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-23T21"
+     "2026-12-24T02"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-23T21:27:31Z",
-   "duration_s": 0.24,
-   "rows_in": 4706,
+   "started_at": "2026-12-24T02:50:37Z",
+   "duration_s": 0.22,
+   "rows_in": 3401,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-23T21:27:31Z",
-   "duration_s": 7.66,
-   "rows_in": 4706,
-   "rows_out": 4706,
+   "started_at": "2026-12-24T02:50:38Z",
+   "duration_s": 7.97,
+   "rows_in": 3401,
+   "rows_out": 3401,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-23T21:27:39Z",
-   "duration_s": 8.77,
-   "rows_in": 4706,
-   "rows_out": 113,
+   "started_at": "2026-12-24T02:50:46Z",
+   "duration_s": 9.86,
+   "rows_in": 3401,
+   "rows_out": 94,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 102,
+     "gold.edits_per_wiki_hour": 83,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-23T21:27:47Z",
-   "duration_s": 2.85,
+   "started_at": "2026-12-24T02:50:55Z",
+   "duration_s": 3.32,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-23T21:27:50Z",
-   "duration_s": 76.38,
+   "started_at": "2026-12-24T02:50:59Z",
+   "duration_s": 102.28,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 20002,
+    "rows_deleted": 5969,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4706,
-  "bronze": 4706,
-  "silver": 4706,
+  "landed": 3401,
+  "bronze": 3401,
+  "silver": 3401,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "4ea653fb-edf5-49b3-9a90-8a6a386653e9",
-   "event_ts": "2026-12-23T21:25:26.298000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Amblyseius strobocorycus",
-   "is_bot": false,
-   "length_old": 611,
-   "length_new": 649
-  },
-  {
-   "event_id": "03c74373-1e58-4e58-9eb6-d5838b68eaee",
-   "event_ts": "2026-12-23T21:25:52.838000Z",
-   "wiki": "alswiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Marco Chiesa",
-   "is_bot": false,
-   "length_old": 4169,
-   "length_new": 4166
-  },
-  {
-   "event_id": "85ed4334-025b-4b42-b47a-b0295c06db91",
-   "event_ts": "2026-12-23T21:26:54.699000Z",
-   "wiki": "commonswiki",
+   "event_id": "493ca215-a816-44c3-810d-d6271083257d",
+   "event_ts": "2026-12-24T02:48:40.446000Z",
+   "wiki": "kowikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Files from Gallica",
+   "title": "\ubd84\ub958:\uad50\uc815 \uc548 \ub428",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "d538648c-bc70-4e3f-b9cf-07355b07d82f",
-   "event_ts": "2026-12-23T21:25:29.650000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Files with coordinates missing SDC location of creation",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "1688beb2-3d27-4b08-9a80-41ef59381990",
-   "event_ts": "2026-12-23T21:26:01.146000Z",
-   "wiki": "plwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Mestaruusliiga (2010/2011)",
-   "is_bot": false,
-   "length_old": 61135,
-   "length_new": 57409
-  },
-  {
-   "event_id": "d8c7f57d-01c9-4de1-90d6-f2300cfa48f4",
-   "event_ts": "2026-12-23T21:26:33.943000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Viaje de estudios EAyGC - 2025 - Puebla",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "3ae6308d-b48e-4bc7-a4a6-7e01397b5687",
-   "event_ts": "2026-12-23T21:26:13.505000Z",
+   "event_id": "05a72d7f-7890-4428-a9c7-ea0076609ed1",
+   "event_ts": "2026-12-24T02:49:22.824000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Classique mille carac04.JPG",
-   "is_bot": true,
-   "length_old": 10470,
-   "length_new": 10906
-  },
-  {
-   "event_id": "d631d879-de17-43e0-97c7-c2f806114025",
-   "event_ts": "2026-12-23T21:26:11.310000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q142912847",
-   "is_bot": true,
-   "length_old": 1987,
-   "length_new": 2414
-  },
-  {
-   "event_id": "0d817eda-7e4f-4793-8c98-3203b8461109",
-   "event_ts": "2026-12-23T21:27:16.258000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q39032887",
+   "title": "File:Veterans' Day San Jose 2009-059 (4097671072).jpg",
    "is_bot": false,
-   "length_old": 12241,
-   "length_new": 12593
+   "length_old": 8916,
+   "length_new": 8844
   },
   {
-   "event_id": "37a0148f-95c7-4b26-86a4-edcc8d3fe3d1",
-   "event_ts": "2026-12-23T21:26:43.003000Z",
+   "event_id": "cb5607b0-8639-40c9-821f-f5e3a6519b4c",
+   "event_ts": "2026-12-24T02:49:17.037000Z",
+   "wiki": "kowikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\ubd84\ub958:\uad50\uc815 \uc548 \ub428",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "1288564a-597b-4522-bae3-8a22edee65ad",
+   "event_ts": "2026-12-24T02:49:42.375000Z",
+   "wiki": "kowikisource",
+   "change_type": "new",
+   "namespace": 250,
+   "title": "\ud398\uc774\uc9c0:\uad6d\ud68c\ud68c\uc758\ub85d 3\ub300 25\ud68c 34\ucc28 \uad6d\ud68c\ubcf8\ud68c\uc758 (\ud55c\uae00 \ud14d\uc2a4\ud2b8\ud654).pdf/10",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 5451
+  },
+  {
+   "event_id": "00ab7940-82ec-4651-b635-33d09b83fc96",
+   "event_ts": "2026-12-24T02:49:05.438000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q33091088",
+   "is_bot": false,
+   "length_old": 9761,
+   "length_new": 9850
+  },
+  {
+   "event_id": "dfebf7e6-de8d-4d4f-89b8-9cb9bc71f0d7",
+   "event_ts": "2026-12-24T02:50:14.541000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Krnovsk\u00e1 synagoga interi\u00e9r 19.jpg",
+   "title": "File:Tafel Tafel, belijmd met verschillende houtsoorten, rustend op balustervormige poten verbonden door een dubbel Y-vormig kruis. Geheel versierd met bloemenmarqueterie. Op het blad een grote bloemenmand op een tafel waarv, BK-1962-50.jpg",
    "is_bot": true,
-   "length_old": 8168,
-   "length_new": 10191
+   "length_old": 4062,
+   "length_new": 6085
   },
   {
-   "event_id": "da0893f5-ec8f-4c9e-9cac-653385784aee",
-   "event_ts": "2026-12-23T21:26:35.444000Z",
+   "event_id": "55ddb892-f6f4-4446-934d-6bade14168d0",
+   "event_ts": "2026-12-24T02:49:40.356000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q131118798",
+   "is_bot": false,
+   "length_old": 20503,
+   "length_new": 21629
+  },
+  {
+   "event_id": "442176c6-213c-4318-a309-9587cda67496",
+   "event_ts": "2026-12-24T02:48:39.678000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Salem Register 1909",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "884867e0-b391-4a2c-beca-65c6eb01bd0a",
-   "event_ts": "2026-12-23T21:27:00.527000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Art Deco architecture in Rio Grande do Sul",
+   "title": "Category:Franz Sales Meyer",
    "is_bot": false,
    "length_old": null,
    "length_new": null
+  },
+  {
+   "event_id": "4451cf60-9f1d-482f-bdfc-73a887a986e2",
+   "event_ts": "2026-12-24T02:48:29.138000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q6503708",
+   "is_bot": false,
+   "length_old": 18493,
+   "length_new": 18571
+  },
+  {
+   "event_id": "d63f1983-42ba-40e5-aad7-46273c1cb3d3",
+   "event_ts": "2026-12-24T02:50:05.665000Z",
+   "wiki": "jawiki",
+   "change_type": "edit",
+   "namespace": 14,
+   "title": "Category:\u30bb\u30eb\u30d3\u30a2\u4eba\u30fb\u30af\u30ed\u30a2\u30c1\u30a2\u4eba\u30fb\u30b9\u30ed\u30d9\u30cb\u30a2\u4eba\u738b\u56fd",
+   "is_bot": false,
+   "length_old": 534,
+   "length_new": 756
+  },
+  {
+   "event_id": "f2caa079-b24d-42ef-868d-8ca46418153e",
+   "event_ts": "2026-12-24T02:48:40.068000Z",
+   "wiki": "trwiktionary",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "bahsedilmeliydiler",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 103
+  },
+  {
+   "event_id": "09b629bd-3ac8-4626-8a27-80855b081c28",
+   "event_ts": "2026-12-24T02:48:40.303000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q33090483",
+   "is_bot": false,
+   "length_old": 11178,
+   "length_new": 11268
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4706,
+   "observed": 3401,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4706,
-    "silver": 4706,
+    "bronze": 3401,
+    "silver": 3401,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2803,
-    "gold_edits": 2803
+    "silver_edits": 2055,
+    "gold_edits": 2055
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2803,
-  "bot_share": 0.4474,
+  "edits": 2055,
+  "bot_share": 0.4647,
   "top_wikis": [
    {
     "wiki": "commonswiki",
-    "edits": 1001
+    "edits": 711
    },
    {
     "wiki": "wikidatawiki",
-    "edits": 973
+    "edits": 589
    },
    {
     "wiki": "enwiki",
-    "edits": 283
+    "edits": 198
    },
    {
-    "wiki": "frwiki",
-    "edits": 65
+    "wiki": "kowikisource",
+    "edits": 114
    },
    {
-    "wiki": "bnwiki",
-    "edits": 36
+    "wiki": "trwiktionary",
+    "edits": 63
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q142912861",
-    "edits": 15
+    "title": "Q58975957",
+    "edits": 9
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q133267872",
-    "edits": 13
+    "title": "Q142924779",
+    "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142350991",
-    "edits": 10
+    "title": "Q187706",
+    "edits": 5
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q51667995",
-    "edits": 10
+    "wiki": "arwiki",
+    "title": "\u0623\u0648\u0631\u0643\u0633\u062a\u0631\u0627 \u0625\u0630\u0627\u0639\u064a\u0629",
+    "edits": 4
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q142567267",
-    "edits": 7
+    "wiki": "commonswiki",
+    "title": "File:Balkenk\u00f6pfe (Krauth-Meyer, Zimmermann, Tafelband, 1893, Tf.11).jpg",
+    "edits": 4
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 46331,
-  "silver.recentchange": 46331,
+  "bronze.recentchange": 46789,
+  "silver.recentchange": 46789,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 939,
+  "gold.edits_per_wiki_hour": 950,
   "gold.bot_share_hour": 11,
   "gold.top_pages_hour": 110,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51441570215"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51494637907"
  },
  "schema_version": 1
 }
