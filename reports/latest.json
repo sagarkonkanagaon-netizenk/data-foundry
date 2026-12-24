@@ -1,52 +1,52 @@
 {
- "run_id": "20261224T104423Z",
+ "run_id": "20261224T175102Z",
  "trigger": "schedule",
- "started_at": "2026-12-24T10:44:23Z",
+ "started_at": "2026-12-24T17:51:02Z",
  "status": "passed",
- "finished_at": "2026-12-24T10:48:31Z",
- "duration_s": 248.22,
+ "finished_at": "2026-12-24T17:54:58Z",
+ "duration_s": 235.9,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 5562,
-  "bytes": 7385175,
-  "window_start": "2026-12-24T10:44:24Z",
-  "window_end": "2026-12-24T10:46:23Z"
+  "events": 4661,
+  "bytes": 6096540,
+  "window_start": "2026-12-24T17:51:03Z",
+  "window_end": "2026-12-24T17:53:02Z"
  },
  "partitions": [
-  "2026-12-24T10"
+  "2026-12-24T17"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-24T10:44:23Z",
-   "duration_s": 120.0,
+   "started_at": "2026-12-24T17:51:02Z",
+   "duration_s": 120.01,
    "rows_in": null,
-   "rows_out": 5562,
+   "rows_out": 4661,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-24T10:46:23Z",
-   "duration_s": 11.59,
-   "rows_in": 5562,
-   "rows_out": 5562,
+   "started_at": "2026-12-24T17:53:02Z",
+   "duration_s": 10.63,
+   "rows_in": 4661,
+   "rows_out": 4661,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-24T10"
+     "2026-12-24T17"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-24T10:46:35Z",
-   "duration_s": 0.29,
-   "rows_in": 5562,
+   "started_at": "2026-12-24T17:53:13Z",
+   "duration_s": 0.26,
+   "rows_in": 4661,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-24T10:46:35Z",
-   "duration_s": 8.27,
-   "rows_in": 5562,
-   "rows_out": 5562,
+   "started_at": "2026-12-24T17:53:13Z",
+   "duration_s": 7.58,
+   "rows_in": 4661,
+   "rows_out": 4661,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-24T10:46:43Z",
-   "duration_s": 9.82,
-   "rows_in": 5562,
-   "rows_out": 106,
+   "started_at": "2026-12-24T17:53:20Z",
+   "duration_s": 9.18,
+   "rows_in": 4661,
+   "rows_out": 107,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 95,
+     "gold.edits_per_wiki_hour": 96,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-24T10:46:53Z",
-   "duration_s": 3.33,
+   "started_at": "2026-12-24T17:53:30Z",
+   "duration_s": 3.03,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-24T10:46:56Z",
-   "duration_s": 94.91,
+   "started_at": "2026-12-24T17:53:33Z",
+   "duration_s": 85.22,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 6888,
+    "rows_deleted": 10457,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 5562,
-  "bronze": 5562,
-  "silver": 5562,
+  "landed": 4661,
+  "bronze": 4661,
+  "silver": 4661,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "de67c50a-08fc-462e-95ab-8e7022201ec2",
-   "event_ts": "2026-12-24T10:45:18.407000Z",
-   "wiki": "idwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:Film Arte France Cin\u00e9ma",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "f2d41f41-3a7b-4b10-be8e-97648034dba8",
-   "event_ts": "2026-12-24T10:46:08.279000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:May 2018 in Mulhouse",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "04242fae-db51-4441-977a-016d29c98073",
-   "event_ts": "2026-12-24T10:46:20.029000Z",
+   "event_id": "99dd29f3-ff7d-4a0a-893a-af31644709c3",
+   "event_ts": "2026-12-24T17:51:05.906000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q109069387",
+   "title": "Q30077620",
    "is_bot": false,
-   "length_old": 1888,
-   "length_new": 3082
+   "length_old": 20593,
+   "length_new": 20670
   },
   {
-   "event_id": "fdad2c33-ac52-4e66-841c-83b0193df16d",
-   "event_ts": "2026-12-24T10:46:19.498000Z",
+   "event_id": "d9ae4ae8-e5d8-4148-89cb-68fa86db0ef5",
+   "event_ts": "2026-12-24T17:52:02.530000Z",
    "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "User:CaPslOcksBroKEn/sandbox",
+   "is_bot": false,
+   "length_old": 1387791,
+   "length_new": 1387786
+  },
+  {
+   "event_id": "5d03dad5-4d40-4e6d-8026-cb6202d7c218",
+   "event_ts": "2026-12-24T17:52:44.204000Z",
+   "wiki": "fawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u062c\u0648\u0632\u062f\u0627\u0646 \u0633\u0641\u0644\u06cc",
+   "is_bot": true,
+   "length_old": 2102,
+   "length_new": 2126
+  },
+  {
+   "event_id": "5b5096ba-3256-459e-94b0-b0c40a1cb969",
+   "event_ts": "2026-12-24T17:51:05.838000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 146,
+   "title": "Lexeme:L1834566",
+   "is_bot": false,
+   "length_old": 13372,
+   "length_new": 13648
+  },
+  {
+   "event_id": "241447c9-e2aa-4472-957d-deaecac8a30a",
+   "event_ts": "2026-12-24T17:51:25.323000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Articles with excerpts",
+   "title": "Category:Photos of Japan by ISS Expedition 73 Crew Earth Observations",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "28fe7943-3398-4bac-95ed-479d9cd113d3",
+   "event_ts": "2026-12-24T17:52:32.580000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "Q142970358",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "4944e3ea-024a-4a73-9009-82bba649fe5a",
-   "event_ts": "2026-12-24T10:46:08.372000Z",
+   "event_id": "0e91e185-8975-4678-abb8-53143270358d",
+   "event_ts": "2026-12-24T17:51:44.087000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q5799410",
+   "title": "Q7269079",
    "is_bot": false,
-   "length_old": 35158,
-   "length_new": 35237
+   "length_old": 8787,
+   "length_new": 8869
   },
   {
-   "event_id": "53b3de2a-e2d3-46c4-ba09-d387df7d0ba3",
-   "event_ts": "2026-12-24T10:45:38.414000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "Q142952982",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 10055
-  },
-  {
-   "event_id": "04d498b3-a682-4a8b-a885-c233828cfafd",
-   "event_ts": "2026-12-24T10:46:15.522000Z",
+   "event_id": "444f3957-fbe2-41bf-a127-72889596bac2",
+   "event_ts": "2026-12-24T17:52:05.455000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:NiederstriegisKirche2.JPG",
+   "title": "File:Parotis marginata (5389234837).jpg",
    "is_bot": true,
-   "length_old": 8670,
-   "length_new": 9106
+   "length_old": 8941,
+   "length_new": 10964
   },
   {
-   "event_id": "2366ac6e-8640-485a-9cec-ada26d21a54a",
-   "event_ts": "2026-12-24T10:45:56.924000Z",
+   "event_id": "5d15b5a7-0ad2-463a-95cc-7602b1f6cb2d",
+   "event_ts": "2026-12-24T17:52:54.677000Z",
    "wiki": "wikidatawiki",
    "change_type": "new",
    "namespace": 0,
-   "title": "Q142953002",
+   "title": "Q142970393",
    "is_bot": true,
    "length_old": null,
-   "length_new": 10017
+   "length_new": 10003
   },
   {
-   "event_id": "bbddbe3d-9a9e-48b3-89b1-7537d94bdbef",
-   "event_ts": "2026-12-24T10:44:30.191000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Kidsmesarangers2005 003 (5658568601).jpg",
-   "is_bot": true,
-   "length_old": 7801,
-   "length_new": 9824
-  },
-  {
-   "event_id": "b5c69d1e-0d6c-4688-b311-5404f59e1b74",
-   "event_ts": "2026-12-24T10:46:00.823000Z",
-   "wiki": "urwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u0632\u0645\u0631\u06c1:\u0645\u0636\u0645\u0648\u0646 \u0645\u0639 \u0645\u062e\u062a\u0635\u0631 \u0648\u0636\u0627\u062d\u062a",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "2ca98680-ec2c-48cf-9551-a120f76d422a",
-   "event_ts": "2026-12-24T10:46:20.233000Z",
-   "wiki": "tawikisource",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u0baa\u0b95\u0bc1\u0baa\u0bcd\u0baa\u0bc1:\u0ba4\u0bc1\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0b95\u0bcd\u0b95\u0b99\u0bcd\u0b95\u0bb3\u0bcd",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "00e33022-b6fd-4086-8cbb-3717524f52df",
-   "event_ts": "2026-12-24T10:45:24.502000Z",
-   "wiki": "urwiki",
+   "event_id": "f1cf9283-91d3-4355-8126-247b4a08fa69",
+   "event_ts": "2026-12-24T17:52:10.336000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "\u0688\u06cc\u0631\u06c1 \u0648\u0627\u0644\u06cc \u0644\u06c1\u062c\u06c1",
+   "title": "Q536003",
+   "is_bot": true,
+   "length_old": 65004,
+   "length_new": 67292
+  },
+  {
+   "event_id": "1c01ccd5-f44d-4d53-9390-737991853ebf",
+   "event_ts": "2026-12-24T17:51:46.136000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q21643392",
    "is_bot": false,
-   "length_old": 1971,
-   "length_new": 1968
+   "length_old": 821,
+   "length_new": 1212
+  },
+  {
+   "event_id": "3325bcf7-2a58-4e1b-a657-2728a9308d86",
+   "event_ts": "2026-12-24T17:51:05.495000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q94326335",
+   "is_bot": false,
+   "length_old": 7205,
+   "length_new": 7285
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 5562,
+   "observed": 4661,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 5562,
-    "silver": 5562,
+    "bronze": 4661,
+    "silver": 4661,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 3318,
-    "gold_edits": 3318
+    "silver_edits": 2999,
+    "gold_edits": 2999
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 3318,
-  "bot_share": 0.3698,
+  "edits": 2999,
+  "bot_share": 0.4458,
   "top_wikis": [
    {
     "wiki": "wikidatawiki",
-    "edits": 1272
+    "edits": 1446
    },
    {
     "wiki": "commonswiki",
-    "edits": 1091
-   },
-   {
-    "wiki": "kowikisource",
-    "edits": 108
+    "edits": 670
    },
    {
     "wiki": "enwiki",
+    "edits": 215
+   },
+   {
+    "wiki": "kowikisource",
     "edits": 107
    },
    {
-    "wiki": "ukwiki",
-    "edits": 74
+    "wiki": "trwiktionary",
+    "edits": 60
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q136951443",
-    "edits": 89
+    "title": "Q135552231",
+    "edits": 39
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q136951137",
-    "edits": 48
+    "title": "Lexeme:L1834568",
+    "edits": 36
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q366624",
-    "edits": 14
+    "title": "Lexeme:L1834567",
+    "edits": 33
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142951660",
-    "edits": 9
+    "title": "Lexeme:L1834566",
+    "edits": 27
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q142952922",
+    "wiki": "bnwiki",
+    "title": "\u09ac\u09bf\u09b2 \u0995\u09b8\u09ac\u09bf\u09b0 \u09ac\u09bf\u09b0\u09c1\u09a6\u09cd\u09a7\u09c7 \u09af\u09cc\u09a8 \u09a8\u09bf\u09aa\u09c0\u09a1\u09bc\u09a8\u09c7\u09b0 \u09ae\u09be\u09ae\u09b2\u09be",
     "edits": 7
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 48950,
-  "silver.recentchange": 48950,
+  "bronze.recentchange": 48440,
+  "silver.recentchange": 48440,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 970,
+  "gold.edits_per_wiki_hour": 962,
   "gold.bot_share_hour": 11,
   "gold.top_pages_hour": 110,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51568208032"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51637982407"
  },
  "schema_version": 1
 }
