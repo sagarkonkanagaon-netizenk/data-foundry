@@ -1,52 +1,52 @@
 {
- "run_id": "20261225T105249Z",
+ "run_id": "20261225T175219Z",
  "trigger": "schedule",
- "started_at": "2026-12-25T10:52:49Z",
+ "started_at": "2026-12-25T17:52:19Z",
  "status": "passed",
- "finished_at": "2026-12-25T10:56:34Z",
- "duration_s": 225.74,
+ "finished_at": "2026-12-25T17:56:42Z",
+ "duration_s": 262.77,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.2,
-  "events": 5753,
-  "bytes": 7559208,
-  "window_start": "2026-12-25T10:52:49Z",
-  "window_end": "2026-12-25T10:54:48Z"
+  "sample_seconds": 120.3,
+  "events": 5072,
+  "bytes": 7074649,
+  "window_start": "2026-12-25T17:52:20Z",
+  "window_end": "2026-12-25T17:54:19Z"
  },
  "partitions": [
-  "2026-12-25T10"
+  "2026-12-25T17"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-25T10:52:49Z",
-   "duration_s": 120.17,
+   "started_at": "2026-12-25T17:52:19Z",
+   "duration_s": 120.26,
    "rows_in": null,
-   "rows_out": 5753,
+   "rows_out": 5072,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-25T10:54:49Z",
-   "duration_s": 10.25,
-   "rows_in": 5753,
-   "rows_out": 5753,
+   "started_at": "2026-12-25T17:54:20Z",
+   "duration_s": 16.98,
+   "rows_in": 5072,
+   "rows_out": 5072,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-25T10"
+     "2026-12-25T17"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-25T10:54:59Z",
-   "duration_s": 0.23,
-   "rows_in": 5753,
+   "started_at": "2026-12-25T17:54:37Z",
+   "duration_s": 0.37,
+   "rows_in": 5072,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-25T10:54:59Z",
-   "duration_s": 7.46,
-   "rows_in": 5753,
-   "rows_out": 5753,
+   "started_at": "2026-12-25T17:54:37Z",
+   "duration_s": 10.48,
+   "rows_in": 5072,
+   "rows_out": 5072,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-25T10:55:07Z",
-   "duration_s": 8.3,
-   "rows_in": 5753,
-   "rows_out": 95,
+   "started_at": "2026-12-25T17:54:48Z",
+   "duration_s": 13.0,
+   "rows_in": 5072,
+   "rows_out": 106,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 84,
+     "gold.edits_per_wiki_hour": 95,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-25T10:55:15Z",
-   "duration_s": 2.91,
+   "started_at": "2026-12-25T17:55:01Z",
+   "duration_s": 3.26,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-25T10:55:18Z",
-   "duration_s": 76.41,
+   "started_at": "2026-12-25T17:55:04Z",
+   "duration_s": 98.43,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 6937,
+    "rows_deleted": 8447,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 5753,
-  "bronze": 5753,
-  "silver": 5753,
+  "landed": 5072,
+  "bronze": 5072,
+  "silver": 5072,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "909947e1-0176-47e2-b367-866591f68e7a",
-   "event_ts": "2026-12-25T10:52:52.976000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Plaques in Odesa Raion",
+   "event_id": "25ba81d4-ad36-45fe-a4f3-d90a833367df",
+   "event_ts": "2026-12-25T17:53:42.721000Z",
+   "wiki": "jawiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "\u5229\u7528\u8005:\u9ad8\u672c\u30a2\u30e9\u6d3e/sandbox",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 143388,
+   "length_new": 143412
   },
   {
-   "event_id": "0fae79b6-f6f1-41f5-a050-2d1244bf7929",
-   "event_ts": "2026-12-25T10:53:18.616000Z",
+   "event_id": "a6a63128-2879-4ba4-991a-e1a92b8b21d3",
+   "event_ts": "2026-12-25T17:53:21.717000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Schronisko PTTK Orlica (19).jpg",
+   "title": "File:Secretary Pompeo Departs Munich (49554195762).jpg",
    "is_bot": true,
-   "length_old": 4135,
-   "length_new": 6159
+   "length_old": 8319,
+   "length_new": 10341
   },
   {
-   "event_id": "d6fa646d-9bee-4843-813c-07a1af10f6f6",
-   "event_ts": "2026-12-25T10:53:01.064000Z",
-   "wiki": "nlwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Lula (Itali\u00eb)",
-   "is_bot": true,
-   "length_old": 1686,
-   "length_new": 1711
-  },
-  {
-   "event_id": "005b5a83-a91d-4e63-a92f-dbf155c0e956",
-   "event_ts": "2026-12-25T10:54:19.626000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Sculptures of bicycles in Israel",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "828a2bf4-d7c0-4369-bc65-80640acc4391",
-   "event_ts": "2026-12-25T10:54:13.696000Z",
-   "wiki": "hewiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4:\u05d5\u05d9\u05e7\u05d9\u05e4\u05d3\u05d9\u05d4: \u05e2\u05e8\u05db\u05d9\u05dd \u05e2\u05dd \u05de\u05d6\u05d4\u05d4 J9U",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "a2bed358-7883-4bb4-883b-a8c0cad19d91",
-   "event_ts": "2026-12-25T10:53:02.001000Z",
+   "event_id": "693162ab-170f-418a-b147-ffb01b055c77",
+   "event_ts": "2026-12-25T17:53:49.096000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q143012284",
+   "title": "Q142990078",
    "is_bot": false,
-   "length_old": 6460,
-   "length_new": 6896
+   "length_old": 57516,
+   "length_new": 57935
   },
   {
-   "event_id": "e46b29f8-a079-448c-a940-4f69aa8ee7c2",
-   "event_ts": "2026-12-25T10:53:12.778000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "2018 Jinan International Open \u2013 Women's doubles",
-   "is_bot": false,
-   "length_old": 7055,
-   "length_new": 7093
-  },
-  {
-   "event_id": "e5f3c89a-c3f4-43c4-97f4-b50d13fc2293",
-   "event_ts": "2026-12-25T10:54:41.486000Z",
+   "event_id": "d3d66102-d684-42d2-9cba-0b758dd3eb26",
+   "event_ts": "2026-12-25T17:53:41.003000Z",
    "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Rudny\u00e1nszky mansion. South garden with Statue of Flora, 18th c. - Budapest.JPG",
+   "is_bot": true,
+   "length_old": 7046,
+   "length_new": 9069
+  },
+  {
+   "event_id": "f47841cb-7f41-430f-aead-714f9f8b5507",
+   "event_ts": "2026-12-25T17:52:40.332000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Per\u00edodo de lideran\u00e7as. Na tribuna o vereador Marcos Felipi, usa o tempo de liden\u00e7a para homenagear atletas de - CMPA A-124535.jpg",
+   "is_bot": false,
+   "length_old": 671,
+   "length_new": 2128
+  },
+  {
+   "event_id": "bcb9e9cd-fb95-49eb-91f6-92011e9f919a",
+   "event_ts": "2026-12-25T17:53:50.648000Z",
+   "wiki": "kowikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Self-published work",
-   "is_bot": false,
+   "title": "\ubd84\ub958:\uc81c14\ub300\uad6d\ud68c \uad6d\ud68c\ubcf8\ud68c\uc758 \ud68c\uc758\ub85d",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "67268cb1-9ef3-4ec5-97bb-3df3ff0f48c2",
-   "event_ts": "2026-12-25T10:53:03.820000Z",
-   "wiki": "nlwiki",
+   "event_id": "b773b543-a43d-4def-abf2-b4180b4f9a7a",
+   "event_ts": "2026-12-25T17:52:51.088000Z",
+   "wiki": "itwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Colletorto",
-   "is_bot": true,
-   "length_old": 1616,
-   "length_new": 1641
-  },
-  {
-   "event_id": "d74dc4b5-5f24-4e1f-88d6-21978a2c3eac",
-   "event_ts": "2026-12-25T10:54:07.880000Z",
-   "wiki": "urwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u0632\u0645\u0631\u06c1:\u0635\u0641\u062d\u0627\u062a \u062c\u0646 \u06a9\u0627 \u0648\u06cc\u06a9\u06cc \u0688\u06cc\u0679\u0627 \u0645\u06cc\u06ba \u0646\u0627\u0645 \u062f\u0631\u06a9\u0627\u0631 \u06c1\u06d2",
+   "title": "Bizzarra",
    "is_bot": false,
+   "length_old": 5433,
+   "length_new": 5491
+  },
+  {
+   "event_id": "e1e43aa7-9b42-4b17-94cc-469d3cc8d110",
+   "event_ts": "2026-12-25T17:53:41.100000Z",
+   "wiki": "svwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "G\u00edsli Halld\u00f3rsson",
+   "is_bot": false,
+   "length_old": 2443,
+   "length_new": 2703
+  },
+  {
+   "event_id": "17f4139e-906b-4434-8fc2-c3dceb73159e",
+   "event_ts": "2026-12-25T17:52:50.262000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q142990078",
+   "is_bot": false,
+   "length_old": 37662,
+   "length_new": 38081
+  },
+  {
+   "event_id": "c3ac0971-3f37-4dd1-8cfd-5192c7eb301e",
+   "event_ts": "2026-12-25T17:54:11.853000Z",
+   "wiki": "plwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategoria:Niezweryfikowane martwe linki zarchiwizowane przez Internet Archive",
+   "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "6c8e4c1f-7ad8-48b2-8b91-34a806af7655",
-   "event_ts": "2026-12-25T10:54:35.676000Z",
+   "event_id": "69826477-4556-4362-8b8f-915210b7a466",
+   "event_ts": "2026-12-25T17:52:49.885000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q142990078",
+   "is_bot": false,
+   "length_old": 36840,
+   "length_new": 37662
+  },
+  {
+   "event_id": "f1575e83-4b81-4e16-b50b-30a68dd15911",
+   "event_ts": "2026-12-25T17:53:43.312000Z",
    "wiki": "kowikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\ubd84\ub958:\ubb38\uc81c \uc788\uc74c",
+   "title": "\ubd84\ub958:\uc874\uc7ac\ud558\uc9c0 \uc54a\ub294 \ubb38\uc11c\ub97c \ub300\uc0c1\uc73c\ub85c \ud558\ub294 hatnote \ud2c0\uc744 \uc0ac\uc6a9\ud558\ub294 \ubb38\uc11c",
    "is_bot": true,
    "length_old": null,
    "length_new": null
-  },
-  {
-   "event_id": "f6b00209-291e-4f99-90bc-1867ae500608",
-   "event_ts": "2026-12-25T10:53:46.175000Z",
-   "wiki": "kowikisource",
-   "change_type": "new",
-   "namespace": 250,
-   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c21360\ud638(2026\ub14411\uc6d412\uc77c).pdf/14",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 5205
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 5753,
+   "observed": 5072,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 5753,
-    "silver": 5753,
+    "bronze": 5072,
+    "silver": 5072,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 3375,
-    "gold_edits": 3375
+    "silver_edits": 3439,
+    "gold_edits": 3439
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 3375,
-  "bot_share": 0.4984,
+  "edits": 3439,
+  "bot_share": 0.3431,
   "top_wikis": [
    {
     "wiki": "wikidatawiki",
-    "edits": 1446
+    "edits": 1791
    },
    {
     "wiki": "commonswiki",
-    "edits": 764
+    "edits": 804
    },
    {
     "wiki": "enwiki",
-    "edits": 174
-   },
-   {
-    "wiki": "nlwiki",
     "edits": 124
    },
    {
-    "wiki": "kowikisource",
-    "edits": 121
+    "wiki": "rowiki",
+    "edits": 80
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 52
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q142188157",
-    "edits": 12
+    "title": "Q142990078",
+    "edits": 75
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142188239",
-    "edits": 12
+    "title": "Q142990111",
+    "edits": 49
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q126710493",
-    "edits": 10
-   },
-   {
-    "wiki": "tgwiki",
-    "title": "\u0424\u0443\u0440\u0443\u0434\u0433\u043e\u04b3\u0438 \u0424\u0443\u044d\u0440\u0442\u0435\u0432\u0435\u043d\u0442\u0443\u0440\u0430",
-    "edits": 9
+    "title": "Q111444263",
+    "edits": 33
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q142914034",
-    "edits": 9
+    "title": "Q137779571",
+    "edits": 17
+   },
+   {
+    "wiki": "jawiki",
+    "title": "Wikipedia:\u524a\u9664\u4f9d\u983c/\u30ed\u30b0/\u4eca\u9031/topic list",
+    "edits": 13
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 52386,
-  "silver.recentchange": 52384,
+  "bronze.recentchange": 53285,
+  "silver.recentchange": 53283,
   "silver.quarantine": 2,
-  "gold.edits_per_wiki_hour": 1015,
+  "gold.edits_per_wiki_hour": 1020,
   "gold.bot_share_hour": 12,
   "gold.top_pages_hour": 120,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51773436116"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51824781582"
  },
  "schema_version": 1
 }
