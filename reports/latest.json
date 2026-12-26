@@ -1,52 +1,54 @@
 {
- "run_id": "20261226T163526Z",
+ "run_id": "20261226T205952Z",
  "trigger": "schedule",
- "started_at": "2026-12-26T16:35:26Z",
+ "started_at": "2026-12-26T20:59:52Z",
  "status": "passed",
- "finished_at": "2026-12-26T16:39:45Z",
- "duration_s": 259.18,
+ "finished_at": "2026-12-26T21:02:28Z",
+ "duration_s": 155.3,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 4793,
-  "bytes": 6116242,
-  "window_start": "2026-12-26T16:35:26Z",
-  "window_end": "2026-12-26T16:37:26Z"
+  "events": 4537,
+  "bytes": 5862629,
+  "window_start": "2026-12-26T20:59:53Z",
+  "window_end": "2026-12-26T21:01:52Z"
  },
  "partitions": [
-  "2026-12-26T16"
+  "2026-12-26T20",
+  "2026-12-26T21"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-26T16:35:26Z",
-   "duration_s": 120.0,
+   "started_at": "2026-12-26T20:59:52Z",
+   "duration_s": 120.03,
    "rows_in": null,
-   "rows_out": 4793,
+   "rows_out": 4537,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-26T16:37:26Z",
-   "duration_s": 13.33,
-   "rows_in": 4793,
-   "rows_out": 4793,
+   "started_at": "2026-12-26T21:01:52Z",
+   "duration_s": 12.17,
+   "rows_in": 4537,
+   "rows_out": 4537,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-26T16"
+     "2026-12-26T20",
+     "2026-12-26T21"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-26T16:37:39Z",
-   "duration_s": 0.32,
-   "rows_in": 4793,
+   "started_at": "2026-12-26T21:02:04Z",
+   "duration_s": 0.18,
+   "rows_in": 4537,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +58,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-26T16:37:40Z",
-   "duration_s": 9.79,
-   "rows_in": 4793,
-   "rows_out": 4793,
+   "started_at": "2026-12-26T21:02:05Z",
+   "duration_s": 8.1,
+   "rows_in": 4537,
+   "rows_out": 4537,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,23 +70,23 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-26T16:37:50Z",
-   "duration_s": 10.76,
-   "rows_in": 4793,
-   "rows_out": 95,
+   "started_at": "2026-12-26T21:02:13Z",
+   "duration_s": 10.26,
+   "rows_in": 4537,
+   "rows_out": 133,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 84,
-     "gold.bot_share_hour": 1,
-     "gold.top_pages_hour": 10
+     "gold.edits_per_wiki_hour": 111,
+     "gold.bot_share_hour": 2,
+     "gold.top_pages_hour": 20
     }
    }
   },
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-26T16:38:00Z",
-   "duration_s": 3.64,
+   "started_at": "2026-12-26T21:02:23Z",
+   "duration_s": 2.6,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +97,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-26T16:38:04Z",
-   "duration_s": 101.33,
+   "started_at": "2026-12-26T21:02:26Z",
+   "duration_s": 1.95,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 10150,
+    "rows_deleted": 0,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4793,
-  "bronze": 4793,
-  "silver": 4793,
+  "landed": 4537,
+  "bronze": 4537,
+  "silver": 4537,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +122,136 @@
  },
  "samples": [
   {
-   "event_id": "dba9e5cc-7934-433a-a829-bd561312ab8c",
-   "event_ts": "2026-12-26T16:36:47.825000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q160857",
-   "is_bot": false,
-   "length_old": 61745,
-   "length_new": 62092
-  },
-  {
-   "event_id": "45fb18d1-e2ae-4797-bb76-a0050f9dccfe",
-   "event_ts": "2026-12-26T16:36:58.899000Z",
-   "wiki": "idwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:Halaman menggunakan kotak info biografi sepak bola dengan parameter usang",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "d99488f8-1681-4d72-bb74-7c4e37598c05",
-   "event_ts": "2026-12-26T16:36:48.215000Z",
-   "wiki": "idwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:Semua artikel rintisan Desember 2026",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "6d93116a-1b63-42ab-9939-1a55d30a825a",
-   "event_ts": "2026-12-26T16:36:49.711000Z",
-   "wiki": "rowiki",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "Magistrala europeana",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": 39
-  },
-  {
-   "event_id": "8d07348c-ac4a-4c1e-b635-4bc5c069d235",
-   "event_ts": "2026-12-26T16:37:10.262000Z",
+   "event_id": "4cf18d08-bac3-4bea-ab6e-d8aa0e2500ca",
+   "event_ts": "2026-12-26T21:01:43.059000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Parks in Mexico City",
+   "title": "Category:Begehung der Baustelle Rauhbachbr\u00fccke (2026-12-26) (ORqUiXLMfjFSIGJx9WaABN)",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "6e085099-7f04-45a8-bc53-1ea8009e9ba0",
-   "event_ts": "2026-12-26T16:36:49.317000Z",
-   "wiki": "cswiki",
-   "change_type": "log",
-   "namespace": 0,
-   "title": "I. B t\u0159\u00edda St\u0159edo\u010desk\u00e9ho kraje 2009/2010",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "433466bc-346e-46bc-a68b-1af29a8c8932",
-   "event_ts": "2026-12-26T16:37:22.755000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 2,
-   "title": "User:Lilyblossom/Header",
-   "is_bot": false,
-   "length_old": 452,
-   "length_new": 457
-  },
-  {
-   "event_id": "9125b5a9-6569-4383-8a89-5131e73ab682",
-   "event_ts": "2026-12-26T16:36:19.839000Z",
-   "wiki": "wikidatawiki",
+   "event_id": "aa700419-fba0-4725-976f-d36e598607fc",
+   "event_ts": "2026-12-26T20:59:59.531000Z",
+   "wiki": "frwiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q96825770",
+   "title": "Cow-girl",
    "is_bot": false,
-   "length_old": 4947,
-   "length_new": 5011
+   "length_old": 547,
+   "length_new": 540
   },
   {
-   "event_id": "6fa621b6-752f-475b-9cde-8ff65bdeceaf",
-   "event_ts": "2026-12-26T16:35:57.062000Z",
-   "wiki": "wikidatawiki",
+   "event_id": "ba45edf4-37fa-4df2-afd7-b2e2ef7d9f83",
+   "event_ts": "2026-12-26T21:00:04.519000Z",
+   "wiki": "simplewiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q96825731",
-   "is_bot": false,
-   "length_old": 4195,
-   "length_new": 4259
+   "title": "Supreme Court of Korea",
+   "is_bot": true,
+   "length_old": 1149,
+   "length_new": 1134
   },
   {
-   "event_id": "9bd7acbe-0dcc-40f2-b123-052778b2d23c",
-   "event_ts": "2026-12-26T16:37:15.112000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "Q143110659",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": 5974
-  },
-  {
-   "event_id": "22ed7f0a-de83-4cec-aecb-d95af73871fb",
-   "event_ts": "2026-12-26T16:36:02.900000Z",
-   "wiki": "enwiki",
+   "event_id": "1f00b387-f571-4af6-b0f8-021115ee208d",
+   "event_ts": "2026-12-26T21:01:34.772000Z",
+   "wiki": "eswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Pages using infobox building with unknown parameters",
+   "title": "Categor\u00eda:Deporte en Noruega en 2016",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "8b8ce480-c9cb-4bd6-a0a3-9510dc660bed",
-   "event_ts": "2026-12-26T16:35:55.602000Z",
+   "event_id": "31f18f6c-539c-4669-990d-44820d70a8be",
+   "event_ts": "2026-12-26T21:00:10.251000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q89019338",
+   "title": "Q37532558",
+   "is_bot": true,
+   "length_old": 44176,
+   "length_new": 44241
+  },
+  {
+   "event_id": "47045127-4a47-4a31-bf89-38c9c630b707",
+   "event_ts": "2026-12-26T21:00:31.550000Z",
+   "wiki": "abwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0410\u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0430:\u049a\u044b\u0440\u04ad\u0442\u04d9\u044b\u043b\u0430 \u0430\u0442\u04d9\u044b\u043b\u0430\u04bf\u0430\u0446\u04d9\u049b\u04d9\u0430",
    "is_bot": false,
-   "length_old": 10543,
-   "length_new": 10623
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "6ccda9b4-e58c-4456-8eee-a6effddf4b6f",
+   "event_ts": "2026-12-26T20:59:53.561000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q180194",
+   "is_bot": false,
+   "length_old": 47503,
+   "length_new": 47857
+  },
+  {
+   "event_id": "aa9c6c47-4a31-424b-8840-6009dd42c856",
+   "event_ts": "2026-12-26T21:01:38.571000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Official Gazettes of South Korea in 2002",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e5875650-e972-4269-bd7f-8df4dd3a3a45",
+   "event_ts": "2026-12-26T21:00:02.663000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Images from Mapillary uploaded with Curator",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "3f88adb6-9b34-4a83-904d-fd1b84e0b36a",
+   "event_ts": "2026-12-26T21:00:46.899000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution 4.0 missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b5b4dab1-97a1-4007-8d6a-7f171114c0b5",
+   "event_ts": "2026-12-26T21:00:25.816000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q88467580",
+   "is_bot": false,
+   "length_old": 10556,
+   "length_new": 10636
+  },
+  {
+   "event_id": "c227b39f-4c51-423b-aaa1-7d2c8787bdc2",
+   "event_ts": "2026-12-26T21:00:23.527000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Endriky ny matoanteny amin'ny teny italiana",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +259,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4793,
+   "observed": 4537,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +305,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4793,
-    "silver": 4793,
+    "bronze": 4537,
+    "silver": 4537,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +319,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2853,
-    "gold_edits": 2853
+    "silver_edits": 2864,
+    "gold_edits": 2864
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +339,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2853,
-  "bot_share": 0.3509,
+  "edits": 2864,
+  "bot_share": 0.3886,
   "top_wikis": [
    {
     "wiki": "wikidatawiki",
-    "edits": 1243
+    "edits": 1197
    },
    {
     "wiki": "commonswiki",
-    "edits": 621
+    "edits": 598
    },
    {
     "wiki": "enwiki",
-    "edits": 223
+    "edits": 217
    },
    {
-    "wiki": "rowiki",
-    "edits": 81
+    "wiki": "kowikisource",
+    "edits": 105
    },
    {
-    "wiki": "ruwiki",
-    "edits": 63
+    "wiki": "simplewiki",
+    "edits": 95
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q143000500",
-    "edits": 16
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q56052783",
+    "title": "Q143002613",
     "edits": 14
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q51176294",
+    "title": "Q138410440",
     "edits": 9
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q143000535",
+    "title": "Q141795382",
     "edits": 8
    },
    {
-    "wiki": "arwiki",
-    "title": "\u0634\u062a\u064a\u0641\u0627\u0646\u064a \u062a\u0633\u0641\u0627\u064a\u062c",
-    "edits": 6
+    "wiki": "wikidatawiki",
+    "title": "Q143118751",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142956373",
+    "edits": 7
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 52995,
-  "silver.recentchange": 52993,
+  "bronze.recentchange": 57532,
+  "silver.recentchange": 57530,
   "silver.quarantine": 2,
-  "gold.edits_per_wiki_hour": 1008,
-  "gold.bot_share_hour": 12,
-  "gold.top_pages_hour": 120,
+  "gold.edits_per_wiki_hour": 1119,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +406,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51976180677"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52007800368"
  },
  "schema_version": 1
 }

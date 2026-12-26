@@ -1,0 +1,412 @@
+{
+ "run_id": "20261226T205952Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-26T20:59:52Z",
+ "status": "passed",
+ "finished_at": "2026-12-26T21:02:28Z",
+ "duration_s": 155.3,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 4537,
+  "bytes": 5862629,
+  "window_start": "2026-12-26T20:59:53Z",
+  "window_end": "2026-12-26T21:01:52Z"
+ },
+ "partitions": [
+  "2026-12-26T20",
+  "2026-12-26T21"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-26T20:59:52Z",
+   "duration_s": 120.03,
+   "rows_in": null,
+   "rows_out": 4537,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-26T21:01:52Z",
+   "duration_s": 12.17,
+   "rows_in": 4537,
+   "rows_out": 4537,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-26T20",
+     "2026-12-26T21"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-26T21:02:04Z",
+   "duration_s": 0.18,
+   "rows_in": 4537,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-26T21:02:05Z",
+   "duration_s": 8.1,
+   "rows_in": 4537,
+   "rows_out": 4537,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-26T21:02:13Z",
+   "duration_s": 10.26,
+   "rows_in": 4537,
+   "rows_out": 133,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 111,
+     "gold.bot_share_hour": 2,
+     "gold.top_pages_hour": 20
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-26T21:02:23Z",
+   "duration_s": 2.6,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-26T21:02:26Z",
+   "duration_s": 1.95,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 0,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4537,
+  "bronze": 4537,
+  "silver": 4537,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "4cf18d08-bac3-4bea-ab6e-d8aa0e2500ca",
+   "event_ts": "2026-12-26T21:01:43.059000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Begehung der Baustelle Rauhbachbr\u00fccke (2026-12-26) (ORqUiXLMfjFSIGJx9WaABN)",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "aa700419-fba0-4725-976f-d36e598607fc",
+   "event_ts": "2026-12-26T20:59:59.531000Z",
+   "wiki": "frwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Cow-girl",
+   "is_bot": false,
+   "length_old": 547,
+   "length_new": 540
+  },
+  {
+   "event_id": "ba45edf4-37fa-4df2-afd7-b2e2ef7d9f83",
+   "event_ts": "2026-12-26T21:00:04.519000Z",
+   "wiki": "simplewiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Supreme Court of Korea",
+   "is_bot": true,
+   "length_old": 1149,
+   "length_new": 1134
+  },
+  {
+   "event_id": "1f00b387-f571-4af6-b0f8-021115ee208d",
+   "event_ts": "2026-12-26T21:01:34.772000Z",
+   "wiki": "eswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Categor\u00eda:Deporte en Noruega en 2016",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "31f18f6c-539c-4669-990d-44820d70a8be",
+   "event_ts": "2026-12-26T21:00:10.251000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q37532558",
+   "is_bot": true,
+   "length_old": 44176,
+   "length_new": 44241
+  },
+  {
+   "event_id": "47045127-4a47-4a31-bf89-38c9c630b707",
+   "event_ts": "2026-12-26T21:00:31.550000Z",
+   "wiki": "abwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0410\u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0430:\u049a\u044b\u0440\u04ad\u0442\u04d9\u044b\u043b\u0430 \u0430\u0442\u04d9\u044b\u043b\u0430\u04bf\u0430\u0446\u04d9\u049b\u04d9\u0430",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "6ccda9b4-e58c-4456-8eee-a6effddf4b6f",
+   "event_ts": "2026-12-26T20:59:53.561000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q180194",
+   "is_bot": false,
+   "length_old": 47503,
+   "length_new": 47857
+  },
+  {
+   "event_id": "aa9c6c47-4a31-424b-8840-6009dd42c856",
+   "event_ts": "2026-12-26T21:01:38.571000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Official Gazettes of South Korea in 2002",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e5875650-e972-4269-bd7f-8df4dd3a3a45",
+   "event_ts": "2026-12-26T21:00:02.663000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Images from Mapillary uploaded with Curator",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "3f88adb6-9b34-4a83-904d-fd1b84e0b36a",
+   "event_ts": "2026-12-26T21:00:46.899000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution 4.0 missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b5b4dab1-97a1-4007-8d6a-7f171114c0b5",
+   "event_ts": "2026-12-26T21:00:25.816000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q88467580",
+   "is_bot": false,
+   "length_old": 10556,
+   "length_new": 10636
+  },
+  {
+   "event_id": "c227b39f-4c51-423b-aaa1-7d2c8787bdc2",
+   "event_ts": "2026-12-26T21:00:23.527000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Endriky ny matoanteny amin'ny teny italiana",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4537,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4537,
+    "silver": 4537,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2864,
+    "gold_edits": 2864
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2864,
+  "bot_share": 0.3886,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 1197
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 598
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 217
+   },
+   {
+    "wiki": "kowikisource",
+    "edits": 105
+   },
+   {
+    "wiki": "simplewiki",
+    "edits": 95
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143002613",
+    "edits": 14
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q138410440",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q141795382",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143118751",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q142956373",
+    "edits": 7
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 57532,
+  "silver.recentchange": 57530,
+  "silver.quarantine": 2,
+  "gold.edits_per_wiki_hour": 1119,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52007800368"
+ },
+ "schema_version": 1
+}
