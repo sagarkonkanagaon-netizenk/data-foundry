@@ -1,0 +1,410 @@
+{
+ "run_id": "20261226T102328Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-26T10:23:28Z",
+ "status": "passed",
+ "finished_at": "2026-12-26T10:26:50Z",
+ "duration_s": 201.79,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 5411,
+  "bytes": 7254726,
+  "window_start": "2026-12-26T10:23:28Z",
+  "window_end": "2026-12-26T10:25:28Z"
+ },
+ "partitions": [
+  "2026-12-26T10"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-26T10:23:28Z",
+   "duration_s": 120.02,
+   "rows_in": null,
+   "rows_out": 5411,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-26T10:25:28Z",
+   "duration_s": 8.15,
+   "rows_in": 5411,
+   "rows_out": 5411,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-26T10"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-26T10:25:36Z",
+   "duration_s": 0.18,
+   "rows_in": 5411,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-26T10:25:36Z",
+   "duration_s": 5.89,
+   "rows_in": 5411,
+   "rows_out": 5411,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-26T10:25:42Z",
+   "duration_s": 6.65,
+   "rows_in": 5411,
+   "rows_out": 99,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 88,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-26T10:25:49Z",
+   "duration_s": 2.46,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-26T10:25:51Z",
+   "duration_s": 58.43,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 8405,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5411,
+  "bronze": 5411,
+  "silver": 5411,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "467e5d89-1f57-4ae9-a1de-8e58a4cb3142",
+   "event_ts": "2026-12-26T10:23:44.534000Z",
+   "wiki": "cawiki",
+   "change_type": "edit",
+   "namespace": 2,
+   "title": "Usuari:Alzinous/provesSS",
+   "is_bot": false,
+   "length_old": 195992,
+   "length_new": 10565
+  },
+  {
+   "event_id": "80d65f78-139e-43d1-b4e3-73ca242d2457",
+   "event_ts": "2026-12-26T10:24:34.934000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:Gregg-Shorthand-Dictionary-Anniversary-P176-Protestantism.webp",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c509e80c-3e98-4460-8b0c-0a40585138ab",
+   "event_ts": "2026-12-26T10:24:35.698000Z",
+   "wiki": "plwiki",
+   "change_type": "edit",
+   "namespace": 1,
+   "title": "Dyskusja:Tina Charles (koszykarka)",
+   "is_bot": true,
+   "length_old": 2081,
+   "length_new": 2393
+  },
+  {
+   "event_id": "d915695f-e645-4e09-887f-f30cb10967c0",
+   "event_ts": "2026-12-26T10:23:45.646000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q143074339",
+   "is_bot": false,
+   "length_old": 5656,
+   "length_new": 6092
+  },
+  {
+   "event_id": "b39496fd-fd50-483a-95d5-17b2f6b03195",
+   "event_ts": "2026-12-26T10:24:05.584000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q36975924",
+   "is_bot": true,
+   "length_old": 75632,
+   "length_new": 95110
+  },
+  {
+   "event_id": "f6224048-d3f3-4c44-8cf5-92ec0882fb2c",
+   "event_ts": "2026-12-26T10:24:22.339000Z",
+   "wiki": "kowiki",
+   "change_type": "new",
+   "namespace": 1,
+   "title": "\ud1a0\ub860:\ub78c\uc790\uc6b0\uc5b4-\ud0c0\uc6b4\uc820\ub4dc \ud6a8\uacfc",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 65
+  },
+  {
+   "event_id": "7ea8f4cc-f681-4e2f-9543-255a93023721",
+   "event_ts": "2026-12-26T10:24:28.446000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Opole Ko\u015bci\u00f3\u0142 Matki Boskiej Bolesnej i \u015bw. Wojciecha 03.jpg",
+   "is_bot": true,
+   "length_old": 7874,
+   "length_new": 9901
+  },
+  {
+   "event_id": "02d28945-c262-447f-9630-8aa955a5e2ec",
+   "event_ts": "2026-12-26T10:24:48.463000Z",
+   "wiki": "urwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0632\u0645\u0631\u06c1:\u0644\u0628\u0646\u0627\u0646\u06cc \u06c1\u0645 \u062c\u0646\u0633 \u067e\u0631\u0633\u062a \u0645\u0631\u062f",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "7a8992eb-2759-475a-b8a7-1d7c2986d0c4",
+   "event_ts": "2026-12-26T10:23:45.905000Z",
+   "wiki": "enwiki",
+   "change_type": "log",
+   "namespace": 2,
+   "title": "User:Akej dr",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9e7ef51c-0ab2-4514-a5d4-52007db61497",
+   "event_ts": "2026-12-26T10:24:31.130000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:NASA GAPE files uploaded by OptimusPrimeBot",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "acaf77da-b6b8-4ecb-931b-638db9153c13",
+   "event_ts": "2026-12-26T10:23:54.888000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q136386682",
+   "is_bot": false,
+   "length_old": 3521,
+   "length_new": 3519
+  },
+  {
+   "event_id": "3db238fa-9aa9-4826-8bbe-e3fad0f139cd",
+   "event_ts": "2026-12-26T10:24:33.735000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q143074374",
+   "is_bot": false,
+   "length_old": 5563,
+   "length_new": 5999
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5411,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5411,
+    "silver": 5411,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 3463,
+    "gold_edits": 3463
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 3463,
+  "bot_share": 0.3959,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 1703
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 883
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 151
+   },
+   {
+    "wiki": "kowikisource",
+    "edits": 112
+   },
+   {
+    "wiki": "rowiki",
+    "edits": 80
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1834796",
+    "edits": 11
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1834797",
+    "edits": 11
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1834798",
+    "edits": 11
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1834799",
+    "edits": 11
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1834800",
+    "edits": 11
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 53229,
+  "silver.recentchange": 53227,
+  "silver.quarantine": 2,
+  "gold.edits_per_wiki_hour": 1009,
+  "gold.bot_share_hour": 12,
+  "gold.top_pages_hour": 120,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/51934137982"
+ },
+ "schema_version": 1
+}
