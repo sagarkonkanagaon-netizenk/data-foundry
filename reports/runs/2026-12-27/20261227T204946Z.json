@@ -1,0 +1,410 @@
+{
+ "run_id": "20261227T204946Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-27T20:49:46Z",
+ "status": "passed",
+ "finished_at": "2026-12-27T20:54:01Z",
+ "duration_s": 255.11,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 4332,
+  "bytes": 5564342,
+  "window_start": "2026-12-27T20:49:46Z",
+  "window_end": "2026-12-27T20:51:46Z"
+ },
+ "partitions": [
+  "2026-12-27T20"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-27T20:49:46Z",
+   "duration_s": 120.0,
+   "rows_in": null,
+   "rows_out": 4332,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-27T20:51:46Z",
+   "duration_s": 13.07,
+   "rows_in": 4332,
+   "rows_out": 4332,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-27T20"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-27T20:51:59Z",
+   "duration_s": 0.22,
+   "rows_in": 4332,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-27T20:51:59Z",
+   "duration_s": 9.27,
+   "rows_in": 4332,
+   "rows_out": 4332,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-27T20:52:08Z",
+   "duration_s": 10.98,
+   "rows_in": 4332,
+   "rows_out": 95,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 84,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-27T20:52:19Z",
+   "duration_s": 3.64,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-27T20:52:23Z",
+   "duration_s": 97.92,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 9429,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4332,
+  "bronze": 4332,
+  "silver": 4332,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "1a54db97-c63b-4f01-a893-3721cf79ea85",
+   "event_ts": "2026-12-27T20:50:09.079000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "d72faa43-990b-419c-bb25-5f21e4481386",
+   "event_ts": "2026-12-27T20:51:06.964000Z",
+   "wiki": "cebwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "McCormick Peak (bukid sa Tinipong Bansa, Montana)",
+   "is_bot": true,
+   "length_old": 7114,
+   "length_new": 7130
+  },
+  {
+   "event_id": "aec717ab-fdb1-40b9-82cd-08cc32b14122",
+   "event_ts": "2026-12-27T20:51:21.717000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:KTWP9887.jpg",
+   "is_bot": true,
+   "length_old": 8304,
+   "length_new": 10332
+  },
+  {
+   "event_id": "a30df9c6-04de-4bc1-8e91-1a6107075746",
+   "event_ts": "2026-12-27T20:51:34.392000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Self-published work missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "68648acf-3cc3-4618-bcf3-a05645a6920b",
+   "event_ts": "2026-12-27T20:51:04.643000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:\"Colombe de la paix\" \u00e0 Gen\u00e8ve (2026).jpg",
+   "is_bot": true,
+   "length_old": 6080,
+   "length_new": 8107
+  },
+  {
+   "event_id": "a3c55fb3-1386-451a-8667-18e6c6c4f0fe",
+   "event_ts": "2026-12-27T20:51:40.061000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:PASGDB34.jpg",
+   "is_bot": true,
+   "length_old": 4031,
+   "length_new": 6054
+  },
+  {
+   "event_id": "7295767b-f80c-46d8-b036-9c50dafe400e",
+   "event_ts": "2026-12-27T20:51:33.789000Z",
+   "wiki": "lvwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategorija:Visi Vikip\u0113dijas uzlabojamie raksti",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ca512b0d-131c-4756-b829-a0ea6572f6da",
+   "event_ts": "2026-12-27T20:50:47.250000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Taken with Nikon Z 9",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ac1e6955-a2ef-43cd-89af-c6b8ad5a3c2a",
+   "event_ts": "2026-12-27T20:49:49.502000Z",
+   "wiki": "arwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u062c\u0645\u064a\u0639 \u0627\u0644\u0645\u0642\u0627\u0644\u0627\u062a \u0627\u0644\u064a\u062a\u064a\u0645\u0629",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "054d3b5f-7367-46a5-a030-631c4533b6e7",
+   "event_ts": "2026-12-27T20:51:37.769000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD US expired",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "633f1b88-05fa-47d1-8709-7f4fb19d880f",
+   "event_ts": "2026-12-27T20:51:13.050000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Dutch pronunciation",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "cf2f0312-8924-4dbc-9168-257d0306f19f",
+   "event_ts": "2026-12-27T20:50:34.877000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Eastern District of the Lutheran Church \u2013 Missouri Synod",
+   "is_bot": true,
+   "length_old": 6738,
+   "length_new": 6738
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4332,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4332,
+    "silver": 4332,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2522,
+    "gold_edits": 2522
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2522,
+  "bot_share": 0.2791,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 952
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 687
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 258
+   },
+   {
+    "wiki": "kaawiki",
+    "edits": 90
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 51
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "plwiki",
+    "title": "Dyskusja:Turniej olimpijski w pi\u0142ce siatkowej m\u0119\u017cczyzn 2012/Grupa A",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q136160351",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q118947686",
+    "edits": 9
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Madeira - North - Ribeira de Janela Cascata \u00c1gua d'Alto DSCF1482 (52619989169).jpg",
+    "edits": 8
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Madeira - North - Ribeira de Janela Seixal DSCF1485 (52619722581).jpg",
+    "edits": 8
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 57749,
+  "silver.recentchange": 57747,
+  "silver.quarantine": 2,
+  "gold.edits_per_wiki_hour": 1088,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52169415409"
+ },
+ "schema_version": 1
+}
