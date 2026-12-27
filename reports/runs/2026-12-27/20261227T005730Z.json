@@ -1,0 +1,410 @@
+{
+ "run_id": "20261227T005730Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-27T00:57:30Z",
+ "status": "passed",
+ "finished_at": "2026-12-27T01:01:51Z",
+ "duration_s": 261.37,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.3,
+  "events": 4336,
+  "bytes": 5512215,
+  "window_start": "2026-12-27T00:57:30Z",
+  "window_end": "2026-12-27T00:59:29Z"
+ },
+ "partitions": [
+  "2026-12-27T00"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-27T00:57:30Z",
+   "duration_s": 120.27,
+   "rows_in": null,
+   "rows_out": 4336,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-27T00:59:30Z",
+   "duration_s": 12.77,
+   "rows_in": 4336,
+   "rows_out": 4336,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-27T00"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-27T00:59:43Z",
+   "duration_s": 0.24,
+   "rows_in": 4336,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-27T00:59:43Z",
+   "duration_s": 9.45,
+   "rows_in": 4336,
+   "rows_out": 4336,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-27T00:59:53Z",
+   "duration_s": 11.32,
+   "rows_in": 4336,
+   "rows_out": 88,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 77,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-27T01:00:04Z",
+   "duration_s": 3.41,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-27T01:00:07Z",
+   "duration_s": 103.92,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 9525,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4336,
+  "bronze": 4336,
+  "silver": 4336,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "14d36634-c24d-4427-90e9-45715959eb19",
+   "event_ts": "2026-12-27T00:57:56.221000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-PD-Mark",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "07c92357-7cb3-4040-8a5b-eb7711d2d171",
+   "event_ts": "2026-12-27T00:58:22.010000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with no machine-readable author",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b79e1881-7e03-4da6-b9fd-05f2a320a3ba",
+   "event_ts": "2026-12-27T00:58:46.478000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "Q143119799",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "3ec77908-2665-49ba-ac20-e797cd6a915d",
+   "event_ts": "2026-12-27T00:58:36.774000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Ocyptamus cf. croceus (Austen), Syrphidae, Atlantic forest, northern littoral of Bahia, Brazil (19518711193).jpg",
+   "is_bot": false,
+   "length_old": 11554,
+   "length_new": 11591
+  },
+  {
+   "event_id": "140a17af-6a8b-488e-9e7e-1e6acc517760",
+   "event_ts": "2026-12-27T00:59:00.466000Z",
+   "wiki": "kowiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\ubd84\ub958:\uc911\ubcf5\ub41c \uac01\uc8fc \uc774\ub984\uc774 \uc788\ub294 \ubb38\uc11c",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b159261e-4d23-4d34-a96b-805f62dba544",
+   "event_ts": "2026-12-27T00:59:13.957000Z",
+   "wiki": "kowiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\ubd84\ub958:\uc5d0\ucf70\ub3c4\ub974\uc758 \uc678\uad6d\uc778 \ub0a8\uc790 \ucd95\uad6c \uc120\uc218",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a1fa4b31-16de-4ccd-8e55-e8430129552a",
+   "event_ts": "2026-12-27T00:58:22.329000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Minas da Ervedosa 11.jpg",
+   "is_bot": true,
+   "length_old": 6739,
+   "length_new": 8767
+  },
+  {
+   "event_id": "9bf1adbb-bccf-4efc-a7d9-79361d314342",
+   "event_ts": "2026-12-27T00:57:32.050000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-PD-Mark",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "b6b4eb61-5da7-4b12-bfac-55fd9e1f21b1",
+   "event_ts": "2026-12-27T00:59:02.946000Z",
+   "wiki": "rowiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Parcul Central ,,Mihai Volontir\" din Balti",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 65
+  },
+  {
+   "event_id": "705397ad-bcff-4b9b-ac44-d05e3d890573",
+   "event_ts": "2026-12-27T00:59:21.350000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:CC-BY-4.0",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "7ed09bb0-df6b-419d-8fad-8c5e71a0cdf0",
+   "event_ts": "2026-12-27T00:59:01.430000Z",
+   "wiki": "zhwiki",
+   "change_type": "edit",
+   "namespace": 3,
+   "title": "User talk:Day everly",
+   "is_bot": false,
+   "length_old": 1844,
+   "length_new": 2465
+  },
+  {
+   "event_id": "825421c0-f4c5-4a47-a82f-72b4cdf6f556",
+   "event_ts": "2026-12-27T00:58:46.528000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:Panneau Sortie Berz\u00e9 Ch\u00e2tel Route Mutte - Berz\u00e9-le-Ch\u00e2tel (FR71) - 2026-12-26 - 2.jpg",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4336,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4336,
+    "silver": 4336,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2345,
+    "gold_edits": 2345
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2345,
+  "bot_share": 0.4414,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 746
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 423
+   },
+   {
+    "wiki": "rowiktionary",
+    "edits": 273
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 241
+   },
+   {
+    "wiki": "kowikisource",
+    "edits": 102
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q125622138",
+    "edits": 11
+   },
+   {
+    "wiki": "zhwiki",
+    "title": "Wikipedia:\u6b0a\u9650\u7533\u8acb/\u7533\u8acbIP\u5c01\u7981\u8c41\u514d\u6b0a",
+    "edits": 11
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143131569",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q104034794",
+    "edits": 8
+   },
+   {
+    "wiki": "plwiki",
+    "title": "Dyskusja:Toru\u0144",
+    "edits": 7
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 57162,
+  "silver.recentchange": 57160,
+  "silver.quarantine": 2,
+  "gold.edits_per_wiki_hour": 1094,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52034709161"
+ },
+ "schema_version": 1
+}
