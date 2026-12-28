@@ -1,0 +1,410 @@
+{
+ "run_id": "20261228T012437Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-28T01:24:37Z",
+ "status": "passed",
+ "finished_at": "2026-12-28T01:28:58Z",
+ "duration_s": 261.32,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.2,
+  "events": 4240,
+  "bytes": 5777104,
+  "window_start": "2026-12-28T01:24:37Z",
+  "window_end": "2026-12-28T01:26:37Z"
+ },
+ "partitions": [
+  "2026-12-28T01"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-28T01:24:37Z",
+   "duration_s": 120.22,
+   "rows_in": null,
+   "rows_out": 4240,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-28T01:26:37Z",
+   "duration_s": 13.55,
+   "rows_in": 4240,
+   "rows_out": 4240,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-28T01"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-28T01:26:51Z",
+   "duration_s": 0.16,
+   "rows_in": 4240,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-28T01:26:51Z",
+   "duration_s": 9.75,
+   "rows_in": 4240,
+   "rows_out": 4240,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-28T01:27:00Z",
+   "duration_s": 11.06,
+   "rows_in": 4240,
+   "rows_out": 83,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 72,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-28T01:27:12Z",
+   "duration_s": 3.43,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-28T01:27:15Z",
+   "duration_s": 103.15,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 5074,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4240,
+  "bronze": 4240,
+  "silver": 4240,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "1d3bf4ca-7c50-4a8a-925b-8d69232167d8",
+   "event_ts": "2026-12-28T01:26:31.729000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:GOES imagery of Tropical Storm Cristobal (2026) (EXTENT 3)",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "86695a2e-8909-4f82-8613-0468f94eb39b",
+   "event_ts": "2026-12-28T01:25:22.711000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q116535627",
+   "is_bot": false,
+   "length_old": 11744,
+   "length_new": 12113
+  },
+  {
+   "event_id": "51358e02-2ec2-40c6-8c20-7e6833496581",
+   "event_ts": "2026-12-28T01:25:08.048000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 3,
+   "title": "User talk:Adam37",
+   "is_bot": true,
+   "length_old": 43213,
+   "length_new": 44041
+  },
+  {
+   "event_id": "c2f2a9e3-d159-4639-bf5e-a88da3f0a7b4",
+   "event_ts": "2026-12-28T01:25:55.017000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q139444847",
+   "is_bot": true,
+   "length_old": 9014,
+   "length_new": 10749
+  },
+  {
+   "event_id": "cfb3d304-fd96-4476-9df3-0163928d30d4",
+   "event_ts": "2026-12-28T01:25:09.652000Z",
+   "wiki": "bnwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u09ac\u09bf\u09b7\u09af\u09bc\u09b6\u09cd\u09b0\u09c7\u09a3\u09c0:\u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u0996\u09cd\u09af\u09be\u09a4 \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7 \u09b8\u09c3\u09b7\u09cd\u099f\u09bf\u0995\u09b0\u09a3\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u0989\u09aa\u09b8\u09cd\u09a5\u09be\u09aa\u09a8",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "6ed1bf88-97dc-41b8-add7-410bd16f8ce0",
+   "event_ts": "2026-12-28T01:26:21.310000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q87577463",
+   "is_bot": false,
+   "length_old": 14446,
+   "length_new": 14526
+  },
+  {
+   "event_id": "e784c15a-1a95-4950-8a7b-a085f8a37548",
+   "event_ts": "2026-12-28T01:26:11.195000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Moscow, new Electrozavodsky footbridge, May 2025 63.jpg",
+   "is_bot": true,
+   "length_old": 6334,
+   "length_new": 8361
+  },
+  {
+   "event_id": "abfba7fd-a8b1-4584-ba4b-afcf6df87775",
+   "event_ts": "2026-12-28T01:24:55.292000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q20353601",
+   "is_bot": false,
+   "length_old": 7968,
+   "length_new": 8076
+  },
+  {
+   "event_id": "87ab2615-ebe5-4ff4-bb14-80114ad9a575",
+   "event_ts": "2026-12-28T01:25:28.953000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q143177097",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 8298
+  },
+  {
+   "event_id": "a76ece23-1469-4ec6-bb13-195aca7450fd",
+   "event_ts": "2026-12-28T01:26:33.673000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q137926822",
+   "is_bot": false,
+   "length_old": 24945,
+   "length_new": 25741
+  },
+  {
+   "event_id": "8620ad1d-e2b6-4547-95ab-2d75961e6b8a",
+   "event_ts": "2026-12-28T01:26:01.039000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q19815594",
+   "is_bot": false,
+   "length_old": 61254,
+   "length_new": 61646
+  },
+  {
+   "event_id": "a2b41931-2342-4257-bac4-a8e736bf34a2",
+   "event_ts": "2026-12-28T01:25:45.127000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution-Share Alike missing SDC copyright status",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4240,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4240,
+    "silver": 4240,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 3113,
+    "gold_edits": 3113
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 3113,
+  "bot_share": 0.3967,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 1897
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 623
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 187
+   },
+   {
+    "wiki": "eswiki",
+    "edits": 30
+   },
+   {
+    "wiki": "kowiki",
+    "edits": 27
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q114551595",
+    "edits": 42
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q324868",
+    "edits": 21
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q55553684",
+    "edits": 16
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q3089915",
+    "edits": 13
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q4182238",
+    "edits": 10
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 59492,
+  "silver.recentchange": 59490,
+  "silver.quarantine": 2,
+  "gold.edits_per_wiki_hour": 1091,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52201938470"
+ },
+ "schema_version": 1
+}

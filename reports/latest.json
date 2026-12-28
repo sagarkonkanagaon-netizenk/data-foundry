@@ -1,52 +1,52 @@
 {
- "run_id": "20261227T204946Z",
+ "run_id": "20261228T012437Z",
  "trigger": "schedule",
- "started_at": "2026-12-27T20:49:46Z",
+ "started_at": "2026-12-28T01:24:37Z",
  "status": "passed",
- "finished_at": "2026-12-27T20:54:01Z",
- "duration_s": 255.11,
+ "finished_at": "2026-12-28T01:28:58Z",
+ "duration_s": 261.32,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.0,
-  "events": 4332,
-  "bytes": 5564342,
-  "window_start": "2026-12-27T20:49:46Z",
-  "window_end": "2026-12-27T20:51:46Z"
+  "sample_seconds": 120.2,
+  "events": 4240,
+  "bytes": 5777104,
+  "window_start": "2026-12-28T01:24:37Z",
+  "window_end": "2026-12-28T01:26:37Z"
  },
  "partitions": [
-  "2026-12-27T20"
+  "2026-12-28T01"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-27T20:49:46Z",
-   "duration_s": 120.0,
+   "started_at": "2026-12-28T01:24:37Z",
+   "duration_s": 120.22,
    "rows_in": null,
-   "rows_out": 4332,
+   "rows_out": 4240,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-27T20:51:46Z",
-   "duration_s": 13.07,
-   "rows_in": 4332,
-   "rows_out": 4332,
+   "started_at": "2026-12-28T01:26:37Z",
+   "duration_s": 13.55,
+   "rows_in": 4240,
+   "rows_out": 4240,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-27T20"
+     "2026-12-28T01"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-27T20:51:59Z",
-   "duration_s": 0.22,
-   "rows_in": 4332,
+   "started_at": "2026-12-28T01:26:51Z",
+   "duration_s": 0.16,
+   "rows_in": 4240,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-27T20:51:59Z",
-   "duration_s": 9.27,
-   "rows_in": 4332,
-   "rows_out": 4332,
+   "started_at": "2026-12-28T01:26:51Z",
+   "duration_s": 9.75,
+   "rows_in": 4240,
+   "rows_out": 4240,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-27T20:52:08Z",
-   "duration_s": 10.98,
-   "rows_in": 4332,
-   "rows_out": 95,
+   "started_at": "2026-12-28T01:27:00Z",
+   "duration_s": 11.06,
+   "rows_in": 4240,
+   "rows_out": 83,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 84,
+     "gold.edits_per_wiki_hour": 72,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-27T20:52:19Z",
-   "duration_s": 3.64,
+   "started_at": "2026-12-28T01:27:12Z",
+   "duration_s": 3.43,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-27T20:52:23Z",
-   "duration_s": 97.92,
+   "started_at": "2026-12-28T01:27:15Z",
+   "duration_s": 103.15,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 9429,
+    "rows_deleted": 5074,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4332,
-  "bronze": 4332,
-  "silver": 4332,
+  "landed": 4240,
+  "bronze": 4240,
+  "silver": 4240,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "1a54db97-c63b-4f01-a893-3721cf79ea85",
-   "event_ts": "2026-12-27T20:50:09.079000Z",
+   "event_id": "1d3bf4ca-7c50-4a8a-925b-8d69232167d8",
+   "event_ts": "2026-12-28T01:26:31.729000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
+   "title": "Category:GOES imagery of Tropical Storm Cristobal (2026) (EXTENT 3)",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "d72faa43-990b-419c-bb25-5f21e4481386",
-   "event_ts": "2026-12-27T20:51:06.964000Z",
-   "wiki": "cebwiki",
+   "event_id": "86695a2e-8909-4f82-8613-0468f94eb39b",
+   "event_ts": "2026-12-28T01:25:22.711000Z",
+   "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "McCormick Peak (bukid sa Tinipong Bansa, Montana)",
-   "is_bot": true,
-   "length_old": 7114,
-   "length_new": 7130
-  },
-  {
-   "event_id": "aec717ab-fdb1-40b9-82cd-08cc32b14122",
-   "event_ts": "2026-12-27T20:51:21.717000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:KTWP9887.jpg",
-   "is_bot": true,
-   "length_old": 8304,
-   "length_new": 10332
-  },
-  {
-   "event_id": "a30df9c6-04de-4bc1-8e91-1a6107075746",
-   "event_ts": "2026-12-27T20:51:34.392000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Self-published work missing SDC copyright license",
+   "title": "Q116535627",
    "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "length_old": 11744,
+   "length_new": 12113
   },
   {
-   "event_id": "68648acf-3cc3-4618-bcf3-a05645a6920b",
-   "event_ts": "2026-12-27T20:51:04.643000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:\"Colombe de la paix\" \u00e0 Gen\u00e8ve (2026).jpg",
-   "is_bot": true,
-   "length_old": 6080,
-   "length_new": 8107
-  },
-  {
-   "event_id": "a3c55fb3-1386-451a-8667-18e6c6c4f0fe",
-   "event_ts": "2026-12-27T20:51:40.061000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:PASGDB34.jpg",
-   "is_bot": true,
-   "length_old": 4031,
-   "length_new": 6054
-  },
-  {
-   "event_id": "7295767b-f80c-46d8-b036-9c50dafe400e",
-   "event_ts": "2026-12-27T20:51:33.789000Z",
-   "wiki": "lvwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategorija:Visi Vikip\u0113dijas uzlabojamie raksti",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "ca512b0d-131c-4756-b829-a0ea6572f6da",
-   "event_ts": "2026-12-27T20:50:47.250000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Taken with Nikon Z 9",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "ac1e6955-a2ef-43cd-89af-c6b8ad5a3c2a",
-   "event_ts": "2026-12-27T20:49:49.502000Z",
-   "wiki": "arwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\u062a\u0635\u0646\u064a\u0641:\u062c\u0645\u064a\u0639 \u0627\u0644\u0645\u0642\u0627\u0644\u0627\u062a \u0627\u0644\u064a\u062a\u064a\u0645\u0629",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "054d3b5f-7367-46a5-a030-631c4533b6e7",
-   "event_ts": "2026-12-27T20:51:37.769000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:PD US expired",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "633f1b88-05fa-47d1-8709-7f4fb19d880f",
-   "event_ts": "2026-12-27T20:51:13.050000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Dutch pronunciation",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "cf2f0312-8924-4dbc-9168-257d0306f19f",
-   "event_ts": "2026-12-27T20:50:34.877000Z",
+   "event_id": "51358e02-2ec2-40c6-8c20-7e6833496581",
+   "event_ts": "2026-12-28T01:25:08.048000Z",
    "wiki": "enwiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "Eastern District of the Lutheran Church \u2013 Missouri Synod",
+   "namespace": 3,
+   "title": "User talk:Adam37",
    "is_bot": true,
-   "length_old": 6738,
-   "length_new": 6738
+   "length_old": 43213,
+   "length_new": 44041
+  },
+  {
+   "event_id": "c2f2a9e3-d159-4639-bf5e-a88da3f0a7b4",
+   "event_ts": "2026-12-28T01:25:55.017000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q139444847",
+   "is_bot": true,
+   "length_old": 9014,
+   "length_new": 10749
+  },
+  {
+   "event_id": "cfb3d304-fd96-4476-9df3-0163928d30d4",
+   "event_ts": "2026-12-28T01:25:09.652000Z",
+   "wiki": "bnwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u09ac\u09bf\u09b7\u09af\u09bc\u09b6\u09cd\u09b0\u09c7\u09a3\u09c0:\u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u0996\u09cd\u09af\u09be\u09a4 \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7 \u09b8\u09c3\u09b7\u09cd\u099f\u09bf\u0995\u09b0\u09a3\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u0989\u09aa\u09b8\u09cd\u09a5\u09be\u09aa\u09a8",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "6ed1bf88-97dc-41b8-add7-410bd16f8ce0",
+   "event_ts": "2026-12-28T01:26:21.310000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q87577463",
+   "is_bot": false,
+   "length_old": 14446,
+   "length_new": 14526
+  },
+  {
+   "event_id": "e784c15a-1a95-4950-8a7b-a085f8a37548",
+   "event_ts": "2026-12-28T01:26:11.195000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Moscow, new Electrozavodsky footbridge, May 2025 63.jpg",
+   "is_bot": true,
+   "length_old": 6334,
+   "length_new": 8361
+  },
+  {
+   "event_id": "abfba7fd-a8b1-4584-ba4b-afcf6df87775",
+   "event_ts": "2026-12-28T01:24:55.292000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q20353601",
+   "is_bot": false,
+   "length_old": 7968,
+   "length_new": 8076
+  },
+  {
+   "event_id": "87ab2615-ebe5-4ff4-bb14-80114ad9a575",
+   "event_ts": "2026-12-28T01:25:28.953000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q143177097",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 8298
+  },
+  {
+   "event_id": "a76ece23-1469-4ec6-bb13-195aca7450fd",
+   "event_ts": "2026-12-28T01:26:33.673000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q137926822",
+   "is_bot": false,
+   "length_old": 24945,
+   "length_new": 25741
+  },
+  {
+   "event_id": "8620ad1d-e2b6-4547-95ab-2d75961e6b8a",
+   "event_ts": "2026-12-28T01:26:01.039000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q19815594",
+   "is_bot": false,
+   "length_old": 61254,
+   "length_new": 61646
+  },
+  {
+   "event_id": "a2b41931-2342-4257-bac4-a8e736bf34a2",
+   "event_ts": "2026-12-28T01:25:45.127000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Creative Commons Attribution-Share Alike missing SDC copyright status",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4332,
+   "observed": 4240,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4332,
-    "silver": 4332,
+    "bronze": 4240,
+    "silver": 4240,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2522,
-    "gold_edits": 2522
+    "silver_edits": 3113,
+    "gold_edits": 3113
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2522,
-  "bot_share": 0.2791,
+  "edits": 3113,
+  "bot_share": 0.3967,
   "top_wikis": [
    {
     "wiki": "wikidatawiki",
-    "edits": 952
+    "edits": 1897
    },
    {
     "wiki": "commonswiki",
-    "edits": 687
+    "edits": 623
    },
    {
     "wiki": "enwiki",
-    "edits": 258
+    "edits": 187
    },
    {
-    "wiki": "kaawiki",
-    "edits": 90
+    "wiki": "eswiki",
+    "edits": 30
    },
    {
-    "wiki": "frwiki",
-    "edits": 51
+    "wiki": "kowiki",
+    "edits": 27
    }
   ],
   "top_pages": [
    {
-    "wiki": "plwiki",
-    "title": "Dyskusja:Turniej olimpijski w pi\u0142ce siatkowej m\u0119\u017cczyzn 2012/Grupa A",
-    "edits": 10
+    "wiki": "wikidatawiki",
+    "title": "Q114551595",
+    "edits": 42
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q136160351",
-    "edits": 10
+    "title": "Q324868",
+    "edits": 21
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q118947686",
-    "edits": 9
+    "title": "Q55553684",
+    "edits": 16
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Madeira - North - Ribeira de Janela Cascata \u00c1gua d'Alto DSCF1482 (52619989169).jpg",
-    "edits": 8
+    "wiki": "wikidatawiki",
+    "title": "Q3089915",
+    "edits": 13
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Madeira - North - Ribeira de Janela Seixal DSCF1485 (52619722581).jpg",
-    "edits": 8
+    "wiki": "wikidatawiki",
+    "title": "Q4182238",
+    "edits": 10
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 57749,
-  "silver.recentchange": 57747,
+  "bronze.recentchange": 59492,
+  "silver.recentchange": 59490,
   "silver.quarantine": 2,
-  "gold.edits_per_wiki_hour": 1088,
+  "gold.edits_per_wiki_hour": 1091,
   "gold.bot_share_hour": 14,
   "gold.top_pages_hour": 140,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52169415409"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52201938470"
  },
  "schema_version": 1
 }
