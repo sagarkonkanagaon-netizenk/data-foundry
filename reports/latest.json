@@ -1,54 +1,52 @@
 {
- "run_id": "20261228T095949Z",
+ "run_id": "20261228T205621Z",
  "trigger": "schedule",
- "started_at": "2026-12-28T09:59:49Z",
+ "started_at": "2026-12-28T20:56:21Z",
  "status": "passed",
- "finished_at": "2026-12-28T10:04:21Z",
- "duration_s": 271.74,
+ "finished_at": "2026-12-28T21:00:16Z",
+ "duration_s": 235.52,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 5346,
-  "bytes": 7068049,
-  "window_start": "2026-12-28T09:59:50Z",
-  "window_end": "2026-12-28T10:01:49Z"
+  "events": 5324,
+  "bytes": 7200915,
+  "window_start": "2026-12-28T20:56:21Z",
+  "window_end": "2026-12-28T20:58:21Z"
  },
  "partitions": [
-  "2026-12-28T09",
-  "2026-12-28T10"
+  "2026-12-28T20"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-28T09:59:49Z",
+   "started_at": "2026-12-28T20:56:21Z",
    "duration_s": 120.01,
    "rows_in": null,
-   "rows_out": 5346,
+   "rows_out": 5324,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-28T10:01:49Z",
-   "duration_s": 12.17,
-   "rows_in": 5346,
-   "rows_out": 5346,
+   "started_at": "2026-12-28T20:58:21Z",
+   "duration_s": 11.04,
+   "rows_in": 5324,
+   "rows_out": 5324,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-28T09",
-     "2026-12-28T10"
+     "2026-12-28T20"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-28T10:02:01Z",
-   "duration_s": 0.26,
-   "rows_in": 5346,
+   "started_at": "2026-12-28T20:58:32Z",
+   "duration_s": 0.3,
+   "rows_in": 5324,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -58,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-28T10:02:02Z",
-   "duration_s": 9.51,
-   "rows_in": 5346,
-   "rows_out": 5346,
+   "started_at": "2026-12-28T20:58:32Z",
+   "duration_s": 8.38,
+   "rows_in": 5324,
+   "rows_out": 5324,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -70,23 +68,23 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-28T10:02:11Z",
-   "duration_s": 10.44,
-   "rows_in": 5346,
-   "rows_out": 131,
+   "started_at": "2026-12-28T20:58:41Z",
+   "duration_s": 9.09,
+   "rows_in": 5324,
+   "rows_out": 89,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 109,
-     "gold.bot_share_hour": 2,
-     "gold.top_pages_hour": 20
+     "gold.edits_per_wiki_hour": 78,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
     }
    }
   },
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-28T10:02:22Z",
-   "duration_s": 3.5,
+   "started_at": "2026-12-28T20:58:50Z",
+   "duration_s": 3.14,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -97,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-28T10:02:25Z",
-   "duration_s": 115.85,
+   "started_at": "2026-12-28T20:58:53Z",
+   "duration_s": 83.56,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 7108,
+    "rows_deleted": 21851,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 5346,
-  "bronze": 5346,
-  "silver": 5346,
+  "landed": 5324,
+  "bronze": 5324,
+  "silver": 5324,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -122,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "fce41cac-7b2f-4c68-bef7-584de7bdeded",
-   "event_ts": "2026-12-28T10:01:41.618000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q48078511",
-   "is_bot": false,
-   "length_old": 10589,
-   "length_new": 11432
-  },
-  {
-   "event_id": "65b2b8dc-cfad-4c84-a153-c0670bde46f3",
-   "event_ts": "2026-12-28T10:00:46.292000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q92210905",
-   "is_bot": true,
-   "length_old": 26150,
-   "length_new": 26148
-  },
-  {
-   "event_id": "8e46c84c-47ad-49f0-bb79-3d35285ed2bf",
-   "event_ts": "2026-12-28T10:01:06.521000Z",
-   "wiki": "commonswiki",
+   "event_id": "cac99617-7233-4aba-bcf0-a3c8e8d6b656",
+   "event_ts": "2026-12-28T20:56:37.885000Z",
+   "wiki": "frwikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:ODbL OpenStreetMap",
+   "title": "Cat\u00e9gorie:Page valid\u00e9e",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "7d2ee690-7ef5-4d59-afe0-27df68b69394",
-   "event_ts": "2026-12-28T10:00:01.972000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q92210783",
-   "is_bot": true,
-   "length_old": 36152,
-   "length_new": 36150
-  },
-  {
-   "event_id": "4089ba7e-bbc1-4e4d-9201-800ebb5f215c",
-   "event_ts": "2026-12-28T10:00:12.051000Z",
-   "wiki": "bclwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategorya:Oneness Pentecostalism",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "0cab80ee-f380-4220-93b7-8e7a9a459968",
-   "event_ts": "2026-12-28T10:01:09.980000Z",
+   "event_id": "63935045-92a8-48ef-910f-3533a002c79c",
+   "event_ts": "2026-12-28T20:57:35.615000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Jf7643Cabetican Bacolor Sunken Shrine Our Lady Lourdesfvf 06.JPG",
+   "title": "File:Igreja e Convento da Piedade 5 Foto Tereza Torres (9364378327).jpg",
    "is_bot": true,
-   "length_old": 6241,
-   "length_new": 8264
+   "length_old": 7988,
+   "length_new": 10011
   },
   {
-   "event_id": "9206b0fa-7b52-42e5-9cc3-2b389ab08467",
-   "event_ts": "2026-12-28T10:00:50.720000Z",
+   "event_id": "4340b20e-8b00-4233-bb4f-1e5d8577cb44",
+   "event_ts": "2026-12-28T20:57:39.271000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q143198398",
+   "title": "Q47526290",
    "is_bot": false,
-   "length_old": 9841,
-   "length_new": 9966
+   "length_old": 10810,
+   "length_new": 11941
   },
   {
-   "event_id": "d2cb37e0-ec72-4478-b5dc-1dc6948ebbc5",
-   "event_ts": "2026-12-28T10:01:18.550000Z",
-   "wiki": "enwiki",
+   "event_id": "6b27414f-e787-4227-a383-cf94fa8de2a1",
+   "event_ts": "2026-12-28T20:57:06.318000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Pittsburgh Steelers at New Orleans Saints (NFL Paris Game 2026, October 25, 2026) (1243).jpg",
+   "is_bot": false,
+   "length_old": 7483,
+   "length_new": 7914
+  },
+  {
+   "event_id": "61087f02-11f8-4303-89b9-00099b232cea",
+   "event_ts": "2026-12-28T20:58:19.469000Z",
+   "wiki": "frwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:2019 in Dublin (city)",
+   "title": "Cat\u00e9gorie:Article du projet Belgique d'avancement BD",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "dbd0b74c-3401-41b7-9f6c-45307eb02115",
-   "event_ts": "2026-12-28T10:00:32.064000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q5293825",
-   "is_bot": false,
-   "length_old": 8452,
-   "length_new": 8799
-  },
-  {
-   "event_id": "fb9248a5-a596-4cd3-8aba-4383f234efc9",
-   "event_ts": "2026-12-28T10:00:57.173000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q22937468",
-   "is_bot": false,
-   "length_old": 30625,
-   "length_new": 31696
-  },
-  {
-   "event_id": "e1140dce-5713-4ba4-b862-144d4c06cae1",
-   "event_ts": "2026-12-28T10:01:02.168000Z",
-   "wiki": "arwiki",
+   "event_id": "bc6a251e-54a0-426d-bfed-5f700ae7fe54",
+   "event_ts": "2026-12-28T20:57:56.907000Z",
+   "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u062a\u0635\u0646\u064a\u0641:\u0644\u063a\u0627\u062a \u0643\u0627\u0632\u0627\u062e\u0633\u062a\u0627\u0646",
-   "is_bot": true,
+   "title": "Category:Files uploaded with OpenRefine by PantheraLeo1359531",
+   "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "ac0687ea-551a-4d59-a816-782b11ceaf8f",
-   "event_ts": "2026-12-28T10:00:59.683000Z",
+   "event_id": "b0eb05d1-cfd2-4fa4-a530-25295882d599",
+   "event_ts": "2026-12-28T20:57:05.367000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q87343917",
+   "title": "Q47526199",
    "is_bot": false,
-   "length_old": 8362,
-   "length_new": 8442
+   "length_old": 10605,
+   "length_new": 11746
+  },
+  {
+   "event_id": "03deb821-cba2-45a0-8af1-d73b691a7a2e",
+   "event_ts": "2026-12-28T20:56:28.140000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q3307218",
+   "is_bot": false,
+   "length_old": 16442,
+   "length_new": 16867
+  },
+  {
+   "event_id": "fc7033c8-0649-4792-8040-b8d6ef3957c7",
+   "event_ts": "2026-12-28T20:56:36.479000Z",
+   "wiki": "cawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Les Enfants des autres",
+   "is_bot": true,
+   "length_old": 32,
+   "length_new": 38
+  },
+  {
+   "event_id": "87373284-ad1d-47d1-ae62-19fddbf593c5",
+   "event_ts": "2026-12-28T20:56:30.314000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Oslo- Flugplatz - LABW - Staatsarchiv Freiburg W 134 Nr. 005240a.jpg",
+   "is_bot": true,
+   "length_old": 4333,
+   "length_new": 6358
+  },
+  {
+   "event_id": "58bc9e42-7951-4e58-bd9d-0aeb556b177b",
+   "event_ts": "2026-12-28T20:57:29.201000Z",
+   "wiki": "dewiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Liste der NGC-Objekte von 501 bis 1000",
+   "is_bot": false,
+   "length_old": 41330,
+   "length_new": 40726
+  },
+  {
+   "event_id": "1d348310-3f3a-4ed2-9241-cb5378ff3dde",
+   "event_ts": "2026-12-28T20:56:38.508000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q143239222",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 382
   }
  ],
  "dq": [
@@ -259,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 5346,
+   "observed": 5324,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -305,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 5346,
-    "silver": 5346,
+    "bronze": 5324,
+    "silver": 5324,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -319,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 3256,
-    "gold_edits": 3256
+    "silver_edits": 3226,
+    "gold_edits": 3226
    },
    "threshold": "equal",
    "severity": "error",
@@ -339,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 3256,
-  "bot_share": 0.3133,
+  "edits": 3226,
+  "bot_share": 0.3255,
   "top_wikis": [
    {
     "wiki": "wikidatawiki",
-    "edits": 1959
+    "edits": 1112
    },
    {
     "wiki": "commonswiki",
-    "edits": 431
+    "edits": 1000
    },
    {
     "wiki": "enwiki",
-    "edits": 229
+    "edits": 258
    },
    {
-    "wiki": "frwiki",
-    "edits": 63
+    "wiki": "kowikisource",
+    "edits": 113
    },
    {
-    "wiki": "ukwiki",
-    "edits": 62
+    "wiki": "rowiki",
+    "edits": 78
    }
   ],
   "top_pages": [
    {
-    "wiki": "wikidatawiki",
-    "title": "Q4334304",
-    "edits": 8
-   },
-   {
-    "wiki": "tgwiki",
-    "title": "\u0424\u0443\u0440\u0443\u0434\u0433\u043e\u04b3\u0438 \u041f\u043e\u0440\u0442\u0443-\u0421\u0435\u0433\u0443\u0440\u0443",
-    "edits": 7
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q4672418",
-    "edits": 7
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q949395",
-    "edits": 6
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-CFF-152 - Fiat 1500 n.\u00ba 20 de Rui Goes Ferreira, VII Volta \u00e0 Ilha da Madeira, 1965.jpg",
+    "edits": 23
    },
    {
     "wiki": "commonswiki",
-    "title": "File:Comarca San Jose Kukra Hill locator schematic.svg",
-    "edits": 5
+    "title": "File:PT-ABM-CFF-140 - Lotus n.\u00ba 8 de Manuel Bacelar, VII Volta \u00e0 Ilha da Madeira, 1965.jpg",
+    "edits": 21
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q11446854",
+    "edits": 15
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q758052",
+    "edits": 13
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1836192",
+    "edits": 12
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 61321,
-  "silver.recentchange": 61321,
+  "bronze.recentchange": 55820,
+  "silver.recentchange": 55820,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1137,
-  "gold.bot_share_hour": 15,
-  "gold.top_pages_hour": 150,
+  "gold.edits_per_wiki_hour": 1036,
+  "gold.bot_share_hour": 14,
+  "gold.top_pages_hour": 140,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -406,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52271200783"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52383809068"
  },
  "schema_version": 1
 }
