@@ -1,8 +1,28 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T01:24:37.280172+00:00",
+ "updated_at": "2026-12-28T09:59:49.777975+00:00",
  "keep_days": 30,
  "runs": [
+  {
+   "run_id": "20261228T095949Z",
+   "trigger": "schedule",
+   "status": "passed",
+   "started_at": "2026-12-28T09:59:49Z",
+   "duration_s": 271.74,
+   "partitions": [
+    "2026-12-28T09",
+    "2026-12-28T10"
+   ],
+   "rows_in": 5346,
+   "rows_out": 5346,
+   "rejects": 0,
+   "duplicates": 0,
+   "dq_failed": 0,
+   "dq_warned": 0,
+   "schema_changes": 0,
+   "error": null,
+   "path": "runs/2026-12-28/20261228T095949Z.json"
+  },
   {
    "run_id": "20261228T012437Z",
    "trigger": "schedule",
@@ -1563,25 +1583,6 @@
    "schema_changes": 0,
    "error": null,
    "path": "runs/2026-11-28/20261128T170050Z.json"
-  },
-  {
-   "run_id": "20261128T080943Z",
-   "trigger": "schedule",
-   "status": "passed",
-   "started_at": "2026-11-28T08:09:43Z",
-   "duration_s": 204.01,
-   "partitions": [
-    "2026-11-28T08"
-   ],
-   "rows_in": 3905,
-   "rows_out": 3905,
-   "rejects": 0,
-   "duplicates": 0,
-   "dq_failed": 0,
-   "dq_warned": 0,
-   "schema_changes": 0,
-   "error": null,
-   "path": "runs/2026-11-28/20261128T080943Z.json"
   }
  ]
 }

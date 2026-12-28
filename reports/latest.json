@@ -1,52 +1,54 @@
 {
- "run_id": "20261228T012437Z",
+ "run_id": "20261228T095949Z",
  "trigger": "schedule",
- "started_at": "2026-12-28T01:24:37Z",
+ "started_at": "2026-12-28T09:59:49Z",
  "status": "passed",
- "finished_at": "2026-12-28T01:28:58Z",
- "duration_s": 261.32,
+ "finished_at": "2026-12-28T10:04:21Z",
+ "duration_s": 271.74,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.2,
-  "events": 4240,
-  "bytes": 5777104,
-  "window_start": "2026-12-28T01:24:37Z",
-  "window_end": "2026-12-28T01:26:37Z"
+  "sample_seconds": 120.0,
+  "events": 5346,
+  "bytes": 7068049,
+  "window_start": "2026-12-28T09:59:50Z",
+  "window_end": "2026-12-28T10:01:49Z"
  },
  "partitions": [
-  "2026-12-28T01"
+  "2026-12-28T09",
+  "2026-12-28T10"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-28T01:24:37Z",
-   "duration_s": 120.22,
+   "started_at": "2026-12-28T09:59:49Z",
+   "duration_s": 120.01,
    "rows_in": null,
-   "rows_out": 4240,
+   "rows_out": 5346,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-28T01:26:37Z",
-   "duration_s": 13.55,
-   "rows_in": 4240,
-   "rows_out": 4240,
+   "started_at": "2026-12-28T10:01:49Z",
+   "duration_s": 12.17,
+   "rows_in": 5346,
+   "rows_out": 5346,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-28T01"
+     "2026-12-28T09",
+     "2026-12-28T10"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-28T01:26:51Z",
-   "duration_s": 0.16,
-   "rows_in": 4240,
+   "started_at": "2026-12-28T10:02:01Z",
+   "duration_s": 0.26,
+   "rows_in": 5346,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +58,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-28T01:26:51Z",
-   "duration_s": 9.75,
-   "rows_in": 4240,
-   "rows_out": 4240,
+   "started_at": "2026-12-28T10:02:02Z",
+   "duration_s": 9.51,
+   "rows_in": 5346,
+   "rows_out": 5346,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,23 +70,23 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-28T01:27:00Z",
-   "duration_s": 11.06,
-   "rows_in": 4240,
-   "rows_out": 83,
+   "started_at": "2026-12-28T10:02:11Z",
+   "duration_s": 10.44,
+   "rows_in": 5346,
+   "rows_out": 131,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 72,
-     "gold.bot_share_hour": 1,
-     "gold.top_pages_hour": 10
+     "gold.edits_per_wiki_hour": 109,
+     "gold.bot_share_hour": 2,
+     "gold.top_pages_hour": 20
     }
    }
   },
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-28T01:27:12Z",
-   "duration_s": 3.43,
+   "started_at": "2026-12-28T10:02:22Z",
+   "duration_s": 3.5,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +97,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-28T01:27:15Z",
-   "duration_s": 103.15,
+   "started_at": "2026-12-28T10:02:25Z",
+   "duration_s": 115.85,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 5074,
+    "rows_deleted": 7108,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4240,
-  "bronze": 4240,
-  "silver": 4240,
+  "landed": 5346,
+  "bronze": 5346,
+  "silver": 5346,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +122,136 @@
  },
  "samples": [
   {
-   "event_id": "1d3bf4ca-7c50-4a8a-925b-8d69232167d8",
-   "event_ts": "2026-12-28T01:26:31.729000Z",
+   "event_id": "fce41cac-7b2f-4c68-bef7-584de7bdeded",
+   "event_ts": "2026-12-28T10:01:41.618000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q48078511",
+   "is_bot": false,
+   "length_old": 10589,
+   "length_new": 11432
+  },
+  {
+   "event_id": "65b2b8dc-cfad-4c84-a153-c0670bde46f3",
+   "event_ts": "2026-12-28T10:00:46.292000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q92210905",
+   "is_bot": true,
+   "length_old": 26150,
+   "length_new": 26148
+  },
+  {
+   "event_id": "8e46c84c-47ad-49f0-bb79-3d35285ed2bf",
+   "event_ts": "2026-12-28T10:01:06.521000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:GOES imagery of Tropical Storm Cristobal (2026) (EXTENT 3)",
+   "title": "Category:ODbL OpenStreetMap",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "86695a2e-8909-4f82-8613-0468f94eb39b",
-   "event_ts": "2026-12-28T01:25:22.711000Z",
+   "event_id": "7d2ee690-7ef5-4d59-afe0-27df68b69394",
+   "event_ts": "2026-12-28T10:00:01.972000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q116535627",
-   "is_bot": false,
-   "length_old": 11744,
-   "length_new": 12113
-  },
-  {
-   "event_id": "51358e02-2ec2-40c6-8c20-7e6833496581",
-   "event_ts": "2026-12-28T01:25:08.048000Z",
-   "wiki": "enwiki",
-   "change_type": "edit",
-   "namespace": 3,
-   "title": "User talk:Adam37",
+   "title": "Q92210783",
    "is_bot": true,
-   "length_old": 43213,
-   "length_new": 44041
+   "length_old": 36152,
+   "length_new": 36150
   },
   {
-   "event_id": "c2f2a9e3-d159-4639-bf5e-a88da3f0a7b4",
-   "event_ts": "2026-12-28T01:25:55.017000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q139444847",
-   "is_bot": true,
-   "length_old": 9014,
-   "length_new": 10749
-  },
-  {
-   "event_id": "cfb3d304-fd96-4476-9df3-0163928d30d4",
-   "event_ts": "2026-12-28T01:25:09.652000Z",
-   "wiki": "bnwiki",
+   "event_id": "4089ba7e-bbc1-4e4d-9201-800ebb5f215c",
+   "event_ts": "2026-12-28T10:00:12.051000Z",
+   "wiki": "bclwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "\u09ac\u09bf\u09b7\u09af\u09bc\u09b6\u09cd\u09b0\u09c7\u09a3\u09c0:\u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u0996\u09cd\u09af\u09be\u09a4 \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7 \u09b8\u09c3\u09b7\u09cd\u099f\u09bf\u0995\u09b0\u09a3\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u0989\u09aa\u09b8\u09cd\u09a5\u09be\u09aa\u09a8",
+   "title": "Kategorya:Oneness Pentecostalism",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "6ed1bf88-97dc-41b8-add7-410bd16f8ce0",
-   "event_ts": "2026-12-28T01:26:21.310000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q87577463",
-   "is_bot": false,
-   "length_old": 14446,
-   "length_new": 14526
-  },
-  {
-   "event_id": "e784c15a-1a95-4950-8a7b-a085f8a37548",
-   "event_ts": "2026-12-28T01:26:11.195000Z",
+   "event_id": "0cab80ee-f380-4220-93b7-8e7a9a459968",
+   "event_ts": "2026-12-28T10:01:09.980000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Moscow, new Electrozavodsky footbridge, May 2025 63.jpg",
+   "title": "File:Jf7643Cabetican Bacolor Sunken Shrine Our Lady Lourdesfvf 06.JPG",
    "is_bot": true,
-   "length_old": 6334,
-   "length_new": 8361
+   "length_old": 6241,
+   "length_new": 8264
   },
   {
-   "event_id": "abfba7fd-a8b1-4584-ba4b-afcf6df87775",
-   "event_ts": "2026-12-28T01:24:55.292000Z",
+   "event_id": "9206b0fa-7b52-42e5-9cc3-2b389ab08467",
+   "event_ts": "2026-12-28T10:00:50.720000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q20353601",
+   "title": "Q143198398",
    "is_bot": false,
-   "length_old": 7968,
-   "length_new": 8076
+   "length_old": 9841,
+   "length_new": 9966
   },
   {
-   "event_id": "87ab2615-ebe5-4ff4-bb14-80114ad9a575",
-   "event_ts": "2026-12-28T01:25:28.953000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "Q143177097",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": 8298
-  },
-  {
-   "event_id": "a76ece23-1469-4ec6-bb13-195aca7450fd",
-   "event_ts": "2026-12-28T01:26:33.673000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q137926822",
-   "is_bot": false,
-   "length_old": 24945,
-   "length_new": 25741
-  },
-  {
-   "event_id": "8620ad1d-e2b6-4547-95ab-2d75961e6b8a",
-   "event_ts": "2026-12-28T01:26:01.039000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q19815594",
-   "is_bot": false,
-   "length_old": 61254,
-   "length_new": 61646
-  },
-  {
-   "event_id": "a2b41931-2342-4257-bac4-a8e736bf34a2",
-   "event_ts": "2026-12-28T01:25:45.127000Z",
-   "wiki": "commonswiki",
+   "event_id": "d2cb37e0-ec72-4478-b5dc-1dc6948ebbc5",
+   "event_ts": "2026-12-28T10:01:18.550000Z",
+   "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Creative Commons Attribution-Share Alike missing SDC copyright status",
+   "title": "Category:2019 in Dublin (city)",
    "is_bot": false,
    "length_old": null,
    "length_new": null
+  },
+  {
+   "event_id": "dbd0b74c-3401-41b7-9f6c-45307eb02115",
+   "event_ts": "2026-12-28T10:00:32.064000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q5293825",
+   "is_bot": false,
+   "length_old": 8452,
+   "length_new": 8799
+  },
+  {
+   "event_id": "fb9248a5-a596-4cd3-8aba-4383f234efc9",
+   "event_ts": "2026-12-28T10:00:57.173000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q22937468",
+   "is_bot": false,
+   "length_old": 30625,
+   "length_new": 31696
+  },
+  {
+   "event_id": "e1140dce-5713-4ba4-b862-144d4c06cae1",
+   "event_ts": "2026-12-28T10:01:02.168000Z",
+   "wiki": "arwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u062a\u0635\u0646\u064a\u0641:\u0644\u063a\u0627\u062a \u0643\u0627\u0632\u0627\u062e\u0633\u062a\u0627\u0646",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "ac0687ea-551a-4d59-a816-782b11ceaf8f",
+   "event_ts": "2026-12-28T10:00:59.683000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q87343917",
+   "is_bot": false,
+   "length_old": 8362,
+   "length_new": 8442
   }
  ],
  "dq": [
@@ -257,7 +259,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4240,
+   "observed": 5346,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +305,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4240,
-    "silver": 4240,
+    "bronze": 5346,
+    "silver": 5346,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +319,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 3113,
-    "gold_edits": 3113
+    "silver_edits": 3256,
+    "gold_edits": 3256
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +339,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 3113,
-  "bot_share": 0.3967,
+  "edits": 3256,
+  "bot_share": 0.3133,
   "top_wikis": [
    {
     "wiki": "wikidatawiki",
-    "edits": 1897
+    "edits": 1959
    },
    {
     "wiki": "commonswiki",
-    "edits": 623
+    "edits": 431
    },
    {
     "wiki": "enwiki",
-    "edits": 187
+    "edits": 229
    },
    {
-    "wiki": "eswiki",
-    "edits": 30
+    "wiki": "frwiki",
+    "edits": 63
    },
    {
-    "wiki": "kowiki",
-    "edits": 27
+    "wiki": "ukwiki",
+    "edits": 62
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q114551595",
-    "edits": 42
+    "title": "Q4334304",
+    "edits": 8
+   },
+   {
+    "wiki": "tgwiki",
+    "title": "\u0424\u0443\u0440\u0443\u0434\u0433\u043e\u04b3\u0438 \u041f\u043e\u0440\u0442\u0443-\u0421\u0435\u0433\u0443\u0440\u0443",
+    "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q324868",
-    "edits": 21
+    "title": "Q4672418",
+    "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q55553684",
-    "edits": 16
+    "title": "Q949395",
+    "edits": 6
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q3089915",
-    "edits": 13
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q4182238",
-    "edits": 10
+    "wiki": "commonswiki",
+    "title": "File:Comarca San Jose Kukra Hill locator schematic.svg",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 59492,
-  "silver.recentchange": 59490,
-  "silver.quarantine": 2,
-  "gold.edits_per_wiki_hour": 1091,
-  "gold.bot_share_hour": 14,
-  "gold.top_pages_hour": 140,
+  "bronze.recentchange": 61321,
+  "silver.recentchange": 61321,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 1137,
+  "gold.bot_share_hour": 15,
+  "gold.top_pages_hour": 150,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +406,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52201938470"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52271200783"
  },
  "schema_version": 1
 }
