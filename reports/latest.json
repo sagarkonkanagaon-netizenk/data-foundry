@@ -1,52 +1,52 @@
 {
- "run_id": "20261229T034757Z",
+ "run_id": "20261229T125245Z",
  "trigger": "schedule",
- "started_at": "2026-12-29T03:47:57Z",
+ "started_at": "2026-12-29T12:52:45Z",
  "status": "passed",
- "finished_at": "2026-12-29T03:52:19Z",
- "duration_s": 262.09,
+ "finished_at": "2026-12-29T12:57:00Z",
+ "duration_s": 254.88,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.2,
-  "events": 4065,
-  "bytes": 5546379,
-  "window_start": "2026-12-29T03:47:57Z",
-  "window_end": "2026-12-29T03:49:57Z"
+  "sample_seconds": 120.0,
+  "events": 4689,
+  "bytes": 6025773,
+  "window_start": "2026-12-29T12:52:46Z",
+  "window_end": "2026-12-29T12:54:45Z"
  },
  "partitions": [
-  "2026-12-29T03"
+  "2026-12-29T12"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-29T03:47:57Z",
-   "duration_s": 120.15,
+   "started_at": "2026-12-29T12:52:45Z",
+   "duration_s": 120.04,
    "rows_in": null,
-   "rows_out": 4065,
+   "rows_out": 4689,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-29T03:49:58Z",
-   "duration_s": 12.99,
-   "rows_in": 4065,
-   "rows_out": 4065,
+   "started_at": "2026-12-29T12:54:45Z",
+   "duration_s": 12.76,
+   "rows_in": 4689,
+   "rows_out": 4689,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-29T03"
+     "2026-12-29T12"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-29T03:50:11Z",
-   "duration_s": 0.25,
-   "rows_in": 4065,
+   "started_at": "2026-12-29T12:54:58Z",
+   "duration_s": 0.29,
+   "rows_in": 4689,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-29T03:50:11Z",
-   "duration_s": 8.74,
-   "rows_in": 4065,
-   "rows_out": 4065,
+   "started_at": "2026-12-29T12:54:58Z",
+   "duration_s": 9.87,
+   "rows_in": 4689,
+   "rows_out": 4689,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-29T03:50:20Z",
-   "duration_s": 10.79,
-   "rows_in": 4065,
-   "rows_out": 75,
+   "started_at": "2026-12-29T12:55:08Z",
+   "duration_s": 11.42,
+   "rows_in": 4689,
+   "rows_out": 103,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 64,
+     "gold.edits_per_wiki_hour": 92,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-29T03:50:30Z",
-   "duration_s": 3.61,
+   "started_at": "2026-12-29T12:55:19Z",
+   "duration_s": 3.43,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-29T03:50:34Z",
-   "duration_s": 105.57,
+   "started_at": "2026-12-29T12:55:23Z",
+   "duration_s": 97.06,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8666,
+    "rows_deleted": 17670,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4065,
-  "bronze": 4065,
-  "silver": 4065,
+  "landed": 4689,
+  "bronze": 4689,
+  "silver": 4689,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "1d011e25-dad4-4d6c-bd82-12f1dfead4d8",
-   "event_ts": "2026-12-29T03:48:49.836000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Jan \u015aniadecki",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "0ad49dc0-543b-4c55-9eed-ef64273eca4c",
-   "event_ts": "2026-12-29T03:48:27.394000Z",
-   "wiki": "kowikisource",
-   "change_type": "new",
-   "namespace": 250,
-   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c20512\ud638(2023\ub1445\uc6d431\uc77c).pdf/135",
+   "event_id": "436e4e3a-cdae-4bfb-8aa3-3a5e24779d3e",
+   "event_ts": "2026-12-29T12:52:57.095000Z",
+   "wiki": "ukwiki",
+   "change_type": "edit",
+   "namespace": 1,
+   "title": "\u041e\u0431\u0433\u043e\u0432\u043e\u0440\u0435\u043d\u043d\u044f:\u0420\u044e\u043f\u043f",
    "is_bot": true,
-   "length_old": null,
-   "length_new": 2281
+   "length_old": 188,
+   "length_new": 195
   },
   {
-   "event_id": "644b1246-f6d8-4af1-8bd3-edb6438dddcb",
-   "event_ts": "2026-12-29T03:49:57.434000Z",
+   "event_id": "f7b3a758-1030-479e-9e03-b61509931d9a",
+   "event_ts": "2026-12-29T12:54:40.200000Z",
    "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Files with broken file links",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "28be1dcb-daac-411f-b521-97f5f3628bcb",
-   "event_ts": "2026-12-29T03:48:58.187000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Uploaded with OpenRefine",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "4f93a6f8-6a15-4abd-ae69-51e3da2dec8d",
-   "event_ts": "2026-12-29T03:49:40.940000Z",
-   "wiki": "commonswiki",
-   "change_type": "log",
+   "change_type": "edit",
    "namespace": 6,
-   "title": "File:20262701350 GOES19-ABI-FL-06-AL062026-2000x2000.jpg",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
+   "title": "File:The Folkestone 10 2016 FNK 3711 (26056202155).jpg",
+   "is_bot": true,
+   "length_old": 9122,
+   "length_new": 11144
   },
   {
-   "event_id": "58746412-5f4a-4378-ab3f-18c192a7b6b7",
-   "event_ts": "2026-12-29T03:49:11.184000Z",
-   "wiki": "cebwiki",
+   "event_id": "c452c842-5975-4b88-b871-ab5755923ad1",
+   "event_ts": "2026-12-29T12:54:42.443000Z",
+   "wiki": "trwiktionary",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "cilvelenmezsiniz",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 103
+  },
+  {
+   "event_id": "43f6e6c3-22d1-405b-9cda-5adf3621f8f0",
+   "event_ts": "2026-12-29T12:53:26.411000Z",
+   "wiki": "kowikisource",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Kategoriya:CS1 maint: unflagged free DOI",
+   "title": "\ubd84\ub958:\uad50\uc815 \uc548 \ub428",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "44ddbf08-8739-4c58-854d-b85da06232ba",
-   "event_ts": "2026-12-29T03:48:40.775000Z",
-   "wiki": "trwiki",
-   "change_type": "log",
+   "event_id": "a9588716-2403-4d3b-af46-b2fab00d49f9",
+   "event_ts": "2026-12-29T12:52:54.595000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q111855497",
+   "is_bot": false,
+   "length_old": 11727,
+   "length_new": 11805
+  },
+  {
+   "event_id": "e6e89be4-87cd-4dd8-ab24-f451af102cc1",
+   "event_ts": "2026-12-29T12:54:27.693000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
    "namespace": 14,
-   "title": "Kategori:Yal\u0131n URL kaynakl\u0131 maddeler May\u0131s 2026",
+   "title": "Category:Creative Commons Attribution 4.0 missing SDC copyright license",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "45fd4447-5d37-40b1-a8a1-7fd7a52b95c5",
-   "event_ts": "2026-12-29T03:49:21.021000Z",
-   "wiki": "enwiki",
+   "event_id": "2d47fc39-230a-4bf9-81ba-061442fe1004",
+   "event_ts": "2026-12-29T12:54:24.035000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Richardsonian Romanesque - Ware, MA - Ware Town Hall (2).jpg",
+   "is_bot": true,
+   "length_old": 6042,
+   "length_new": 8069
+  },
+  {
+   "event_id": "18f16a8a-8030-4aeb-8988-5f64bb72dc63",
+   "event_ts": "2026-12-29T12:54:21.772000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Powro\u017anikowa DK32 (7).jpg",
+   "is_bot": true,
+   "length_old": 5671,
+   "length_new": 7694
+  },
+  {
+   "event_id": "84422535-a0db-4304-8d7e-0346d9931609",
+   "event_ts": "2026-12-29T12:54:10.508000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Dacia Striker IMG 9495.jpg",
+   "is_bot": false,
+   "length_old": 521,
+   "length_new": 531
+  },
+  {
+   "event_id": "85b551eb-206b-4dfc-8112-bb8544275497",
+   "event_ts": "2026-12-29T12:54:25.776000Z",
+   "wiki": "dewiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "1994 Canadian Open \u2013 Women's doubles",
+   "title": "Alte Reithalle (Elmshorn)",
    "is_bot": false,
-   "length_old": 14469,
-   "length_new": 14470
+   "length_old": 2621,
+   "length_new": 2605
   },
   {
-   "event_id": "02d08020-85f6-4e41-acd4-384e009788d6",
-   "event_ts": "2026-12-29T03:48:40.297000Z",
+   "event_id": "02589197-84ad-40f4-8bcc-0afc3b847a70",
+   "event_ts": "2026-12-29T12:53:17.584000Z",
    "wiki": "wikidatawiki",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "Q143259561",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": 6786
-  },
-  {
-   "event_id": "9bd51b43-8bda-446c-90a0-13d823ef83c5",
-   "event_ts": "2026-12-29T03:49:38.520000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q47678350",
-   "is_bot": false,
-   "length_old": 11960,
-   "length_new": 12803
-  },
-  {
-   "event_id": "45485789-f5de-4bc1-843d-0055d999d9ab",
-   "event_ts": "2026-12-29T03:48:29.692000Z",
-   "wiki": "zhwiki",
    "change_type": "edit",
    "namespace": 4,
-   "title": "Wikipedia:\u4eba\u5de5\u667a\u80fd\u5e03\u544a\u677f/\u8ffd\u8e2a/2026-11-30 Rockuln",
-   "is_bot": false,
-   "length_old": 32441,
-   "length_new": 32460
+   "title": "Wikidata:Database reports/Constraint violations/P10503",
+   "is_bot": true,
+   "length_old": 8393,
+   "length_new": 8393
   },
   {
-   "event_id": "7faf4ec3-95e4-4c44-b086-059e707a9ba4",
-   "event_ts": "2026-12-29T03:49:38.532000Z",
+   "event_id": "699b6259-8e56-41b5-a89b-bebd5c3a5f84",
+   "event_ts": "2026-12-29T12:53:13.491000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q86905317",
+   "title": "Q27725191",
    "is_bot": false,
-   "length_old": 12501,
-   "length_new": 12581
+   "length_old": 31160,
+   "length_new": 32302
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4065,
+   "observed": 4689,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4065,
-    "silver": 4065,
+    "bronze": 4689,
+    "silver": 4689,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2609,
-    "gold_edits": 2609
+    "silver_edits": 2786,
+    "gold_edits": 2786
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,66 +337,66 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2609,
-  "bot_share": 0.4691,
+  "edits": 2786,
+  "bot_share": 0.3327,
   "top_wikis": [
    {
     "wiki": "wikidatawiki",
-    "edits": 1174
+    "edits": 953
    },
    {
     "wiki": "commonswiki",
-    "edits": 731
+    "edits": 751
    },
    {
     "wiki": "enwiki",
-    "edits": 167
+    "edits": 202
    },
    {
     "wiki": "kowikisource",
     "edits": 118
    },
    {
-    "wiki": "trwiktionary",
-    "edits": 62
+    "wiki": "ptwiki",
+    "edits": 107
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q58332297",
+    "title": "Q118958587",
     "edits": 7
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q143259176",
+    "title": "Q136682128",
     "edits": 6
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q143259449",
+    "title": "Q5079908",
     "edits": 6
    },
    {
-    "wiki": "enwiki",
-    "title": "User:NewestPiano",
-    "edits": 4
+    "wiki": "bnwiki",
+    "title": "\u0987\u09a8\u09ad\u09c7\u09a1\u09be\u09b0 \u099c\u09bf\u09ae",
+    "edits": 5
    },
    {
-    "wiki": "hawiki",
-    "title": "Hular kwano",
-    "edits": 4
+    "wiki": "commonswiki",
+    "title": "File:20170408.Dresdner Dampfloktreffen.-017.15.jpg",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 55598,
-  "silver.recentchange": 55598,
+  "bronze.recentchange": 51541,
+  "silver.recentchange": 51541,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 1019,
-  "gold.bot_share_hour": 14,
-  "gold.top_pages_hour": 140,
+  "gold.edits_per_wiki_hour": 955,
+  "gold.bot_share_hour": 13,
+  "gold.top_pages_hour": 130,
   "keep_hours": 72,
   "restored_from_cache": true
  },
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52443645165"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52524570269"
  },
  "schema_version": 1
 }
