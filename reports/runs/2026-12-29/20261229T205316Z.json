@@ -1,0 +1,410 @@
+{
+ "run_id": "20261229T205316Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-29T20:53:16Z",
+ "status": "passed",
+ "finished_at": "2026-12-29T20:56:42Z",
+ "duration_s": 205.87,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 5119,
+  "bytes": 6641156,
+  "window_start": "2026-12-29T20:53:17Z",
+  "window_end": "2026-12-29T20:55:16Z"
+ },
+ "partitions": [
+  "2026-12-29T20"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-29T20:53:16Z",
+   "duration_s": 120.01,
+   "rows_in": null,
+   "rows_out": 5119,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-29T20:55:16Z",
+   "duration_s": 8.25,
+   "rows_in": 5119,
+   "rows_out": 5119,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-29T20"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-29T20:55:25Z",
+   "duration_s": 0.17,
+   "rows_in": 5119,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-29T20:55:25Z",
+   "duration_s": 5.54,
+   "rows_in": 5119,
+   "rows_out": 5119,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-29T20:55:30Z",
+   "duration_s": 7.11,
+   "rows_in": 5119,
+   "rows_out": 94,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 83,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-29T20:55:38Z",
+   "duration_s": 2.51,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-29T20:55:40Z",
+   "duration_s": 62.28,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 9681,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5119,
+  "bronze": 5119,
+  "silver": 5119,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "40dcee0c-9197-4816-83cb-aab50831bce1",
+   "event_ts": "2026-12-29T20:54:33.791000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with coordinates missing SDC location of creation",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "bba534c8-86f4-4e14-996c-acce5a7d2abd",
+   "event_ts": "2026-12-29T20:54:00.789000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:DLR files (review needed)",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "efcd3c39-2142-4a90-9721-cf64163112d5",
+   "event_ts": "2026-12-29T20:54:19.560000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Pages with local camera coordinates and missing SDC coordinates",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "108dc3a5-ec23-4be7-826f-6edac935c8f4",
+   "event_ts": "2026-12-29T20:54:52.835000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files uploaded with OpenRefine by PantheraLeo1359531",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e8faf31a-11b9-4a83-a2d9-c1abf9e63343",
+   "event_ts": "2026-12-29T20:53:49.184000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:hongariana",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9e5bf089-d85d-4a49-adac-b3f3e817ab50",
+   "event_ts": "2026-12-29T20:54:34.099000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Wanderweg im Neuenburger Urwald 20200912 DSC3756.jpg",
+   "is_bot": true,
+   "length_old": 8054,
+   "length_new": 10082
+  },
+  {
+   "event_id": "c7ffb158-d228-45e5-a25a-bed4511abf5e",
+   "event_ts": "2026-12-29T20:54:36.500000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q143303367",
+   "is_bot": false,
+   "length_old": 5408,
+   "length_new": 5817
+  },
+  {
+   "event_id": "7786147b-d8d3-4cbc-b16c-435a9247adaf",
+   "event_ts": "2026-12-29T20:54:15.732000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q17463127",
+   "is_bot": false,
+   "length_old": 7008,
+   "length_new": 9773
+  },
+  {
+   "event_id": "142a6526-69f5-4135-81ee-9c946ac3863f",
+   "event_ts": "2026-12-29T20:55:12.866000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q143303850",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 6007
+  },
+  {
+   "event_id": "62d77218-a13d-478b-a613-2f7759e90b7f",
+   "event_ts": "2026-12-29T20:55:09.910000Z",
+   "wiki": "trwiktionary",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "\u043f\u043e\u043a\u0430\u0447\u043d\u0443\u0432\u0448\u0438\u0439",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 109
+  },
+  {
+   "event_id": "fafa4d61-5552-4e32-b2cf-fc0299aa14a7",
+   "event_ts": "2026-12-29T20:54:58.456000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q119443182",
+   "is_bot": false,
+   "length_old": 6853,
+   "length_new": 7200
+  },
+  {
+   "event_id": "0566c05f-afc1-47e4-bd94-161b74921e9c",
+   "event_ts": "2026-12-29T20:53:22.234000Z",
+   "wiki": "dewiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Ahau (Fidschi)",
+   "is_bot": false,
+   "length_old": 6420,
+   "length_new": 6536
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5119,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5119,
+    "silver": 5119,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2969,
+    "gold_edits": 2969
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2969,
+  "bot_share": 0.388,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 1048
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 899
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 307
+   },
+   {
+    "wiki": "kowikisource",
+    "edits": 102
+   },
+   {
+    "wiki": "ukwiki",
+    "edits": 63
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143303582",
+    "edits": 16
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143303757",
+    "edits": 10
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q75501793",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q60503645",
+    "edits": 6
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q109827631",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 51867,
+  "silver.recentchange": 51867,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 954,
+  "gold.bot_share_hour": 13,
+  "gold.top_pages_hour": 130,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52611449575"
+ },
+ "schema_version": 1
+}
