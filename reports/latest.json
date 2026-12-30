@@ -1,52 +1,52 @@
 {
- "run_id": "20261230T093825Z",
+ "run_id": "20261230T175025Z",
  "trigger": "schedule",
- "started_at": "2026-12-30T09:38:25Z",
+ "started_at": "2026-12-30T17:50:25Z",
  "status": "passed",
- "finished_at": "2026-12-30T09:42:04Z",
- "duration_s": 219.05,
+ "finished_at": "2026-12-30T17:54:16Z",
+ "duration_s": 230.09,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.1,
-  "events": 5516,
-  "bytes": 7492020,
-  "window_start": "2026-12-30T09:38:25Z",
-  "window_end": "2026-12-30T09:40:25Z"
+  "sample_seconds": 120.0,
+  "events": 5192,
+  "bytes": 6878518,
+  "window_start": "2026-12-30T17:50:26Z",
+  "window_end": "2026-12-30T17:52:25Z"
  },
  "partitions": [
-  "2026-12-30T09"
+  "2026-12-30T17"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-30T09:38:25Z",
-   "duration_s": 120.12,
+   "started_at": "2026-12-30T17:50:25Z",
+   "duration_s": 120.02,
    "rows_in": null,
-   "rows_out": 5516,
+   "rows_out": 5192,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-30T09:40:25Z",
-   "duration_s": 8.57,
-   "rows_in": 5516,
-   "rows_out": 5516,
+   "started_at": "2026-12-30T17:52:25Z",
+   "duration_s": 10.94,
+   "rows_in": 5192,
+   "rows_out": 5192,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-30T09"
+     "2026-12-30T17"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-30T09:40:33Z",
-   "duration_s": 0.2,
-   "rows_in": 5516,
+   "started_at": "2026-12-30T17:52:36Z",
+   "duration_s": 0.18,
+   "rows_in": 5192,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-30T09:40:33Z",
-   "duration_s": 6.08,
-   "rows_in": 5516,
-   "rows_out": 5516,
+   "started_at": "2026-12-30T17:52:37Z",
+   "duration_s": 7.68,
+   "rows_in": 5192,
+   "rows_out": 5192,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-30T09:40:40Z",
-   "duration_s": 7.04,
-   "rows_in": 5516,
-   "rows_out": 104,
+   "started_at": "2026-12-30T17:52:44Z",
+   "duration_s": 8.82,
+   "rows_in": 5192,
+   "rows_out": 115,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 93,
+     "gold.edits_per_wiki_hour": 104,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-30T09:40:47Z",
-   "duration_s": 3.39,
+   "started_at": "2026-12-30T17:52:53Z",
+   "duration_s": 2.75,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-30T09:40:50Z",
-   "duration_s": 73.65,
+   "started_at": "2026-12-30T17:52:56Z",
+   "duration_s": 79.71,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 11104,
+    "rows_deleted": 8860,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 5516,
-  "bronze": 5516,
-  "silver": 5516,
+  "landed": 5192,
+  "bronze": 5192,
+  "silver": 5192,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "cb4aa283-2788-4ca8-9d8b-939d53cebad6",
-   "event_ts": "2026-12-30T09:39:22.265000Z",
-   "wiki": "dewiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Angeliki Papoulia",
-   "is_bot": false,
-   "length_old": 4903,
-   "length_new": 4939
-  },
-  {
-   "event_id": "1a0ce4b5-3250-4ccb-b4e3-169f9cfda88f",
-   "event_ts": "2026-12-30T09:40:11.907000Z",
-   "wiki": "frwiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Un sacr\u00e9e garnement",
-   "is_bot": false,
-   "length_old": 1884,
-   "length_new": 1998
-  },
-  {
-   "event_id": "45dd673b-784d-4990-aecc-4e2babf58891",
-   "event_ts": "2026-12-30T09:40:22.910000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q54166808",
-   "is_bot": true,
-   "length_old": 43417,
-   "length_new": 44262
-  },
-  {
-   "event_id": "f6a39ae2-9574-444d-aa25-5379e2e9b019",
-   "event_ts": "2026-12-30T09:39:48.067000Z",
-   "wiki": "idwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:Acara televisi Metro TV",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "71174ca4-aa39-4c64-a045-17a72c1876ce",
-   "event_ts": "2026-12-30T09:38:29.523000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q143143227",
-   "is_bot": false,
-   "length_old": 6458,
-   "length_new": 6775
-  },
-  {
-   "event_id": "76076ffc-a303-46e7-a39a-124762a142b6",
-   "event_ts": "2026-12-30T09:38:40.391000Z",
+   "event_id": "679d50c9-0e5e-40ae-bf9b-5efd700b9eb7",
+   "event_ts": "2026-12-30T17:50:50.820000Z",
    "wiki": "jawiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "\u30b3\u30f3\u30c9\u30fc\u30e0",
+   "namespace": 10,
+   "title": "Template:\u30dc\u30c3\u30af\u30b9\u30b3\u30fc\u30dd\u30ec\u30fc\u30b7\u30e7\u30f3",
    "is_bot": false,
-   "length_old": 37660,
-   "length_new": 39161
+   "length_old": 2281,
+   "length_new": 2268
   },
   {
-   "event_id": "9b44f534-0fb9-4a99-9aeb-d91c0955464e",
-   "event_ts": "2026-12-30T09:39:43.003000Z",
+   "event_id": "8a1017a6-9e78-49b3-a3c3-4eb604bdcf42",
+   "event_ts": "2026-12-30T17:51:27.829000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Historical images of Piazza Castello (Turin)",
+   "title": "Category:Births in Premi\u00e0 de Mar",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "0f1a69a3-aac8-4d76-bd13-0f6f07c2c3bd",
-   "event_ts": "2026-12-30T09:38:57.690000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Historical images of Piazza Castello (Turin) by Mario Gabinio",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "3f19244b-9430-4a2c-a2a2-72c66ed0b89b",
-   "event_ts": "2026-12-30T09:39:23.025000Z",
+   "event_id": "c5d264b6-cf0e-4809-bb86-2cf784d40065",
+   "event_ts": "2026-12-30T17:50:36.956000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Such\u00fd D\u016fl - u k\u0159i\u017eovatky.jpg",
+   "title": "File:Mapillary (osmplus org) 2026-09-13 17H14M56S000 (1089717656865843 at wDv4Ib9p5tFLYf6ZaEcldQ).jpg",
    "is_bot": true,
-   "length_old": 6784,
-   "length_new": 8807
+   "length_old": 7022,
+   "length_new": 8199
   },
   {
-   "event_id": "ea0322e0-e1f0-4a5f-b8c1-d34a35fe3a60",
-   "event_ts": "2026-12-30T09:39:05.624000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q5232125",
-   "is_bot": false,
-   "length_old": 24241,
-   "length_new": 24324
-  },
-  {
-   "event_id": "c831bcd8-4ab2-490e-ac5a-1655b86fdc7b",
-   "event_ts": "2026-12-30T09:38:40.313000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q97763687",
-   "is_bot": false,
-   "length_old": 11893,
-   "length_new": 11991
-  },
-  {
-   "event_id": "d16b0a4c-be5f-4a53-882a-a92e1f12b99d",
-   "event_ts": "2026-12-30T09:39:13.790000Z",
-   "wiki": "viwiktionary",
+   "event_id": "37240d15-4892-4f5b-9556-fd77404e7aa2",
+   "event_ts": "2026-12-30T17:52:05.533000Z",
+   "wiki": "enwiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Th\u1ec3 lo\u1ea1i:V\u1ea7n:Ti\u1ebfng Litva/\u0251\u02d1m\u02b2\u0292\u02b2\u028a\u031fs/2 \u00e2m ti\u1ebft",
+   "title": "Category:Hromadas of Kherson Oblast",
    "is_bot": false,
    "length_old": null,
    "length_new": null
+  },
+  {
+   "event_id": "e62a7d5e-384c-49b5-938b-3eff0b81a399",
+   "event_ts": "2026-12-30T17:50:26.994000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q110340957",
+   "is_bot": false,
+   "length_old": 3362,
+   "length_new": 3443
+  },
+  {
+   "event_id": "d2481013-14a4-4ed1-81a7-799fb7e613d9",
+   "event_ts": "2026-12-30T17:51:20.891000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Profil \u00e0 droite de Henri V, dogue et fleur de lys, vers 1848, ND12861 (2 of 2).jpg",
+   "is_bot": true,
+   "length_old": 4406,
+   "length_new": 6434
+  },
+  {
+   "event_id": "6827203d-5e2d-4ebb-a9c0-47e850deceed",
+   "event_ts": "2026-12-30T17:50:28.219000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q15955568",
+   "is_bot": false,
+   "length_old": 22599,
+   "length_new": 22680
+  },
+  {
+   "event_id": "82567a5e-5dfe-4deb-b37e-894cf71c73d1",
+   "event_ts": "2026-12-30T17:50:28.307000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "382a1d87-7125-44ae-816e-b770efd2561b",
+   "event_ts": "2026-12-30T17:51:23.336000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Andy Reid",
+   "is_bot": false,
+   "length_old": 120821,
+   "length_new": 120869
+  },
+  {
+   "event_id": "ce8939ff-766b-4d51-a629-8c033baec008",
+   "event_ts": "2026-12-30T17:50:56.823000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with broken file links",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "54d9f1c1-c9ac-4457-b030-3a449b53c55f",
+   "event_ts": "2026-12-30T17:52:22.650000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Taken on missing SDC inception",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a903eaa0-ccd1-48c2-9095-5cfb03da94ae",
+   "event_ts": "2026-12-30T17:51:52.949000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q77780019",
+   "is_bot": false,
+   "length_old": 14490,
+   "length_new": 15773
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 5516,
+   "observed": 5192,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 5516,
-    "silver": 5516,
+    "bronze": 5192,
+    "silver": 5192,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 3295,
-    "gold_edits": 3295
+    "silver_edits": 3004,
+    "gold_edits": 3004
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 3295,
-  "bot_share": 0.42,
+  "edits": 3004,
+  "bot_share": 0.3505,
   "top_wikis": [
    {
-    "wiki": "wikidatawiki",
-    "edits": 1236
+    "wiki": "commonswiki",
+    "edits": 1092
    },
    {
-    "wiki": "commonswiki",
-    "edits": 1063
+    "wiki": "wikidatawiki",
+    "edits": 862
    },
    {
     "wiki": "enwiki",
-    "edits": 258
-   },
-   {
-    "wiki": "kowikisource",
-    "edits": 119
+    "edits": 245
    },
    {
     "wiki": "frwiki",
-    "edits": 72
+    "edits": 78
+   },
+   {
+    "wiki": "trwiktionary",
+    "edits": 68
    }
   ],
   "top_pages": [
    {
-    "wiki": "wikidatawiki",
-    "title": "Q20876471",
-    "edits": 7
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-1504 - Eunice Freitas Soares, Crossley e outra mulher em Lisboa, d\u00e9cada de 1930.jpg",
+    "edits": 28
    },
    {
     "wiki": "commonswiki",
-    "title": "File:Knoppen 12.JPG",
-    "edits": 6
+    "title": "File:PT-ABM-AJS-1511 - Eunice Freitas Soares, Maria Freitas Soares e Frederico Quirino Soares no miradouro do Pin\u00e1culo, Funchal, d\u00e9cada de 1930.jpg",
+    "edits": 26
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q1148998",
-    "edits": 6
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-478 - Eunice Freitas Soares com um c\u00e3o no jardim de Montes Claros, Ajuda, Lisboa, 1953.jpg",
+    "edits": 26
    },
    {
-    "wiki": "wikidatawiki",
-    "title": "Q95586390",
-    "edits": 6
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-1505 - Eunice Freitas Soares e outra mulher num passeio junto ao Tejo, Praia do Ribatejo, d\u00e9cada de 1930.jpg",
+    "edits": 24
    },
    {
-    "wiki": "eswiki",
-    "title": "Psycho Killer",
-    "edits": 4
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-1518 - Eunice Freitas Soares sentada \u00e0 proa de um barco na Praia do Ribatejo, 1939.jpg",
+    "edits": 24
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 47135,
-  "silver.recentchange": 47135,
+  "bronze.recentchange": 47950,
+  "silver.recentchange": 47950,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 882,
+  "gold.edits_per_wiki_hour": 891,
   "gold.bot_share_hour": 12,
   "gold.top_pages_hour": 120,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52722773472"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52806370093"
  },
  "schema_version": 1
 }

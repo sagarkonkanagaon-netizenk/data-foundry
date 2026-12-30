@@ -1,0 +1,410 @@
+{
+ "run_id": "20261230T175025Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-30T17:50:25Z",
+ "status": "passed",
+ "finished_at": "2026-12-30T17:54:16Z",
+ "duration_s": 230.09,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 5192,
+  "bytes": 6878518,
+  "window_start": "2026-12-30T17:50:26Z",
+  "window_end": "2026-12-30T17:52:25Z"
+ },
+ "partitions": [
+  "2026-12-30T17"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-30T17:50:25Z",
+   "duration_s": 120.02,
+   "rows_in": null,
+   "rows_out": 5192,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-30T17:52:25Z",
+   "duration_s": 10.94,
+   "rows_in": 5192,
+   "rows_out": 5192,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-30T17"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-30T17:52:36Z",
+   "duration_s": 0.18,
+   "rows_in": 5192,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-30T17:52:37Z",
+   "duration_s": 7.68,
+   "rows_in": 5192,
+   "rows_out": 5192,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-30T17:52:44Z",
+   "duration_s": 8.82,
+   "rows_in": 5192,
+   "rows_out": 115,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 104,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-30T17:52:53Z",
+   "duration_s": 2.75,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-30T17:52:56Z",
+   "duration_s": 79.71,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 8860,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 5192,
+  "bronze": 5192,
+  "silver": 5192,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "679d50c9-0e5e-40ae-bf9b-5efd700b9eb7",
+   "event_ts": "2026-12-30T17:50:50.820000Z",
+   "wiki": "jawiki",
+   "change_type": "edit",
+   "namespace": 10,
+   "title": "Template:\u30dc\u30c3\u30af\u30b9\u30b3\u30fc\u30dd\u30ec\u30fc\u30b7\u30e7\u30f3",
+   "is_bot": false,
+   "length_old": 2281,
+   "length_new": 2268
+  },
+  {
+   "event_id": "8a1017a6-9e78-49b3-a3c3-4eb604bdcf42",
+   "event_ts": "2026-12-30T17:51:27.829000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Births in Premi\u00e0 de Mar",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c5d264b6-cf0e-4809-bb86-2cf784d40065",
+   "event_ts": "2026-12-30T17:50:36.956000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Mapillary (osmplus org) 2026-09-13 17H14M56S000 (1089717656865843 at wDv4Ib9p5tFLYf6ZaEcldQ).jpg",
+   "is_bot": true,
+   "length_old": 7022,
+   "length_new": 8199
+  },
+  {
+   "event_id": "37240d15-4892-4f5b-9556-fd77404e7aa2",
+   "event_ts": "2026-12-30T17:52:05.533000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Hromadas of Kherson Oblast",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e62a7d5e-384c-49b5-938b-3eff0b81a399",
+   "event_ts": "2026-12-30T17:50:26.994000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q110340957",
+   "is_bot": false,
+   "length_old": 3362,
+   "length_new": 3443
+  },
+  {
+   "event_id": "d2481013-14a4-4ed1-81a7-799fb7e613d9",
+   "event_ts": "2026-12-30T17:51:20.891000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Profil \u00e0 droite de Henri V, dogue et fleur de lys, vers 1848, ND12861 (2 of 2).jpg",
+   "is_bot": true,
+   "length_old": 4406,
+   "length_new": 6434
+  },
+  {
+   "event_id": "6827203d-5e2d-4ebb-a9c0-47e850deceed",
+   "event_ts": "2026-12-30T17:50:28.219000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q15955568",
+   "is_bot": false,
+   "length_old": 22599,
+   "length_new": 22680
+  },
+  {
+   "event_id": "82567a5e-5dfe-4deb-b37e-894cf71c73d1",
+   "event_ts": "2026-12-30T17:50:28.307000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files from Gallica",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "382a1d87-7125-44ae-816e-b770efd2561b",
+   "event_ts": "2026-12-30T17:51:23.336000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Andy Reid",
+   "is_bot": false,
+   "length_old": 120821,
+   "length_new": 120869
+  },
+  {
+   "event_id": "ce8939ff-766b-4d51-a629-8c033baec008",
+   "event_ts": "2026-12-30T17:50:56.823000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with broken file links",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "54d9f1c1-c9ac-4457-b030-3a449b53c55f",
+   "event_ts": "2026-12-30T17:52:22.650000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Taken on missing SDC inception",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a903eaa0-ccd1-48c2-9095-5cfb03da94ae",
+   "event_ts": "2026-12-30T17:51:52.949000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q77780019",
+   "is_bot": false,
+   "length_old": 14490,
+   "length_new": 15773
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 5192,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 5192,
+    "silver": 5192,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 3004,
+    "gold_edits": 3004
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 3004,
+  "bot_share": 0.3505,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 1092
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 862
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 245
+   },
+   {
+    "wiki": "frwiki",
+    "edits": 78
+   },
+   {
+    "wiki": "trwiktionary",
+    "edits": 68
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-1504 - Eunice Freitas Soares, Crossley e outra mulher em Lisboa, d\u00e9cada de 1930.jpg",
+    "edits": 28
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-1511 - Eunice Freitas Soares, Maria Freitas Soares e Frederico Quirino Soares no miradouro do Pin\u00e1culo, Funchal, d\u00e9cada de 1930.jpg",
+    "edits": 26
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-478 - Eunice Freitas Soares com um c\u00e3o no jardim de Montes Claros, Ajuda, Lisboa, 1953.jpg",
+    "edits": 26
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-1505 - Eunice Freitas Soares e outra mulher num passeio junto ao Tejo, Praia do Ribatejo, d\u00e9cada de 1930.jpg",
+    "edits": 24
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:PT-ABM-AJS-1518 - Eunice Freitas Soares sentada \u00e0 proa de um barco na Praia do Ribatejo, 1939.jpg",
+    "edits": 24
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 47950,
+  "silver.recentchange": 47950,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 891,
+  "gold.bot_share_hour": 12,
+  "gold.top_pages_hour": 120,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52806370093"
+ },
+ "schema_version": 1
+}
