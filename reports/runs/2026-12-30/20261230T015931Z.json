@@ -1,0 +1,412 @@
+{
+ "run_id": "20261230T015931Z",
+ "trigger": "schedule",
+ "started_at": "2026-12-30T01:59:31Z",
+ "status": "passed",
+ "finished_at": "2026-12-30T02:03:13Z",
+ "duration_s": 221.96,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 4127,
+  "bytes": 5370278,
+  "window_start": "2026-12-30T01:59:32Z",
+  "window_end": "2026-12-30T02:01:31Z"
+ },
+ "partitions": [
+  "2026-12-30T01",
+  "2026-12-30T02"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2026-12-30T01:59:31Z",
+   "duration_s": 120.03,
+   "rows_in": null,
+   "rows_out": 4127,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2026-12-30T02:01:31Z",
+   "duration_s": 9.01,
+   "rows_in": 4127,
+   "rows_out": 4127,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2026-12-30T01",
+     "2026-12-30T02"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2026-12-30T02:01:40Z",
+   "duration_s": 0.17,
+   "rows_in": 4127,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2026-12-30T02:01:41Z",
+   "duration_s": 7.21,
+   "rows_in": 4127,
+   "rows_out": 4127,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2026-12-30T02:01:48Z",
+   "duration_s": 7.68,
+   "rows_in": 4127,
+   "rows_out": 134,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 112,
+     "gold.bot_share_hour": 2,
+     "gold.top_pages_hour": 20
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2026-12-30T02:01:55Z",
+   "duration_s": 2.65,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2026-12-30T02:01:58Z",
+   "duration_s": 75.2,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 17967,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 4127,
+  "bronze": 4127,
+  "silver": 4127,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "4e175ecf-c4c4-45c7-8e9c-8043bc4de962",
+   "event_ts": "2026-12-30T02:00:57.817000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q123712653",
+   "is_bot": false,
+   "length_old": 8447,
+   "length_new": 8525
+  },
+  {
+   "event_id": "20484464-b68a-417c-b869-e55c9a41ed18",
+   "event_ts": "2026-12-30T02:00:44.634000Z",
+   "wiki": "kowikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\ubd84\ub958:\uad50\uc815 \uc548 \ub428",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "a516ee2a-4944-43aa-b1ae-46dcbbb1ae25",
+   "event_ts": "2026-12-30T01:59:56.939000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q143321126",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 10085
+  },
+  {
+   "event_id": "73db43d4-9c58-4105-bdd7-229769d6ebe9",
+   "event_ts": "2026-12-30T02:00:56.382000Z",
+   "wiki": "jawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u5973\u6d41\u68cb\u58eb (\u5c06\u68cb)",
+   "is_bot": false,
+   "length_old": 118931,
+   "length_new": 119014
+  },
+  {
+   "event_id": "f84db803-b3f8-4c2b-bab1-c7931ce58086",
+   "event_ts": "2026-12-30T02:01:10.354000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Torre e Casa de Gomariz (8).jpg",
+   "is_bot": true,
+   "length_old": 5766,
+   "length_new": 7789
+  },
+  {
+   "event_id": "fa9cfeb5-2b59-4e21-8c3c-5ec05fbf5fd4",
+   "event_ts": "2026-12-30T02:01:14.391000Z",
+   "wiki": "enwiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "Greg Hsu",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "845bf9fa-ce36-4267-aba2-4d0a9f200814",
+   "event_ts": "2026-12-30T01:59:51.943000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:ISS photographs taken on 2025-07-15",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f331dd4e-b0c0-4073-b8bf-2d33f86bf87d",
+   "event_ts": "2026-12-30T02:00:54.497000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "20d608b3-7eec-4819-9a1a-9c64e0cc32e8",
+   "event_ts": "2026-12-30T02:01:06.549000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Images from NOAA uploaded by PantheraLeo1359531",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "77a44be2-c9f4-4ff6-9d6a-1a389ad9bcf8",
+   "event_ts": "2026-12-30T02:00:13.031000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "2026 Austin Challenger \u2013 Doubles",
+   "is_bot": false,
+   "length_old": 4718,
+   "length_new": 4755
+  },
+  {
+   "event_id": "cd30d9db-c10d-451f-8267-4aeb35e1fa2c",
+   "event_ts": "2026-12-30T02:00:20.699000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Uploaded with OpenRefine",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "f94c47ed-aaa3-44d7-acb4-cf158b4e7948",
+   "event_ts": "2026-12-30T02:01:29.998000Z",
+   "wiki": "ptwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Range Rover Vogue",
+   "is_bot": true,
+   "length_old": 44,
+   "length_new": 33
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 4127,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 4127,
+    "silver": 4127,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 2390,
+    "gold_edits": 2390
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 2390,
+  "bot_share": 0.4079,
+  "top_wikis": [
+   {
+    "wiki": "wikidatawiki",
+    "edits": 938
+   },
+   {
+    "wiki": "commonswiki",
+    "edits": 537
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 311
+   },
+   {
+    "wiki": "kowikisource",
+    "edits": 120
+   },
+   {
+    "wiki": "dewiki",
+    "edits": 64
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q115758098",
+    "edits": 137
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q5173924",
+    "edits": 25
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q109269985",
+    "edits": 11
+   },
+   {
+    "wiki": "urwiki",
+    "title": "\u0645\u0633\u062c\u062f \u062d\u0627\u062c\u06cc \u062d\u0627\u0646 (\u062d\u0627\u062c\u06cc \u0627\u062d\u0645\u062f)",
+    "edits": 8
+   },
+   {
+    "wiki": "uzwiki",
+    "title": "Iqtisodiy jinoyatlar",
+    "edits": 7
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 47121,
+  "silver.recentchange": 47121,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 878,
+  "gold.bot_share_hour": 12,
+  "gold.top_pages_hour": 120,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52658915295"
+ },
+ "schema_version": 1
+}
