@@ -1,52 +1,52 @@
 {
- "run_id": "20261230T235026Z",
+ "run_id": "20261231T065701Z",
  "trigger": "schedule",
- "started_at": "2026-12-30T23:50:26Z",
+ "started_at": "2026-12-31T06:57:01Z",
  "status": "passed",
- "finished_at": "2026-12-30T23:54:56Z",
- "duration_s": 270.24,
+ "finished_at": "2026-12-31T07:01:07Z",
+ "duration_s": 246.92,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.0,
-  "events": 6398,
-  "bytes": 8303979,
-  "window_start": "2026-12-30T23:50:26Z",
-  "window_end": "2026-12-30T23:52:25Z"
+  "sample_seconds": 120.1,
+  "events": 4563,
+  "bytes": 6151681,
+  "window_start": "2026-12-31T06:57:01Z",
+  "window_end": "2026-12-31T06:59:01Z"
  },
  "partitions": [
-  "2026-12-30T23"
+  "2026-12-31T06"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-30T23:50:26Z",
-   "duration_s": 120.0,
+   "started_at": "2026-12-31T06:57:01Z",
+   "duration_s": 120.1,
    "rows_in": null,
-   "rows_out": 6398,
+   "rows_out": 4563,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-30T23:52:26Z",
-   "duration_s": 16.09,
-   "rows_in": 6398,
-   "rows_out": 6398,
+   "started_at": "2026-12-31T06:59:01Z",
+   "duration_s": 11.9,
+   "rows_in": 4563,
+   "rows_out": 4563,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-30T23"
+     "2026-12-31T06"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-30T23:52:42Z",
-   "duration_s": 0.46,
-   "rows_in": 6398,
+   "started_at": "2026-12-31T06:59:13Z",
+   "duration_s": 0.15,
+   "rows_in": 4563,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-30T23:52:43Z",
-   "duration_s": 10.82,
-   "rows_in": 6398,
-   "rows_out": 6398,
+   "started_at": "2026-12-31T06:59:13Z",
+   "duration_s": 7.94,
+   "rows_in": 4563,
+   "rows_out": 4563,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-30T23:52:53Z",
-   "duration_s": 11.97,
-   "rows_in": 6398,
-   "rows_out": 84,
+   "started_at": "2026-12-31T06:59:21Z",
+   "duration_s": 9.38,
+   "rows_in": 4563,
+   "rows_out": 96,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 73,
+     "gold.edits_per_wiki_hour": 85,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-30T23:53:05Z",
-   "duration_s": 4.02,
+   "started_at": "2026-12-31T06:59:30Z",
+   "duration_s": 3.22,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-30T23:53:09Z",
-   "duration_s": 106.87,
+   "started_at": "2026-12-31T06:59:33Z",
+   "duration_s": 94.22,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 8759,
+    "rows_deleted": 8563,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 6398,
-  "bronze": 6398,
-  "silver": 6398,
+  "landed": 4563,
+  "bronze": 4563,
+  "silver": 4563,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "85829c7b-fda4-4ee4-b581-8fd5b4a249d2",
-   "event_ts": "2026-12-30T23:50:40.369000Z",
-   "wiki": "ptwiktionary",
-   "change_type": "edit",
-   "namespace": 3,
-   "title": "Utilizador Discuss\u00e3o:189.107.95.15",
-   "is_bot": true,
-   "length_old": 1583,
-   "length_new": 1596
+   "event_id": "06ab057c-e9de-4ae2-a70a-368d1f427982",
+   "event_ts": "2026-12-31T06:57:21.723000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:\uad6d\ud68c\ud68c\uc758\ub85d 13\ub300 1989\ub144\ub3c4 \uad6d\uc815\uac10\uc0ac \uc0c1\uacf5\uc704\uc6d0\ud68c (\ud55c\uad6d\uc885\ud569\ud654\ud559\uacf5\uc5c5(\uc8fc), 1989-09-20).pdf",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
   },
   {
-   "event_id": "26e3aba1-6608-4c47-a462-3885edef7b71",
-   "event_ts": "2026-12-30T23:52:12.448000Z",
+   "event_id": "ae3a683f-0d61-41ca-8a5d-dc2af7b45de8",
+   "event_ts": "2026-12-31T06:58:52.605000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:ISS073-E-533108 - View of Earth.jpg",
+   "is_bot": true,
+   "length_old": 749,
+   "length_new": 8707
+  },
+  {
+   "event_id": "45c68637-6f6a-4025-b8e8-dd6949adeebf",
+   "event_ts": "2026-12-31T06:58:39.496000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "log",
+   "namespace": 2,
+   "title": "User:Jinjiangroup",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c9186808-dd01-408c-8813-8d4ab0333319",
+   "event_ts": "2026-12-31T06:58:24.026000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "new",
+   "namespace": 0,
+   "title": "Q143424027",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": 5596
+  },
+  {
+   "event_id": "2089758e-67f2-4cb0-980c-192b4d63f0a9",
+   "event_ts": "2026-12-31T06:57:10.064000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q66114980",
+   "title": "Q104172778",
    "is_bot": false,
-   "length_old": 6966,
-   "length_new": 7051
+   "length_old": 7185,
+   "length_new": 7258
   },
   {
-   "event_id": "cc368125-a4f5-4dfa-acf4-6bc2d6fca63e",
-   "event_ts": "2026-12-30T23:50:47.415000Z",
+   "event_id": "48038c7c-d7b8-433e-902d-80a58a5cecf0",
+   "event_ts": "2026-12-31T06:58:12.582000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Tunel do Monte da Guia.png",
-   "is_bot": false,
-   "length_old": 2406,
-   "length_new": 2404
-  },
-  {
-   "event_id": "046590db-7ddb-468e-a2c9-fefcd73ea92b",
-   "event_ts": "2026-12-30T23:50:35.708000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Europejski Trybuna\u0142 Praw Cz\u0142owieka-skarga.png",
-   "is_bot": false,
-   "length_old": 4190,
-   "length_new": 4188
-  },
-  {
-   "event_id": "046855ca-4a63-440a-af42-a809b00ae18e",
-   "event_ts": "2026-12-30T23:51:12.888000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:AlgaeTree.png",
-   "is_bot": false,
-   "length_old": 5292,
-   "length_new": 5288
-  },
-  {
-   "event_id": "f1cc9914-b58f-4196-875e-5ac4c5b09ae4",
-   "event_ts": "2026-12-30T23:50:41.995000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Template Unknown (other)",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "2d456658-3b05-4911-8cb7-7b8509e93d59",
-   "event_ts": "2026-12-30T23:51:08.276000Z",
-   "wiki": "trwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli eylemler",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "859ef531-3d2a-4ff7-9101-c3eea1b5660e",
-   "event_ts": "2026-12-30T23:51:15.458000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Taken on missing SDC inception",
+   "title": "File:New York City - -i---i- (29897125095).jpg",
    "is_bot": true,
+   "length_old": 8655,
+   "length_new": 10678
+  },
+  {
+   "event_id": "7214077e-0c4a-489f-8434-4a0061b0d440",
+   "event_ts": "2026-12-31T06:58:01.104000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 146,
+   "title": "Lexeme:L414034",
+   "is_bot": false,
+   "length_old": 5655,
+   "length_new": 5946
+  },
+  {
+   "event_id": "05678c8c-8b79-42f2-befe-bcd804c95680",
+   "event_ts": "2026-12-31T06:58:33.270000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q113524470",
+   "is_bot": false,
+   "length_old": 167085,
+   "length_new": 167509
+  },
+  {
+   "event_id": "029ac537-b44b-4cd8-b05d-285d2e223fd5",
+   "event_ts": "2026-12-31T06:58:04.993000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "2026 Maia Challenger \u2013 Doubles",
+   "is_bot": false,
+   "length_old": 7923,
+   "length_new": 7973
+  },
+  {
+   "event_id": "6b49c175-ee3f-4f90-97da-2651db908efd",
+   "event_ts": "2026-12-31T06:57:37.155000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q39746134",
+   "is_bot": false,
+   "length_old": 29850,
+   "length_new": 31362
+  },
+  {
+   "event_id": "4cc983f0-4900-4a81-9e64-84fbf294927e",
+   "event_ts": "2026-12-31T06:58:26.073000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q108686724",
+   "is_bot": false,
+   "length_old": 12951,
+   "length_new": 13046
+  },
+  {
+   "event_id": "37b97aaf-27f0-406e-b5b1-b9e704abf21f",
+   "event_ts": "2026-12-31T06:58:36.657000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Hidden categories",
+   "is_bot": false,
    "length_old": null,
    "length_new": null
-  },
-  {
-   "event_id": "cd017d65-18ea-4c38-b482-793b59fc932a",
-   "event_ts": "2026-12-30T23:50:39.795000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Munka.png",
-   "is_bot": false,
-   "length_old": 3290,
-   "length_new": 3288
-  },
-  {
-   "event_id": "8287aaec-90c6-44c9-826f-9c4bccc93fa9",
-   "event_ts": "2026-12-30T23:51:37.568000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:MaximumParaboloid.png",
-   "is_bot": false,
-   "length_old": 3435,
-   "length_new": 3433
-  },
-  {
-   "event_id": "6e84236e-897a-45a5-a54f-e1c7daed96be",
-   "event_ts": "2026-12-30T23:50:37.815000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:Ritchie's Archipelago Hugh Rose Island.png",
-   "is_bot": false,
-   "length_old": 4588,
-   "length_new": 4586
-  },
-  {
-   "event_id": "621b3b5a-7b41-417b-b666-6419f050c0a7",
-   "event_ts": "2026-12-30T23:51:48.824000Z",
-   "wiki": "commonswiki",
-   "change_type": "edit",
-   "namespace": 6,
-   "title": "File:\u05d7\u05d9\u05dc \u05e0\u05e9\u05d9\u05dd ATS-ZKlugerPhotos-00132jq-09071706851293b1.jpg",
-   "is_bot": true,
-   "length_old": 1358,
-   "length_new": 3379
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 6398,
+   "observed": 4563,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 6398,
-    "silver": 6398,
+    "bronze": 4563,
+    "silver": 4563,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 4449,
-    "gold_edits": 4449
+    "silver_edits": 2537,
+    "gold_edits": 2537
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 4449,
-  "bot_share": 0.2949,
+  "edits": 2537,
+  "bot_share": 0.3961,
   "top_wikis": [
    {
-    "wiki": "commonswiki",
-    "edits": 2089
+    "wiki": "wikidatawiki",
+    "edits": 1122
    },
    {
-    "wiki": "wikidatawiki",
-    "edits": 1229
+    "wiki": "commonswiki",
+    "edits": 605
    },
    {
     "wiki": "enwiki",
-    "edits": 257
-   },
-   {
-    "wiki": "ptwiki",
-    "edits": 175
+    "edits": 167
    },
    {
     "wiki": "kowikisource",
-    "edits": 115
+    "edits": 120
+   },
+   {
+    "wiki": "ruwiki",
+    "edits": 75
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q18281171",
-    "edits": 36
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:PT-ABM-AJS-341 - Helena Ferreira, Jo\u00e3o Encarna\u00e7\u00e3o Drumond Ferreira e acompanhantes no Homem em P\u00e9, Santana, d\u00e9cada de 1950.jpg",
-    "edits": 28
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:PT-ABM-AJS-343 - Grupo de cinco pessoas junto ao Homem em P\u00e9, prova de sombras densas, Santana, d\u00e9cada de 1950.jpg",
-    "edits": 27
-   },
-   {
-    "wiki": "commonswiki",
-    "title": "File:PT-ABM-AJS-344 - Helena Ferreira e Fernando Batista Sousa Gordon entre as rochas do Homem em P\u00e9, Santana, d\u00e9cada de 1950.jpg",
-    "edits": 26
+    "title": "Q113524470",
+    "edits": 158
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q18281165",
-    "edits": 24
+    "title": "Q14411528",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q5922244",
+    "edits": 6
+   },
+   {
+    "wiki": "commonswiki",
+    "title": "File:Wilkommen Las Vegas.JPG",
+    "edits": 5
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q1018522",
+    "edits": 5
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 50016,
-  "silver.recentchange": 50016,
+  "bronze.recentchange": 50339,
+  "silver.recentchange": 50339,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 880,
+  "gold.edits_per_wiki_hour": 893,
   "gold.bot_share_hour": 12,
   "gold.top_pages_hour": 120,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52865199295"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52919523717"
  },
  "schema_version": 1
 }
