@@ -1,52 +1,52 @@
 {
- "run_id": "20261231T153125Z",
+ "run_id": "20261231T220000Z",
  "trigger": "schedule",
- "started_at": "2026-12-31T15:31:25Z",
+ "started_at": "2026-12-31T22:00:00Z",
  "status": "passed",
- "finished_at": "2026-12-31T15:35:11Z",
- "duration_s": 225.75,
+ "finished_at": "2026-12-31T22:03:53Z",
+ "duration_s": 232.55,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
-  "sample_seconds": 120.2,
-  "events": 4772,
-  "bytes": 6257180,
-  "window_start": "2026-12-31T15:31:25Z",
-  "window_end": "2026-12-31T15:33:25Z"
+  "sample_seconds": 120.1,
+  "events": 4497,
+  "bytes": 5987456,
+  "window_start": "2026-12-31T22:00:01Z",
+  "window_end": "2026-12-31T22:02:00Z"
  },
  "partitions": [
-  "2026-12-31T15"
+  "2026-12-31T22"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2026-12-31T15:31:25Z",
-   "duration_s": 120.21,
+   "started_at": "2026-12-31T22:00:00Z",
+   "duration_s": 120.05,
    "rows_in": null,
-   "rows_out": 4772,
+   "rows_out": 4497,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2026-12-31T15:33:25Z",
-   "duration_s": 10.35,
-   "rows_in": 4772,
-   "rows_out": 4772,
+   "started_at": "2026-12-31T22:02:00Z",
+   "duration_s": 10.21,
+   "rows_in": 4497,
+   "rows_out": 4497,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2026-12-31T15"
+     "2026-12-31T22"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2026-12-31T15:33:36Z",
-   "duration_s": 0.22,
-   "rows_in": 4772,
+   "started_at": "2026-12-31T22:02:10Z",
+   "duration_s": 0.15,
+   "rows_in": 4497,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2026-12-31T15:33:36Z",
-   "duration_s": 7.59,
-   "rows_in": 4772,
-   "rows_out": 4772,
+   "started_at": "2026-12-31T22:02:11Z",
+   "duration_s": 6.98,
+   "rows_in": 4497,
+   "rows_out": 4497,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2026-12-31T15:33:44Z",
-   "duration_s": 8.85,
-   "rows_in": 4772,
-   "rows_out": 114,
+   "started_at": "2026-12-31T22:02:18Z",
+   "duration_s": 8.33,
+   "rows_in": 4497,
+   "rows_out": 87,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 103,
+     "gold.edits_per_wiki_hour": 76,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,7 +83,7 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2026-12-31T15:33:52Z",
+   "started_at": "2026-12-31T22:02:26Z",
    "duration_s": 2.82,
    "rows_in": null,
    "rows_out": null,
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2026-12-31T15:33:55Z",
-   "duration_s": 75.71,
+   "started_at": "2026-12-31T22:02:29Z",
+   "duration_s": 84.02,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 10823,
+    "rows_deleted": 10737,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 4772,
-  "bronze": 4772,
-  "silver": 4772,
+  "landed": 4497,
+  "bronze": 4497,
+  "silver": 4497,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "cfba0c23-c5cf-4685-a2cb-c18ccb23f048",
-   "event_ts": "2026-12-31T15:32:16.191000Z",
-   "wiki": "zhwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:\u8cd3\u5915\u6cd5\u5c3c\u4e9e\u5dde\u5730\u7406\u5c0f\u4f5c\u54c1",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "0436c047-2df7-4e6e-89ce-ed2285a1c219",
-   "event_ts": "2026-12-31T15:32:20.298000Z",
+   "event_id": "b0302033-ad05-4100-9c67-1cf26b178e8d",
+   "event_ts": "2026-12-31T22:01:45.078000Z",
    "wiki": "commonswiki",
    "change_type": "edit",
    "namespace": 6,
-   "title": "File:Border Protection Forces in Konrad\u00f3w, 1961.06.10 01.jpg",
-   "is_bot": false,
-   "length_old": 4831,
-   "length_new": 4878
-  },
-  {
-   "event_id": "585f132c-ceca-46b0-919b-22909f271045",
-   "event_ts": "2026-12-31T15:33:22.981000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Documents of 15th National Assembly (South Korea)",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "7613b966-eb37-4652-af4c-6d56653be33b",
-   "event_ts": "2026-12-31T15:32:45.495000Z",
-   "wiki": "wikidatawiki",
-   "change_type": "edit",
-   "namespace": 0,
-   "title": "Q11293812",
-   "is_bot": false,
-   "length_old": 11354,
-   "length_new": 11769
-  },
-  {
-   "event_id": "339a5cd9-2b94-48b1-af49-5cbf9b018fa3",
-   "event_ts": "2026-12-31T15:32:42.413000Z",
-   "wiki": "kowikisource",
-   "change_type": "new",
-   "namespace": 0,
-   "title": "\uad00\ubcf4 (\ub300\ud55c\ubbfc\uad6d)/\uc81c19816\ud638/\uc5ec\uc218\uc9c0\ubc29\ud574\uc591\uc218\uc0b0\uccad\uace0\uc2dc \uc81c2020-86\ud638",
+   "title": "File:Key MET sf10-100-67s1.jpg",
    "is_bot": true,
-   "length_old": null,
-   "length_new": 579
+   "length_old": 6582,
+   "length_new": 8604
   },
   {
-   "event_id": "314566ed-4019-4338-af23-9652e5d25928",
-   "event_ts": "2026-12-31T15:31:59.795000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Self-published work",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "a67ff759-01de-4fe7-8532-700052b33677",
-   "event_ts": "2026-12-31T15:33:04.720000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:White number 67 on green rectangular highway shields",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "193b66dc-a94a-45f4-bbd1-dec0bdb4b3f5",
-   "event_ts": "2026-12-31T15:33:06.315000Z",
-   "wiki": "ptwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categoria:!Artigos com qualidade estimada automaticamente",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "e65e2e09-5502-4bec-8495-a0f125922e12",
-   "event_ts": "2026-12-31T15:32:20.454000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Milimedia files, Colorado (review needed)",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "c22f86b3-b1e2-4021-bb34-38a895804166",
-   "event_ts": "2026-12-31T15:31:31.661000Z",
-   "wiki": "ptwiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Categoria:Conte\u00fado livre",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "9ef47f7d-51b7-4f15-a001-7a99be90663e",
-   "event_ts": "2026-12-31T15:31:57.867000Z",
+   "event_id": "420fea42-da14-4b0b-8f44-5ad3135e3622",
+   "event_ts": "2026-12-31T22:01:12.526000Z",
    "wiki": "kowikisource",
    "change_type": "new",
    "namespace": 250,
-   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c19816\ud638(2020\ub1448\uc6d414\uc77c).pdf/84",
+   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c19491\ud638(2019\ub1444\uc6d429\uc77c).pdf/198",
    "is_bot": true,
    "length_old": null,
-   "length_new": 2643
+   "length_new": 4007
   },
   {
-   "event_id": "9a72ca36-f3d4-4e9e-ae68-3f1d8563f02e",
-   "event_ts": "2026-12-31T15:33:00.316000Z",
+   "event_id": "062cadbb-c2d6-444d-a7b4-bcd6b621dd6e",
+   "event_ts": "2026-12-31T22:00:28.158000Z",
    "wiki": "enwiki",
    "change_type": "edit",
-   "namespace": 0,
-   "title": "Musa Al-Taamari",
+   "namespace": 4,
+   "title": "Wikipedia:Requests for page protection/Increase",
+   "is_bot": true,
+   "length_old": 5671,
+   "length_new": 6066
+  },
+  {
+   "event_id": "981201bb-91c0-42da-b7d7-6098883b12b3",
+   "event_ts": "2026-12-31T22:01:20.931000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Proclamation de la R\u00e9publique, 4 septembre 1870, ND5727.jpg",
+   "is_bot": true,
+   "length_old": 5549,
+   "length_new": 7577
+  },
+  {
+   "event_id": "3e4ceca0-4b19-43e6-97e2-accffbe75913",
+   "event_ts": "2026-12-31T22:01:50.971000Z",
+   "wiki": "enwiki",
+   "change_type": "edit",
+   "namespace": 14,
+   "title": "Category:Pages using infobox cricket tournament with conflicting parameters",
    "is_bot": false,
-   "length_old": 44765,
-   "length_new": 44769
+   "length_old": 130,
+   "length_new": 193
+  },
+  {
+   "event_id": "a378608c-2a2c-4b8c-98d9-ac19848b7e2f",
+   "event_ts": "2026-12-31T22:01:04.868000Z",
+   "wiki": "kowikisource",
+   "change_type": "new",
+   "namespace": 250,
+   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c19491\ud638(2019\ub1444\uc6d429\uc77c).pdf/187",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 2701
+  },
+  {
+   "event_id": "011c9395-8151-467d-bfc5-d1891d8e7a93",
+   "event_ts": "2026-12-31T22:01:51.515000Z",
+   "wiki": "enwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Candidates for speedy deletion as unused maintenance categories",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "67f791b2-23e7-42be-8813-ea53e342bce0",
+   "event_ts": "2026-12-31T22:00:34.375000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Files with no machine-readable author",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "2b71ea22-b8f4-4e8a-baa6-39e1dcfdcd5a",
+   "event_ts": "2026-12-31T22:01:36.541000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q85228077",
+   "is_bot": false,
+   "length_old": 5638,
+   "length_new": 6064
+  },
+  {
+   "event_id": "acb55e41-6d48-48be-b510-02c9d3e24168",
+   "event_ts": "2026-12-31T22:01:48.277000Z",
+   "wiki": "arwiki",
+   "change_type": "log",
+   "namespace": 0,
+   "title": "\u0642\u0627\u0626\u0645\u0629 \u0647\u062f\u0627\u0641\u064a \u062f\u0648\u0631\u064a \u0627\u0644\u0645\u062d\u062a\u0631\u0641\u064a\u0646 \u0627\u0644\u0633\u0639\u0648\u062f\u064a",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c81e47b9-b15d-4841-a07a-1f8c5520bc2d",
+   "event_ts": "2026-12-31T22:00:23.301000Z",
+   "wiki": "kowikisource",
+   "change_type": "new",
+   "namespace": 250,
+   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c19491\ud638(2019\ub1444\uc6d429\uc77c).pdf/139",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 5462
+  },
+  {
+   "event_id": "f1bfc769-b194-4e20-9b88-fbf16967ef0f",
+   "event_ts": "2026-12-31T22:00:14.226000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Monthly precipitation normals in Gondal India GeoNames 1270994 1991\u20132020.svg",
+   "is_bot": false,
+   "length_old": 1223,
+   "length_new": 3212
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 4772,
+   "observed": 4497,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 4772,
-    "silver": 4772,
+    "bronze": 4497,
+    "silver": 4497,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 2789,
-    "gold_edits": 2789
+    "silver_edits": 2753,
+    "gold_edits": 2753
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 2789,
-  "bot_share": 0.4414,
+  "edits": 2753,
+  "bot_share": 0.3284,
   "top_wikis": [
    {
-    "wiki": "commonswiki",
-    "edits": 941
+    "wiki": "wikidatawiki",
+    "edits": 1267
    },
    {
-    "wiki": "wikidatawiki",
-    "edits": 699
+    "wiki": "commonswiki",
+    "edits": 489
    },
    {
     "wiki": "enwiki",
-    "edits": 189
+    "edits": 216
+   },
+   {
+    "wiki": "kaawiki",
+    "edits": 210
    },
    {
     "wiki": "kowikisource",
-    "edits": 151
-   },
-   {
-    "wiki": "frwiki",
-    "edits": 82
+    "edits": 121
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q114922347",
-    "edits": 16
+    "title": "Q143470450",
+    "edits": 19
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q92370558",
-    "edits": 14
+    "title": "Q143470447",
+    "edits": 10
    },
    {
     "wiki": "wikidatawiki",
-    "title": "Q119166404",
-    "edits": 13
-   },
-   {
-    "wiki": "wikidatawiki",
-    "title": "Q11293103",
-    "edits": 9
+    "title": "Q74044026",
+    "edits": 10
    },
    {
     "wiki": "commonswiki",
-    "title": "File:Rubens Santoro - Rio San Barnaba, Venice (unknown date) - Private collection.jpg",
-    "edits": 6
+    "title": "File:Moscow tram 932 2006-09 1157185080 Ostankino tram loop BF trams.JPG",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143470453",
+    "edits": 9
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 49765,
-  "silver.recentchange": 49765,
+  "bronze.recentchange": 48938,
+  "silver.recentchange": 48938,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 887,
+  "gold.edits_per_wiki_hour": 885,
   "gold.bot_share_hour": 11,
   "gold.top_pages_hour": 110,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/52991068107"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/53044950023"
  },
  "schema_version": 1
 }
