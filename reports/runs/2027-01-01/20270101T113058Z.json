@@ -1,0 +1,410 @@
+{
+ "run_id": "20270101T113058Z",
+ "trigger": "schedule",
+ "started_at": "2027-01-01T11:30:58Z",
+ "status": "passed",
+ "finished_at": "2027-01-01T11:34:45Z",
+ "duration_s": 227.54,
+ "source": {
+  "kind": "wikimedia",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "sample_seconds": 120.0,
+  "events": 3986,
+  "bytes": 5085972,
+  "window_start": "2027-01-01T11:30:58Z",
+  "window_end": "2027-01-01T11:32:58Z"
+ },
+ "partitions": [
+  "2027-01-01T11"
+ ],
+ "stages": [
+  {
+   "name": "extract",
+   "status": "ok",
+   "started_at": "2027-01-01T11:30:58Z",
+   "duration_s": 120.01,
+   "rows_in": null,
+   "rows_out": 3986,
+   "detail": {}
+  },
+  {
+   "name": "bronze",
+   "status": "ok",
+   "started_at": "2027-01-01T11:32:58Z",
+   "duration_s": 11.53,
+   "rows_in": 3986,
+   "rows_out": 3986,
+   "detail": {
+    "already_landed": false,
+    "hours": [
+     "2027-01-01T11"
+    ]
+   }
+  },
+  {
+   "name": "schema",
+   "status": "ok",
+   "started_at": "2027-01-01T11:33:09Z",
+   "duration_s": 0.16,
+   "rows_in": 3986,
+   "rows_out": null,
+   "detail": {
+    "changes": 0,
+    "fields_tracked": 39
+   }
+  },
+  {
+   "name": "silver",
+   "status": "ok",
+   "started_at": "2027-01-01T11:33:10Z",
+   "duration_s": 7.01,
+   "rows_in": 3986,
+   "rows_out": 3986,
+   "detail": {
+    "quarantined": 0,
+    "duplicates": 0
+   }
+  },
+  {
+   "name": "gold",
+   "status": "ok",
+   "started_at": "2027-01-01T11:33:17Z",
+   "duration_s": 9.44,
+   "rows_in": 3986,
+   "rows_out": 98,
+   "detail": {
+    "tables": {
+     "gold.edits_per_wiki_hour": 87,
+     "gold.bot_share_hour": 1,
+     "gold.top_pages_hour": 10
+    }
+   }
+  },
+  {
+   "name": "quality",
+   "status": "ok",
+   "started_at": "2027-01-01T11:33:26Z",
+   "duration_s": 2.39,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "checks": 8,
+    "failed": 0
+   }
+  },
+  {
+   "name": "retention",
+   "status": "ok",
+   "started_at": "2027-01-01T11:33:28Z",
+   "duration_s": 77.01,
+   "rows_in": null,
+   "rows_out": null,
+   "detail": {
+    "rows_deleted": 8205,
+    "keep_hours": 72
+   }
+  }
+ ],
+ "rows": {
+  "landed": 3986,
+  "bronze": 3986,
+  "silver": 3986,
+  "quarantine": 0,
+  "duplicates": 0
+ },
+ "rejects": {
+  "total": 0,
+  "rate": 0.0,
+  "by_reason": {},
+  "samples": []
+ },
+ "samples": [
+  {
+   "event_id": "9c769e6a-df26-4879-943d-9290bc59792b",
+   "event_ts": "2027-01-01T11:31:22.777000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q60563",
+   "is_bot": false,
+   "length_old": 74615,
+   "length_new": 74795
+  },
+  {
+   "event_id": "d46965c5-e2b4-493b-8cad-c5a842dba1a2",
+   "event_ts": "2027-01-01T11:32:39.956000Z",
+   "wiki": "kowikisource",
+   "change_type": "new",
+   "namespace": 250,
+   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c19367\ud638(2018\ub14410\uc6d430\uc77c).pdf/80",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": 2244
+  },
+  {
+   "event_id": "79038944-fbcb-49f1-bfce-b9646245a043",
+   "event_ts": "2027-01-01T11:31:49.179000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:PD-USGov missing SDC copyright status",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "46590f7a-ee88-4c61-8855-38a2c997f2fb",
+   "event_ts": "2027-01-01T11:32:25.123000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "674fbcff-9a28-42d3-936f-6aa66d115d93",
+   "event_ts": "2027-01-01T11:32:01.887000Z",
+   "wiki": "commonswiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Category:Self-published work missing SDC copyright license",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "379753f6-8759-4e21-8bf5-ebf2aea99d77",
+   "event_ts": "2027-01-01T11:31:24.973000Z",
+   "wiki": "zhwiki",
+   "change_type": "log",
+   "namespace": 3,
+   "title": "User talk:\u6ebf/\u5b58\u6a94/2026/12\u6708",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "e98908cc-05a8-411b-b37c-dfcc37ae8c96",
+   "event_ts": "2027-01-01T11:32:17.591000Z",
+   "wiki": "orwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u0b39\u0b3f\u0b28\u0b4d\u0b26\u0b41 \u0b2e\u0b28\u0b4d\u0b26\u0b3f\u0b30 \u0b38\u0b4d\u0b25\u0b3e\u0b2a\u0b24\u0b4d\u0b5f\u0b15\u0b33\u0b3e",
+   "is_bot": true,
+   "length_old": 62072,
+   "length_new": 62075
+  },
+  {
+   "event_id": "dc9a5988-41a5-4188-8ad1-3ee81be245aa",
+   "event_ts": "2027-01-01T11:31:49.777000Z",
+   "wiki": "tgwiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\u0413\u0443\u0440\u04ef\u04b3:CS1 \u0444\u043e\u0440\u0441\u04e3-language sources (fa)",
+   "is_bot": false,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "63a2806b-e981-4efc-aeec-d3456bf2186f",
+   "event_ts": "2027-01-01T11:32:18.418000Z",
+   "wiki": "itwiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Papa Clemente IV",
+   "is_bot": false,
+   "length_old": 26691,
+   "length_new": 26683
+  },
+  {
+   "event_id": "ead9dcce-7129-4149-9f4f-12fdb0e5fd97",
+   "event_ts": "2027-01-01T11:32:28.127000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:Portrait d'un vieillard, PPP2261(4).jpg",
+   "is_bot": true,
+   "length_old": 4938,
+   "length_new": 6967
+  },
+  {
+   "event_id": "a0acfa3a-c4ad-43fe-bef0-8b5274f45405",
+   "event_ts": "2027-01-01T11:31:09.408000Z",
+   "wiki": "kowikisource",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "\ubd84\ub958:\ud558\uc704 \ubb38\uc11c",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "c592a2c1-5108-48cd-9b22-e66c1cd32976",
+   "event_ts": "2027-01-01T11:32:56.413000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:\u731b\u7341\u8c61\u982d\u9aa8\u6a19\u672c.jpg",
+   "is_bot": false,
+   "length_old": 1442,
+   "length_new": 1473
+  }
+ ],
+ "dq": [
+  {
+   "check": "row_count",
+   "target": "bronze.recentchange",
+   "status": "pass",
+   "observed": 3986,
+   "threshold": ">= 1",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.domain",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.0",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "null_rate",
+   "target": "silver.recentchange.namespace",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.01",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "unique",
+   "target": "silver.recentchange.event_id",
+   "status": "pass",
+   "observed": 0,
+   "threshold": "0 duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "freshness",
+   "target": "silver.recentchange",
+   "status": "pass",
+   "observed": -2.0,
+   "threshold": "<= 30 min",
+   "severity": "warn",
+   "detail": "minutes since the newest event"
+  },
+  {
+   "check": "reconciliation",
+   "target": "bronze -> silver",
+   "status": "pass",
+   "observed": {
+    "bronze": 3986,
+    "silver": 3986,
+    "quarantine": 0,
+    "duplicates": 0
+   },
+   "threshold": "bronze = silver + quarantine + duplicates",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reconciliation",
+   "target": "silver -> gold",
+   "status": "pass",
+   "observed": {
+    "silver_edits": 1934,
+    "gold_edits": 1934
+   },
+   "threshold": "equal",
+   "severity": "error",
+   "detail": ""
+  },
+  {
+   "check": "reject_rate",
+   "target": "silver.quarantine",
+   "status": "pass",
+   "observed": 0.0,
+   "threshold": "<= 0.05",
+   "severity": "warn",
+   "detail": ""
+  }
+ ],
+ "schema_changes": [],
+ "contract_notes": [],
+ "gold": {
+  "edits": 1934,
+  "bot_share": 0.438,
+  "top_wikis": [
+   {
+    "wiki": "commonswiki",
+    "edits": 625
+   },
+   {
+    "wiki": "wikidatawiki",
+    "edits": 403
+   },
+   {
+    "wiki": "enwiki",
+    "edits": 166
+   },
+   {
+    "wiki": "kowikisource",
+    "edits": 148
+   },
+   {
+    "wiki": "dewiki",
+    "edits": 46
+   }
+  ],
+  "top_pages": [
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143519708",
+    "edits": 9
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143519630",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143519736",
+    "edits": 8
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Lexeme:L1839549",
+    "edits": 7
+   },
+   {
+    "wiki": "wikidatawiki",
+    "title": "Q143519746",
+    "edits": 5
+   }
+  ],
+  "note": "Counts cover the sampled window of each hour, not the whole hour."
+ },
+ "lake": {
+  "bronze.recentchange": 52325,
+  "silver.recentchange": 52325,
+  "silver.quarantine": 0,
+  "gold.edits_per_wiki_hour": 975,
+  "gold.bot_share_hour": 12,
+  "gold.top_pages_hour": 120,
+  "keep_hours": 72,
+  "restored_from_cache": true
+ },
+ "error": null,
+ "code": {
+  "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
+  "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/53132226122"
+ },
+ "schema_version": 1
+}
