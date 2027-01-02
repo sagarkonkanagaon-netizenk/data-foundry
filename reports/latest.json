@@ -1,52 +1,52 @@
 {
- "run_id": "20270101T201039Z",
+ "run_id": "20270102T012213Z",
  "trigger": "schedule",
- "started_at": "2027-01-01T20:10:39Z",
+ "started_at": "2027-01-02T01:22:13Z",
  "status": "passed",
- "finished_at": "2027-01-01T20:14:26Z",
- "duration_s": 226.29,
+ "finished_at": "2027-01-02T01:25:42Z",
+ "duration_s": 209.71,
  "source": {
   "kind": "wikimedia",
   "url": "https://stream.wikimedia.org/v2/stream/recentchange",
   "sample_seconds": 120.0,
-  "events": 6208,
-  "bytes": 7946212,
-  "window_start": "2027-01-01T20:10:40Z",
-  "window_end": "2027-01-01T20:12:39Z"
+  "events": 4860,
+  "bytes": 6183438,
+  "window_start": "2027-01-02T01:22:13Z",
+  "window_end": "2027-01-02T01:24:13Z"
  },
  "partitions": [
-  "2027-01-01T20"
+  "2027-01-02T01"
  ],
  "stages": [
   {
    "name": "extract",
    "status": "ok",
-   "started_at": "2027-01-01T20:10:39Z",
-   "duration_s": 120.0,
+   "started_at": "2027-01-02T01:22:13Z",
+   "duration_s": 120.04,
    "rows_in": null,
-   "rows_out": 6208,
+   "rows_out": 4860,
    "detail": {}
   },
   {
    "name": "bronze",
    "status": "ok",
-   "started_at": "2027-01-01T20:12:39Z",
-   "duration_s": 10.84,
-   "rows_in": 6208,
-   "rows_out": 6208,
+   "started_at": "2027-01-02T01:24:13Z",
+   "duration_s": 8.97,
+   "rows_in": 4860,
+   "rows_out": 4860,
    "detail": {
     "already_landed": false,
     "hours": [
-     "2027-01-01T20"
+     "2027-01-02T01"
     ]
    }
   },
   {
    "name": "schema",
    "status": "ok",
-   "started_at": "2027-01-01T20:12:50Z",
-   "duration_s": 0.29,
-   "rows_in": 6208,
+   "started_at": "2027-01-02T01:24:22Z",
+   "duration_s": 0.14,
+   "rows_in": 4860,
    "rows_out": null,
    "detail": {
     "changes": 0,
@@ -56,10 +56,10 @@
   {
    "name": "silver",
    "status": "ok",
-   "started_at": "2027-01-01T20:12:50Z",
-   "duration_s": 8.06,
-   "rows_in": 6208,
-   "rows_out": 6208,
+   "started_at": "2027-01-02T01:24:22Z",
+   "duration_s": 5.95,
+   "rows_in": 4860,
+   "rows_out": 4860,
    "detail": {
     "quarantined": 0,
     "duplicates": 0
@@ -68,13 +68,13 @@
   {
    "name": "gold",
    "status": "ok",
-   "started_at": "2027-01-01T20:12:58Z",
-   "duration_s": 8.82,
-   "rows_in": 6208,
-   "rows_out": 103,
+   "started_at": "2027-01-02T01:24:28Z",
+   "duration_s": 7.74,
+   "rows_in": 4860,
+   "rows_out": 83,
    "detail": {
     "tables": {
-     "gold.edits_per_wiki_hour": 92,
+     "gold.edits_per_wiki_hour": 72,
      "gold.bot_share_hour": 1,
      "gold.top_pages_hour": 10
     }
@@ -83,8 +83,8 @@
   {
    "name": "quality",
    "status": "ok",
-   "started_at": "2027-01-01T20:13:07Z",
-   "duration_s": 3.01,
+   "started_at": "2027-01-02T01:24:35Z",
+   "duration_s": 2.84,
    "rows_in": null,
    "rows_out": null,
    "detail": {
@@ -95,20 +95,20 @@
   {
    "name": "retention",
    "status": "ok",
-   "started_at": "2027-01-01T20:13:10Z",
-   "duration_s": 75.26,
+   "started_at": "2027-01-02T01:24:38Z",
+   "duration_s": 64.04,
    "rows_in": null,
    "rows_out": null,
    "detail": {
-    "rows_deleted": 9481,
+    "rows_deleted": 10332,
     "keep_hours": 72
    }
   }
  ],
  "rows": {
-  "landed": 6208,
-  "bronze": 6208,
-  "silver": 6208,
+  "landed": 4860,
+  "bronze": 4860,
+  "silver": 4860,
   "quarantine": 0,
   "duplicates": 0
  },
@@ -120,136 +120,136 @@
  },
  "samples": [
   {
-   "event_id": "268df6da-ccb0-4ea4-970f-73c82b4c4504",
-   "event_ts": "2027-01-01T20:11:38.252000Z",
-   "wiki": "lbwiki",
+   "event_id": "3d23f056-ddc2-4ee6-aec4-f7a7f51bfd7f",
+   "event_ts": "2027-01-02T01:22:24.533000Z",
+   "wiki": "dewiki",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Kategorie:Wikipedia:Defekte Weblinks/Ungepr\u00fcfte Archivlinks 2027-01",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "9f6e3110-fc89-46e5-9f8e-558b9ca26ae8",
+   "event_ts": "2027-01-02T01:23:28.881000Z",
+   "wiki": "cswiki",
    "change_type": "edit",
+   "namespace": 2,
+   "title": "Wikipedista:UrbanecmBot/Zv\u00fdraz\u0148ov\u00e1n\u00ed student\u016f/stylesheet.css",
+   "is_bot": true,
+   "length_old": 78,
+   "length_new": 19252
+  },
+  {
+   "event_id": "d8189c6c-18c9-4c58-8b4e-f0d05ec994a3",
+   "event_ts": "2027-01-02T01:22:26.158000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "new",
    "namespace": 0,
-   "title": "Jean-Pierre Schmit (Politiker Waarken)",
-   "is_bot": false,
-   "length_old": 1342,
-   "length_new": 1343
-  },
-  {
-   "event_id": "8888f7e5-8c71-4758-877c-d002b8f80514",
-   "event_ts": "2027-01-01T20:12:28.431000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Self-published work missing SDC copyright license",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "f5b56502-2943-4cd5-9553-5e24a431a0ae",
-   "event_ts": "2027-01-01T20:11:42.841000Z",
-   "wiki": "kowikisource",
-   "change_type": "new",
-   "namespace": 252,
-   "title": "\uc0c9\uc778:\uad00\ubcf4\uc81c13521\ud638(1997\ub1441\uc6d427\uc77c).pdf",
+   "title": "\u0bb5\u0b95\u0bcd\u0b95\u0bbf\u0bb2\u0bcd",
    "is_bot": true,
    "length_old": null,
-   "length_new": 149
+   "length_new": 378
   },
   {
-   "event_id": "e7b99e21-9ed4-433d-98ac-348e4aff2e05",
-   "event_ts": "2027-01-01T20:12:01.414000Z",
-   "wiki": "commonswiki",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Self-published work",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "473fec28-d8e8-4c2e-889a-a5d77b58876a",
-   "event_ts": "2027-01-01T20:12:34.151000Z",
-   "wiki": "kowikisource",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\ubd84\ub958:\uc0c9\uc778 - \ud14d\uc2a4\ud2b8 \ub808\uc774\uc5b4 \ud544\uc694",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "8962f474-568e-483d-beda-08b5c167347e",
-   "event_ts": "2027-01-01T20:11:26.791000Z",
-   "wiki": "commonswiki",
-   "change_type": "new",
-   "namespace": 14,
-   "title": "Category:Florida photographs taken on 2020-07-29",
-   "is_bot": false,
-   "length_old": null,
-   "length_new": 40
-  },
-  {
-   "event_id": "8bf68064-a942-40a1-a80f-f9e8e4cb8d70",
-   "event_ts": "2027-01-01T20:11:08.940000Z",
+   "event_id": "b2aa2d5e-5bdf-43a3-b23b-70699787b4f9",
+   "event_ts": "2027-01-02T01:24:09.220000Z",
    "wiki": "wikidatawiki",
    "change_type": "edit",
    "namespace": 0,
-   "title": "Q170466",
+   "title": "Q81910686",
    "is_bot": false,
-   "length_old": 276302,
-   "length_new": 276707
+   "length_old": 8576,
+   "length_new": 8656
   },
   {
-   "event_id": "3b9de9e6-80e7-4987-b9ee-ce3b9fb7a439",
-   "event_ts": "2027-01-01T20:11:03.001000Z",
-   "wiki": "kowikisource",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "\ubd84\ub958:\uc0c9\uc778 - \ud14d\uc2a4\ud2b8 \ub808\uc774\uc5b4 \ud544\uc694",
+   "event_id": "594dd594-0951-4f73-bf8c-0a7e310df3a1",
+   "event_ts": "2027-01-02T01:22:31.337000Z",
+   "wiki": "commonswiki",
+   "change_type": "log",
+   "namespace": 6,
+   "title": "File:End of term Quaestors event (20261215 EP-216978A AR1 0548).jpg",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "ec4b94ee-0681-4275-92c7-e6cd07110751",
-   "event_ts": "2027-01-01T20:11:40.390000Z",
+   "event_id": "a4681a47-39d9-4050-9cad-adb846e5675a",
+   "event_ts": "2027-01-02T01:22:24.740000Z",
+   "wiki": "wikidatawiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "Q106439278",
+   "is_bot": false,
+   "length_old": 10731,
+   "length_new": 10816
+  },
+  {
+   "event_id": "be2beeef-03d2-436a-b050-576b0131a8fe",
+   "event_ts": "2027-01-02T01:23:08.087000Z",
+   "wiki": "zh_yuewiki",
+   "change_type": "edit",
+   "namespace": 0,
+   "title": "\u9031\u516d\u597d\u6232\u52e2",
+   "is_bot": false,
+   "length_old": 72523,
+   "length_new": 72513
+  },
+  {
+   "event_id": "cb115d49-61a4-4952-b35c-ce596c216a71",
+   "event_ts": "2027-01-02T01:24:08.252000Z",
+   "wiki": "mgwiktionary",
+   "change_type": "categorize",
+   "namespace": 14,
+   "title": "Sokajy:Pejy avy any amin'ny wikibolana anglisy",
+   "is_bot": true,
+   "length_old": null,
+   "length_new": null
+  },
+  {
+   "event_id": "136d1454-f8ff-4d52-a0a6-047763f7f9bd",
+   "event_ts": "2027-01-02T01:22:29.767000Z",
    "wiki": "commonswiki",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Images from the J. Willis Sayre Collection of Theatrical Photographs",
+   "title": "Category:European Parliament plenary session December 2026",
    "is_bot": true,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "b5963260-2aef-4ab1-8a77-a6e13c832f8a",
-   "event_ts": "2027-01-01T20:11:38.656000Z",
-   "wiki": "enwiktionary",
+   "event_id": "a21d8ba8-031d-41fb-b2dc-fe41dfc1d76f",
+   "event_ts": "2027-01-02T01:23:19.649000Z",
+   "wiki": "trwiktionary",
    "change_type": "categorize",
    "namespace": 14,
-   "title": "Category:Rhymes:Bengali/it\u032ao",
-   "is_bot": true,
-   "length_old": null,
-   "length_new": null
-  },
-  {
-   "event_id": "d25508c0-0959-4c01-a8a1-f397d497799c",
-   "event_ts": "2027-01-01T20:11:35.530000Z",
-   "wiki": "zhwikisource",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:\u672a\u6821\u5bf9",
+   "title": "Kategori:T\u00fcrk\u00e7e \u00e7ekimli adlar",
    "is_bot": false,
    "length_old": null,
    "length_new": null
   },
   {
-   "event_id": "ee792a80-5b3b-4ce3-8a3d-e5011d076120",
-   "event_ts": "2027-01-01T20:11:35.682000Z",
-   "wiki": "enwiktionary",
-   "change_type": "categorize",
-   "namespace": 14,
-   "title": "Category:Categories calling Template:auto cat",
+   "event_id": "86e5db9b-47e4-4873-bbfc-3828fa477b1f",
+   "event_ts": "2027-01-02T01:22:33.231000Z",
+   "wiki": "commonswiki",
+   "change_type": "edit",
+   "namespace": 6,
+   "title": "File:StopTheMachine protest IMG 3569 (6219052316).jpg",
+   "is_bot": true,
+   "length_old": 8137,
+   "length_new": 10160
+  },
+  {
+   "event_id": "55d623b8-9286-4e93-b128-e9a015683c86",
+   "event_ts": "2027-01-02T01:22:19.330000Z",
+   "wiki": "kowikisource",
+   "change_type": "new",
+   "namespace": 250,
+   "title": "\ud398\uc774\uc9c0:\uad00\ubcf4\uc81c18919\ud638(2017\ub1441\uc6d42\uc77c).pdf/272",
    "is_bot": true,
    "length_old": null,
-   "length_new": null
+   "length_new": 4172
   }
  ],
  "dq": [
@@ -257,7 +257,7 @@
    "check": "row_count",
    "target": "bronze.recentchange",
    "status": "pass",
-   "observed": 6208,
+   "observed": 4860,
    "threshold": ">= 1",
    "severity": "error",
    "detail": ""
@@ -303,8 +303,8 @@
    "target": "bronze -> silver",
    "status": "pass",
    "observed": {
-    "bronze": 6208,
-    "silver": 6208,
+    "bronze": 4860,
+    "silver": 4860,
     "quarantine": 0,
     "duplicates": 0
    },
@@ -317,8 +317,8 @@
    "target": "silver -> gold",
    "status": "pass",
    "observed": {
-    "silver_edits": 3539,
-    "gold_edits": 3539
+    "silver_edits": 2927,
+    "gold_edits": 2927
    },
    "threshold": "equal",
    "severity": "error",
@@ -337,64 +337,64 @@
  "schema_changes": [],
  "contract_notes": [],
  "gold": {
-  "edits": 3539,
-  "bot_share": 0.3416,
+  "edits": 2927,
+  "bot_share": 0.4144,
   "top_wikis": [
    {
-    "wiki": "commonswiki",
-    "edits": 1233
+    "wiki": "wikidatawiki",
+    "edits": 957
    },
    {
-    "wiki": "wikidatawiki",
-    "edits": 933
+    "wiki": "commonswiki",
+    "edits": 651
    },
    {
     "wiki": "enwiki",
-    "edits": 317
+    "edits": 279
    },
    {
     "wiki": "kowikisource",
-    "edits": 235
+    "edits": 239
    },
    {
-    "wiki": "frwiki",
-    "edits": 96
+    "wiki": "kaawiki",
+    "edits": 169
    }
   ],
   "top_pages": [
    {
     "wiki": "wikidatawiki",
-    "title": "Q170466",
-    "edits": 14
+    "title": "Q1127687",
+    "edits": 20
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Jatki, Wroclaw (2026-12-22) 01.jpg",
-    "edits": 6
+    "wiki": "wikidatawiki",
+    "title": "Q374604",
+    "edits": 9
    },
    {
-    "wiki": "tgwiki",
-    "title": "\u0423\u0441\u0442-\u0423\u0434\u0430",
-    "edits": 6
+    "wiki": "wikidatawiki",
+    "title": "Q123099660",
+    "edits": 7
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Ensenada Los Aguacates Q137384695 locator.svg",
-    "edits": 5
+    "wiki": "wikidatawiki",
+    "title": "Q134396667",
+    "edits": 7
    },
    {
-    "wiki": "commonswiki",
-    "title": "File:Ensenada Los Chiqueros Q137385100 locator.svg",
-    "edits": 5
+    "wiki": "wikidatawiki",
+    "title": "Q143158740",
+    "edits": 7
    }
   ],
   "note": "Counts cover the sampled window of each hour, not the whole hour."
  },
  "lake": {
-  "bronze.recentchange": 53844,
-  "silver.recentchange": 53844,
+  "bronze.recentchange": 53585,
+  "silver.recentchange": 53585,
   "silver.quarantine": 0,
-  "gold.edits_per_wiki_hour": 975,
+  "gold.edits_per_wiki_hour": 964,
   "gold.bot_share_hour": 12,
   "gold.top_pages_hour": 120,
   "keep_hours": 72,
@@ -404,7 +404,7 @@
  "code": {
   "commit": "d0dfe98ab5d9fc0dc133b3438458431f65d9804f",
   "repository": "https://github.com/sagarkonkanagaon-netizenk/data-foundry",
-  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/53192912913"
+  "workflow_run": "https://github.com/sagarkonkanagaon-netizenk/data-foundry/actions/runs/53228846073"
  },
  "schema_version": 1
 }
